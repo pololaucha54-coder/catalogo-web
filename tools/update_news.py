@@ -20,22 +20,22 @@ FEEDS = [
     {
         "name": "Time Extension",
         "url": "https://www.timeextension.com/feeds/news",
-        "category": "RETRO / HOMEBREW",
+        "category": "RETRO / CREATIVIDAD CASERA",
     },
     {
         "name": "GBAtemp",
         "url": "https://rss-index.gbatemp.net/official.rss",
-        "category": "HACK & HOMEBREW",
+        "category": "TRUCOS Y CREATIVIDAD CASERA",
     },
     {
         "name": "Indie Retro News",
         "url": "https://www.indieretronews.com/feeds/posts/default",
-        "category": "RETRO / INDIE",
+        "category": "RETRO / INDEPENDIENTES",
     },
     {
         "name": "RetroRGB",
         "url": "https://retrorgb.com/feed",
-        "category": "HARDWARE / MODDING",
+        "category": "HARDWARE / MODIFICACIONES",
     },
 ]
 
@@ -83,7 +83,7 @@ def parse_date(value):
             return ""
 
 def translate(text):
-    """Traducción automática best-effort; se conserva el original si falla."""
+    """Traduce al español; devuelve None si no se pudo traducir."""
     text = clean(text)
     if not text:
         return ""
@@ -98,9 +98,9 @@ def translate(text):
         with urllib.request.urlopen(req, timeout=15) as response:
             data = json.loads(response.read().decode("utf-8"))
         translated = "".join(part[0] for part in data[0] if part and part[0])
-        return translated.strip() or text
+        return translated.strip() or None
     except Exception:
-        return text
+        return None
 
 def fetch_feed(feed):
     req = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
@@ -176,11 +176,22 @@ def main():
         unique[item["url"]] = item
     items = sorted(unique.values(), key=lambda x: x["date"], reverse=True)[:MAX_TOTAL]
 
+    translated_items = []
+    translation_failures = 0
     for item in items:
-        item["title"] = translate(item["title_original"])
-        item["description"] = translate(item["description_original"][:650])
-        # Pequeña pausa para no bombardear el servicio de traducción.
+        title_es = translate(item["title_original"])
+        description_es = translate(item["description_original"][:650]) if item["description_original"] else ""
+        # No publicar titulares ni descripciones que no hayan podido traducirse.
+        if not title_es or (item["description_original"] and not description_es):
+            translation_failures += 1
+            continue
+        item["title"] = title_es
+        item["description"] = description_es
+        translated_items.append(item)
         time.sleep(0.15)
+    items = translated_items
+    if translation_failures:
+        errors.append(f"{translation_failures} noticia(s) omitida(s) porque no se pudieron traducir al español.")
 
     payload = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
