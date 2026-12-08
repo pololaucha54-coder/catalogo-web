@@ -309,6 +309,16 @@
         .back-btn:hover { background: rgba(0,240,255,0.15); }
         .pedir-link { background: transparent; color: var(--neon-magenta); border: 2px solid var(--neon-magenta); border-radius: 999px; padding: 8px 16px; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 12px; cursor: pointer; letter-spacing: 0.5px; }
         .pedir-link:hover { background: rgba(255,43,214,0.15); }
+        .aviso-proximos-ports {
+            max-width: 1300px; margin: 0 auto 18px; padding: 16px 20px;
+            border: 2px solid var(--neon-yellow); border-radius: 8px;
+            background: linear-gradient(90deg, rgba(255,230,0,.12), rgba(0,240,255,.10));
+            color: var(--text-main); text-align: center;
+            font-family: 'Orbitron', sans-serif; font-size: clamp(12px, 3vw, 16px);
+            font-weight: 700; line-height: 1.6; letter-spacing: .3px;
+            box-shadow: 0 0 14px rgba(255,230,0,.12);
+        }
+        .aviso-proximos-ports[hidden] { display: none; }
         .promo-banner { max-width: 1300px; margin: 0 auto 15px auto; padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 700; font-size: clamp(12px, 3.3vw, 15px); display: none; color: #fff; background: linear-gradient(90deg, rgba(255,43,214,0.25), rgba(0,240,255,0.25)); border: 2px solid var(--neon-yellow); letter-spacing: 0.5px; }
         .ps2-theme .promo-ps2, .ps3-theme .promo-ps3, .xbox-theme .promo-xbox, .wii-theme .promo-wii, .ps4-theme .promo-ps4 { display: block; }
         .search-container { max-width: 1300px; margin: 0 auto 15px auto; display: flex; flex-direction: column; gap: 10px; }
@@ -701,6 +711,9 @@
                 </div>
                 <div class="categories" id="cats-ps3"></div>
             </div>
+        </div>
+        <div id="aviso-proximos-ports" class="aviso-proximos-ports" hidden>
+            Ya lanzaron el calendario de los próximos ports para PS3 durante todo 2027.
         </div>
         <div id="grid-ps3" class="grid"></div>
     </div>
@@ -1462,6 +1475,8 @@
             document.querySelectorAll(`#eco-${consola} .tab-btn`).forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
             const filtros = document.getElementById('filtros-' + consola);
             if (filtros) filtros.classList.toggle('oculto', tab !== 'todos');
+            const avisoPorts = document.getElementById('aviso-proximos-ports');
+            if (consola === 'ps3' && avisoPorts) avisoPorts.hidden = tab !== 'proximos-ports';
             renderConsola(consola);
         }
         window.cambiarTab = cambiarTab;
