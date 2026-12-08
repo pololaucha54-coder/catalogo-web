@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARCADE NEWS – Juegos Digitales</title>
+  <meta name="description" content="Noticias en español sobre videojuegos retro, hack, homebrew, emulación, modificaciones y preservación.">
+  <meta name="theme-color" content="#0a0e27">
+  <link rel="icon" href="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0a0e27;--bg2:#050818;--card:#121a3a;--input:#1a2452;--text:#e8f0ff;--muted:#91a0c8;--border:#2a3a6b;--cyan:#00f0ff;--pink:#ff2bd6;--yellow:#ffe600;--green:#39ff14}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{min-height:100vh;padding:18px 16px 45px;color:var(--text);font-family:'Rajdhani',sans-serif;background-color:var(--bg);background-image:linear-gradient(rgba(0,240,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.04) 1px,transparent 1px),radial-gradient(ellipse at top,rgba(255,43,214,.10),transparent 60%);background-size:40px 40px,40px 40px,100% 100%;background-attachment:fixed}
+    a{color:inherit}
+    .wrap{max-width:1250px;margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:10px 0 22px;border-bottom:1px solid var(--border)}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none}
+    .brand img{width:58px;height:58px;object-fit:contain;filter:drop-shadow(0 0 9px var(--cyan))}
+    .brand-name{font-family:'Press Start 2P',monospace;font-size:clamp(12px,2.4vw,18px);line-height:1.6;background:linear-gradient(90deg,var(--cyan),var(--pink),var(--yellow));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .brand-sub{font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:3px;color:var(--pink)}
+    .back{border:2px solid var(--cyan);border-radius:7px;padding:10px 14px;text-decoration:none;color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700}
+    .back:hover{background:#00f0ff18}
+    .hero{text-align:center;padding:35px 10px 25px}
+    .eyebrow{font-family:'Orbitron',sans-serif;color:var(--green);font-size:10px;letter-spacing:3px;margin-bottom:12px}
+    h1{font-family:'Orbitron',sans-serif;font-size:clamp(27px,6vw,48px);font-weight:900;letter-spacing:2px;color:var(--cyan);text-shadow:0 0 18px #00f0ff55}
+    .hero p{color:var(--muted);font-size:18px;margin-top:12px}
+    .ticker{margin:0 auto 22px;padding:10px 14px;border:1px solid var(--pink);border-radius:7px;background:#ff2bd610;color:var(--pink);font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1px;text-align:center}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+    #search{flex:1;min-width:220px;background:var(--input);border:2px solid var(--border);border-radius:7px;padding:12px 14px;color:var(--text);font:600 16px 'Rajdhani',sans-serif;outline:none}
+    #search:focus{border-color:var(--cyan)}
+    .refresh{border:0;border-radius:7px;background:var(--yellow);color:#000;padding:0 17px;font-family:'Orbitron',sans-serif;font-weight:700;cursor:pointer}
+    .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 15px;scrollbar-width:thin}
+    .filter{flex-shrink:0;border:1px solid var(--border);background:var(--card);color:var(--muted);border-radius:22px;padding:8px 14px;font:700 12px 'Orbitron',sans-serif;cursor:pointer}
+    .filter.active{background:var(--cyan);border-color:var(--cyan);color:#000}
+    .status{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:17px}
+    .card{min-width:0;background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+    .card:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 0 17px #00f0ff22}
+    .thumb{width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#182451,#090d25);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--cyan);font-size:42px}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .info{padding:14px;display:flex;flex-direction:column;gap:9px;flex:1}
+    .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 9px 'Orbitron',sans-serif;letter-spacing:.5px}
+    .category{color:var(--cyan)}
+    .date{color:var(--muted)}
+    h2{font:700 16px 'Orbitron',sans-serif;line-height:1.4}
+    .desc{font-size:15px;line-height:1.5;color:#b5c2e3;flex:1}
+    .source{color:var(--muted);font-size:12px}
+    .read{display:block;text-align:center;text-decoration:none;background:var(--pink);color:#10051a;padding:10px;border-radius:6px;font:700 11px 'Orbitron',sans-serif;letter-spacing:.5px}
+    .read:hover{filter:brightness(1.15)}
+    .empty{grid-column:1/-1;text-align:center;padding:35px 18px;background:var(--card);border:1px dashed var(--cyan);border-radius:10px;color:var(--muted);line-height:1.6}
+    .empty strong{display:block;color:var(--yellow);font:700 13px 'Orbitron',sans-serif;margin-bottom:10px}
+    footer{text-align:center;border-top:1px solid var(--border);margin-top:35px;padding:20px 10px;color:var(--muted);font-size:12px;line-height:1.7}
+    footer strong{color:var(--cyan);font-family:'Orbitron',sans-serif}
+    @media(max-width:520px){header{align-items:flex-start}.brand img{width:46px;height:46px}.back{font-size:9px;padding:9px}.refresh{min-height:43px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html">
+      <img src="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png" alt="Juegos Digitales">
+      <span><span class="brand-name">ARCADE NEWS</span><span class="brand-sub">JUEGOS DIGITALES</span></span>
+    </a>
+    <a class="back" href="index.html">← VOLVER AL CATÁLOGO</a>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">INSERT COIN · PRESS START</div>
+    <h1>ARCADE NEWS</h1>
+    <p>El mundo retro, el hack y el homebrew en español.</p>
+  </section>
+
+  <div class="ticker">● NOTICIAS SELECCIONADAS · ACTUALIZACIÓN AUTOMÁTICA CADA 3 HORAS</div>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Buscar noticias, consolas, homebrew..." autocomplete="off">
+    <button class="refresh" id="refresh">↻ ACTUALIZAR</button>
+  </div>
+  <nav class="filters" id="filters" aria-label="Filtrar noticias"></nav>
+  <div class="status"><span id="count">Cargando noticias...</span><span id="updated"></span></div>
+  <main class="grid" id="news-grid" aria-live="polite">
+    <div class="empty"><strong>INICIANDO SISTEMA...</strong>Buscando transmisiones del mundo retro.</div>
+  </main>
+
+  <footer>
+    <strong>ARCADE NEWS</strong> · Una sección de Juegos Digitales – Arcade Retro.<br>
+    Los titulares y resúmenes se traducen automáticamente cuando el servicio de traducción está disponible.
+    Cada publicación conserva su autoría y enlaza a la fuente original. No reproducimos artículos completos.
+  </footer>
+</div>
+<script>
+(() => {
+  const DATA_URL = 'noticias.json';
+  const categories = ['TODAS', 'HACK & HOMEBREW', 'RETRO / HOMEBREW', 'RETRO / INDIE', 'HARDWARE / MODDING'];
+  let allNews = [];
+  let activeCategory = 'TODAS';
+  const grid = document.getElementById('news-grid');
+  const search = document.getElementById('search');
+
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[ch]));
+  const dateLabel = value => {
+    if (!value) return 'Fecha no disponible';
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? 'Fecha no disponible' :
+      date.toLocaleString('es-AR', {dateStyle:'medium', timeStyle:'short'});
+  };
+
+  function renderFilters() {
+    document.getElementById('filters').innerHTML = categories.map(cat =>
+      `<button class="filter ${cat === activeCategory ? 'active' : ''}" data-category="${esc(cat)}">${esc(cat)}</button>`
+    ).join('');
+    document.querySelectorAll('.filter').forEach(button => {
+      button.addEventListener('click', () => {
+        activeCategory = button.dataset.category;
+        renderFilters();
+        renderNews();
+      });
+    });
+  }
+
+  function renderNews() {
+    const term = search.value.trim().toLocaleLowerCase('es');
+    const filtered = allNews.filter(item => {
+      const categoryMatch = activeCategory === 'TODAS' || item.category === activeCategory;
+      const text = `${item.title || ''} ${item.title_original || ''} ${item.description || ''} ${item.source || ''}`.toLocaleLowerCase('es');
+      return categoryMatch && (!term || text.includes(term));
+    });
+    document.getElementById('count').textContent = `${filtered.length} noticia(s)`;
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="empty"><strong>NO HAY NOTICIAS PARA MOSTRAR</strong>Probá con otra categoría o palabra de búsqueda. Las publicaciones nuevas aparecerán cuando se ejecute la actualización automática.</div>`;
+      return;
+    }
+    grid.innerHTML = filtered.map(item => {
+      const image = item.image && /^https?:\/\//i.test(item.image)
+        ? `<img src="${esc(item.image)}" alt="" loading="lazy" onerror="this.parentElement.innerHTML='🎮'">`
+        : '🎮';
+      const url = /^https?:\/\//i.test(item.url || '') ? item.url : '#';
+      return `<article class="card">
+        <div class="thumb">${image}</div>
+        <div class="info">
+          <div class="meta"><span class="category">${esc(item.category || 'VIDEOJUEGOS')}</span><span class="date">${esc(dateLabel(item.date))}</span></div>
+          <h2>${esc(item.title || item.title_original || 'Noticia')}</h2>
+          <p class="desc">${esc(item.description || 'Abrí la publicación original para conocer todos los detalles.')}</p>
+          <div class="source">FUENTE: ${esc(item.source || 'Publicación original')}</div>
+          <a class="read" href="${esc(url)}" target="_blank" rel="noopener noreferrer">LEER EN LA FUENTE ORIGINAL ↗</a>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  async function loadNews() {
+    const button = document.getElementById('refresh');
+    button.disabled = true;
+    button.textContent = 'CARGANDO...';
+    try {
+      const response = await fetch(`${DATA_URL}?v=${Date.now()}`, {cache:'no-store'});
+      if (!response.ok) throw new Error('No se pudo leer noticias.json');
+      const data = await response.json();
+      allNews = Array.isArray(data.news) ? data.news : [];
+      document.getElementById('updated').textContent = data.updated_at
+        ? `Actualizado: ${dateLabel(data.updated_at)} UTC`
+        : 'A la espera de la primera actualización';
+      if (data.errors && data.errors.length) {
+        console.warn('Fuentes con error:', data.errors);
+      }
+      renderFilters();
+      renderNews();
+    } catch (error) {
+      grid.innerHTML = `<div class="empty"><strong>NO SE PUDO CARGAR EL BOLETÍN</strong>Comprobá que noticias.json exista junto a esta página y volvé a intentar.</div>`;
+      document.getElementById('count').textContent = 'Error de conexión';
+      console.error(error);
+    } finally {
+      button.disabled = false;
+      button.textContent = '↻ ACTUALIZAR';
+    }
+  }
+
+  search.addEventListener('input', renderNews);
+  document.getElementById('refresh').addEventListener('click', loadNews);
+  loadNews();
+})();
+</script>
+</body>
+</html>

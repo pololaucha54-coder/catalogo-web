@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<!--
+  ===================================================================
+  DISEÑO Y DESARROLLO: Juegos Digitales – Arcade Retro
+  AUTOR: [Tu Nombre / Juegos Digitales]
+  FECHA DE CREACIÓN: 12/11/2026
+  © 2026 Juegos Digitales. Todos los derechos reservados.
+  -------------------------------------------------------------------
+  El diseño, estructura, código, carátulas y elementos gráficos de este
+  sitio son propiedad exclusiva de Juegos Digitales. Queda prohibida su
+  reproducción total o parcial sin autorización expresa.
+  ===================================================================
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Juegos Digitales – Arcade Retro</title>
+
+    <meta name="author" content="Juegos Digitales">
+    <meta name="copyright" content="© 2026 Juegos Digitales. Todos los derechos reservados.">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="Catálogo de juegos digitales para PS2, PS3, PS4, Xbox y Nintendo Wii. Diseño y carátulas © Juegos Digitales.">
+
+    <link rel="icon" href="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png">
+    <meta property="og:title" content="Juegos Digitales – Arcade Retro">
+    <meta property="og:image" content="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===================================================================
+           DISEÑO: Juegos Digitales – Arcade Retro
+           © 2026 Todos los derechos reservados.
+           =================================================================== */
+
+        :root {
+            --bg-body: #0a0e27;
+            --bg-body-2: #050818;
+            --bg-card: #121a3a;
+            --bg-input: #1a2452;
+            --text-main: #e8f0ff;
+            --text-muted: #7a8bb8;
+            --border: #2a3a6b;
+            --neon-cyan: #00f0ff;
+            --neon-magenta: #ff2bd6;
+            --neon-yellow: #ffe600;
+            --neon-green: #39ff14;
+            --ps2-color: #00a8ff;
+            --ps3-color: #5a6bff;
+            --xbox-color: #39ff14;
+            --wii-color: #00f0ff;
+            --ps4-color: #7b5cff;
+            --whatsapp: #25D366;
+        }
+        body.light-mode {
+            --bg-body: #f5f0ff;
+            --bg-body-2: #fff;
+            --bg-card: #ffffff;
+            --bg-input: #ece6ff;
+            --text-main: #1a1240;
+            --text-muted: #5a4b8a;
+            --border: #d4c8ff;
+            --neon-cyan: #0088aa;
+            --neon-magenta: #c2009f;
+            --neon-yellow: #b38f00;
+            --neon-green: #1a9c00;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+        body {
+            font-family: 'Rajdhani', system-ui, sans-serif;
+            background: var(--bg-body);
+            color: var(--text-main);
+            padding-top: max(15px, env(safe-area-inset-top));
+            padding-left: max(15px, env(safe-area-inset-left));
+            padding-right: max(15px, env(safe-area-inset-right));
+            padding-bottom: calc(90px + env(safe-area-inset-bottom));
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+            background-image:
+                linear-gradient(rgba(0,240,255,0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.04) 1px, transparent 1px),
+                radial-gradient(ellipse at top, rgba(255,43,214,0.10), transparent 60%),
+                radial-gradient(ellipse at bottom, rgba(0,240,255,0.08), transparent 60%);
+            background-size: 40px 40px, 40px 40px, 100% 100%, 100% 100%;
+            background-attachment: fixed;
+        }
+        body.light-mode {
+            background-image:
+                linear-gradient(rgba(0,136,170,0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,136,170,0.08) 1px, transparent 1px),
+                radial-gradient(ellipse at top, rgba(194,0,159,0.08), transparent 60%),
+                radial-gradient(ellipse at bottom, rgba(0,136,170,0.08), transparent 60%);
+            background-size: 40px 40px, 40px 40px, 100% 100%, 100% 100%;
+        }
+
+        ::-webkit-scrollbar { width: 10px; height: 8px; }
+        ::-webkit-scrollbar-thumb { background: var(--neon-magenta); border-radius: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+
+        /* ============ PROTECCIÓN DE CARÁTULAS ============ */
+        img {
+            -webkit-user-drag: none;
+            user-drag: none;
+            user-select: none;
+            -webkit-user-select: none;
+            pointer-events: none;
+            -webkit-touch-callout: none;
+        }
+        .img-shield {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: transparent;
+            cursor: pointer;
+            -webkit-touch-callout: none;
+        }
+        .img-wrap { position: relative; display: block; width: 100%; overflow: hidden; }
+        .img-wrap img { display: block; width: 100%; }
+
+        /* ============ HEADER ============ */
+        .header {
+            max-width: 1300px; margin: 0 auto 20px auto;
+            display: flex; justify-content: space-between; align-items: center;
+            flex-wrap: wrap; gap: 10px;
+            padding: 10px 4px 18px;
+            position: sticky; top: 0; z-index: 50;
+            background: linear-gradient(to bottom, var(--bg-body) 60%, transparent);
+        }
+        .logo-container { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+        .logo-img {
+            display: block; height: clamp(50px, 12vw, 78px); width: auto; max-width: 34vw;
+            object-fit: contain;
+            filter: drop-shadow(0 0 8px var(--neon-cyan)) drop-shadow(0 0 20px rgba(255,43,214,0.6));
+            animation: logoFloat 3.5s ease-in-out infinite;
+        }
+        @keyframes logoFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+        .logo-emoji { display: none; font-size: 30px; }
+        .logo-emoji.visible { display: block; }
+        .logo-text {
+            font-family: 'Press Start 2P', monospace;
+            font-size: clamp(11px, 2.4vw, 17px);
+            line-height: 1.3; letter-spacing: 1px;
+            background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta), var(--neon-yellow), var(--neon-cyan));
+            background-size: 300% 100%;
+            -webkit-background-clip: text; background-clip: text;
+            -webkit-text-fill-color: transparent; color: transparent;
+            animation: logoTextShine 4s linear infinite;
+        }
+        @keyframes logoTextShine { 0% { background-position: 0% 50%; } 100% { background-position: 300% 50%; } }
+        .logo-subtext {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(8px, 1.6vw, 11px); color: var(--neon-magenta); font-weight: 700;
+            text-transform: uppercase; letter-spacing: 3px; margin-top: 4px;
+        }
+        .header-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+        .theme-toggle, .sound-toggle, .fav-toggle, .tv-toggle {
+            background: transparent;
+            border: 2px solid var(--neon-magenta); color: var(--neon-magenta);
+            padding: 10px 15px; border-radius: 6px; cursor: pointer; font-size: 18px;
+            transition: all 0.2s; position: relative;
+        }
+        .theme-toggle:hover, .sound-toggle:hover, .fav-toggle:hover, .tv-toggle:hover { background: rgba(255,43,214,0.15); }
+        .sound-toggle.muted { opacity: 0.5; }
+        .fav-toggle { border-color: #ff5e8a; color: #ff5e8a; }
+        .fav-toggle .fav-count {
+            position: absolute; top: -6px; right: -6px;
+            background: #ff5e8a; color: #fff;
+            font-family: 'Orbitron', sans-serif; font-size: 10px; font-weight: 700;
+            min-width: 18px; height: 18px; border-radius: 9px;
+            display: flex; align-items: center; justify-content: center;
+            padding: 0 4px; border: 2px solid var(--bg-body);
+        }
+        .tv-toggle { border-color: var(--neon-yellow); color: var(--neon-yellow); }
+        .news-toggle {
+            background: transparent; border: 2px solid var(--neon-cyan);
+            color: var(--neon-cyan); padding: 10px 13px; border-radius: 6px;
+            cursor: pointer; font-family: 'Orbitron', sans-serif;
+            font-size: 10px; font-weight: 700; letter-spacing: .5px;
+            text-decoration: none; display: inline-flex; align-items: center;
+            gap: 6px; transition: all .2s;
+        }
+        .news-toggle:hover { background: rgba(0,240,255,.15); box-shadow: 0 0 12px rgba(0,240,255,.25); }
+
+
+        /* ============ BUSCADOR GLOBAL ============ */
+        .global-search-wrap { max-width: 700px; margin: 0 auto 30px auto; position: relative; }
+        .global-search {
+            width: 100%; padding: 14px 18px 14px 48px;
+            border-radius: 8px; border: 2px solid var(--border);
+            background: var(--bg-card); color: var(--text-main);
+            font-size: 16px; font-family: 'Rajdhani', sans-serif; font-weight: 600;
+            outline: none; transition: all 0.2s;
+        }
+        .global-search:focus { border-color: var(--neon-cyan); }
+        .global-search-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-size: 18px; pointer-events: none; }
+        .global-search-results {
+            position: absolute; top: calc(100% + 8px); left: 0; right: 0;
+            background: var(--bg-card); border: 2px solid var(--neon-cyan);
+            border-radius: 8px; max-height: 400px; overflow-y: auto;
+            z-index: 60; display: none;
+        }
+        .global-search-results.open { display: block; }
+        .global-result-item {
+            display: flex; align-items: center; gap: 12px;
+            padding: 10px 14px; cursor: pointer;
+            border-bottom: 1px solid var(--border);
+        }
+        .global-result-item:hover { background: rgba(0,240,255,0.1); }
+        .global-result-item .img-wrap { width: 36px; height: 48px; border-radius: 4px; flex-shrink: 0; background: var(--bg-input); }
+        .global-result-item .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .global-result-info { flex: 1; min-width: 0; }
+        .global-result-title { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .global-result-console { font-family: 'Orbitron', sans-serif; font-size: 9px; font-weight: 700; color: var(--neon-magenta); }
+        .global-no-results { padding: 20px; text-align: center; color: var(--text-muted); font-size: 14px; }
+
+        /* ============ HOME ============ */
+        #home-screen {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            min-height: 60vh; text-align: center;
+        }
+        .home-title { font-family: 'Orbitron', sans-serif; font-size: clamp(22px, 5.5vw, 42px); font-weight: 900; letter-spacing: 2px; margin-bottom: 10px; }
+        .home-title .hl { color: var(--neon-yellow); }
+        .home-subtitle { font-size: clamp(14px, 3.2vw, 17px); color: var(--text-muted); margin-bottom: clamp(20px, 5vw, 40px); letter-spacing: 1px; }
+
+        .console-grid { display: flex; gap: clamp(12px, 3vw, 25px); flex-wrap: wrap; justify-content: center; width: 100%; }
+        .console-card {
+            width: clamp(120px, 22vw, 200px); aspect-ratio: 3/4;
+            border-radius: 12px;
+            display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
+            cursor: pointer; position: relative; overflow: hidden;
+            border: 2px solid transparent; background: var(--bg-card);
+            transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+        }
+        .console-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 0%, transparent 40%, rgba(0,0,0,0.85) 100%); z-index: 1; }
+        .console-card:hover { transform: translateY(-6px) scale(1.03); }
+        .console-card.card-ps2 { --glow: var(--ps2-color); }
+        .console-card.card-ps3 { --glow: var(--ps3-color); }
+        .console-card.card-xbox { --glow: var(--xbox-color); }
+        .console-card.card-wii { --glow: var(--wii-color); }
+        .console-card.card-ps4 { --glow: var(--ps4-color); }
+        .console-card:hover { border-color: var(--glow); box-shadow: 0 0 20px var(--glow); }
+        .console-img-container { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20% 20% 35%; z-index: 1; pointer-events: none; }
+        .console-img-container img { max-width: 100%; max-height: 100%; object-fit: contain; }
+        .console-name { position: relative; z-index: 3; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: clamp(11px, 2.2vw, 15px); padding: 0 8px 14px; letter-spacing: 1px; text-align: center; pointer-events: none; }
+
+        .home-section { width: 100%; max-width: 1300px; margin: 30px auto 0 auto; text-align: left; }
+        .home-section-title { font-family: 'Orbitron', sans-serif; font-size: clamp(14px, 3.4vw, 18px); font-weight: 700; color: var(--neon-cyan); margin-bottom: 14px; letter-spacing: 1px; }
+        .home-row { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-behavior: smooth; }
+        .home-row::-webkit-scrollbar { height: 6px; }
+        .home-row::-webkit-scrollbar-thumb { background: var(--neon-cyan); border-radius: 4px; }
+        .home-row-card { flex-shrink: 0; width: clamp(110px, 20vw, 150px); background: var(--bg-card); border: 2px solid var(--border); border-radius: 8px; overflow: hidden; cursor: pointer; transition: transform 0.2s, border-color 0.2s; }
+        .home-row-card:hover { transform: translateY(-4px); border-color: var(--neon-cyan); }
+        .home-row-card .img-wrap { width: 100%; aspect-ratio: 3/4; background: var(--bg-input); }
+        .home-row-card .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .home-row-card-info { padding: 6px 8px 8px; }
+        .home-row-card-title { font-size: 11px; font-weight: 700; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .home-row-card-console { font-family: 'Orbitron', sans-serif; font-size: 8px; font-weight: 700; color: var(--neon-magenta); margin-top: 3px; }
+        .home-row-empty { padding: 20px; color: var(--text-muted); font-size: 13px; }
+
+        .pedir-home {
+            margin-top: clamp(20px, 4vw, 34px);
+            width: min(100%, 560px);
+            display: flex; align-items: center; gap: 14px; text-align: left;
+            background: var(--bg-card); border: 2px dashed var(--neon-magenta);
+            border-radius: 12px; padding: 14px 18px;
+            color: var(--text-main); cursor: pointer; transition: all 0.2s;
+        }
+        .pedir-home:hover { border-style: solid; }
+        .pedir-ico { font-size: 28px; }
+        .pedir-home strong { display: block; font-size: clamp(14px, 3.6vw, 17px); font-family: 'Orbitron', sans-serif; color: var(--neon-yellow); }
+        .pedir-home .t { display: block; color: var(--text-muted); font-size: clamp(12px, 3vw, 14px); }
+
+        /* ============ FAQ ============ */
+        .faq-section { width: 100%; max-width: 900px; margin: 40px auto 0 auto; text-align: left; }
+        .faq-title { font-family: 'Orbitron', sans-serif; font-size: clamp(16px, 4vw, 22px); color: var(--neon-yellow); letter-spacing: 1px; margin-bottom: 16px; text-align: center; }
+        .faq-item { background: var(--bg-card); border: 2px solid var(--border); border-radius: 10px; margin-bottom: 10px; overflow: hidden; transition: border-color 0.2s; }
+        .faq-item.open { border-color: var(--neon-cyan); }
+        .faq-question { width: 100%; background: transparent; border: none; color: var(--text-main); padding: 14px 18px; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 15px; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+        .faq-question::after { content: '＋'; font-size: 20px; color: var(--neon-cyan); flex-shrink: 0; }
+        .faq-item.open .faq-question::after { content: '−'; }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; padding: 0 18px; color: var(--text-muted); font-size: 14px; line-height: 1.6; }
+        .faq-item.open .faq-answer { max-height: 500px; padding: 0 18px 16px; }
+
+        /* ============ FOOTER ============ */
+        .footer-copyright {
+            width: 100%; max-width: 1300px;
+            margin: 50px auto 0 auto; padding: 24px 16px 16px;
+            border-top: 1px solid var(--border);
+            text-align: center; color: var(--text-muted);
+            font-size: 12px; line-height: 1.6;
+        }
+        .footer-copyright strong { color: var(--neon-cyan); font-family: 'Orbitron', sans-serif; font-weight: 700; letter-spacing: 1px; font-size: 12px; }
+        .footer-copyright a { color: var(--neon-magenta); text-decoration: none; font-weight: 700; }
+        .footer-copyright .legal { display: block; margin-top: 8px; font-size: 11px; opacity: 0.85; }
+
+        /* ============ ECOSYSTEM ============ */
+        .ecosystem { display: none; animation: fadeIn 0.4s ease; }
+        .ecosystem.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .eco-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+        .back-btn { background: transparent; border: 2px solid var(--neon-cyan); color: var(--neon-cyan); padding: 8px 16px; border-radius: 6px; cursor: pointer; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 1px; }
+        .back-btn:hover { background: rgba(0,240,255,0.15); }
+        .pedir-link { background: transparent; color: var(--neon-magenta); border: 2px solid var(--neon-magenta); border-radius: 999px; padding: 8px 16px; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 12px; cursor: pointer; letter-spacing: 0.5px; }
+        .pedir-link:hover { background: rgba(255,43,214,0.15); }
+        .promo-banner { max-width: 1300px; margin: 0 auto 15px auto; padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 700; font-size: clamp(12px, 3.3vw, 15px); display: none; color: #fff; background: linear-gradient(90deg, rgba(255,43,214,0.25), rgba(0,240,255,0.25)); border: 2px solid var(--neon-yellow); letter-spacing: 0.5px; }
+        .ps2-theme .promo-ps2, .ps3-theme .promo-ps3, .xbox-theme .promo-xbox, .wii-theme .promo-wii, .ps4-theme .promo-ps4 { display: block; }
+        .search-container { max-width: 1300px; margin: 0 auto 15px auto; display: flex; flex-direction: column; gap: 10px; }
+        .filtros-ps2, .filtros-ps3, .filtros-xbox, .filtros-wii, .filtros-ps4 { display: flex; flex-direction: column; gap: 10px; }
+        .filtros-ps2.oculto, .filtros-ps3.oculto, .filtros-xbox.oculto, .filtros-wii.oculto, .filtros-ps4.oculto { display: none; }
+        .search-row { display: flex; gap: 10px; }
+        .search-bar { flex-grow: 1; min-width: 0; padding: 12px 14px; border-radius: 6px; border: 2px solid var(--border); background: var(--bg-input); color: var(--text-main); font-size: 16px; font-family: 'Rajdhani', sans-serif; font-weight: 600; outline: none; }
+        .search-bar:focus { border-color: var(--neon-cyan); }
+        .btn-refresh { background: var(--neon-yellow); color: #000; border: none; padding: 0 15px; border-radius: 6px; cursor: pointer; font-size: 18px; font-weight: 700; }
+        .tabs-container { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 5px; }
+        .tabs-container::-webkit-scrollbar { display: none; }
+        .tab-btn { background: transparent; color: var(--text-muted); border: 2px solid var(--border); padding: 8px 14px; border-radius: 6px; cursor: pointer; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: clamp(10px, 2.6vw, 12px); white-space: nowrap; flex-shrink: 0; letter-spacing: 0.5px; }
+        .tab-btn.active { background: var(--neon-cyan); color: #000; border-color: var(--neon-cyan); }
+        .tab-btn.promo-tab { color: var(--neon-yellow); border-color: var(--neon-yellow); }
+        .tab-btn.promo-tab.active { background: var(--neon-yellow); color: #000; }
+        .categories { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 5px; scrollbar-width: none; }
+        .categories::-webkit-scrollbar { display: none; }
+        .cat-btn { background: var(--bg-card); color: var(--text-main); border: 2px solid var(--border); padding: 7px 14px; border-radius: 20px; cursor: pointer; font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 13px; white-space: nowrap; flex-shrink: 0; }
+        .cat-btn.active { background: var(--neon-magenta); color: #000; border-color: var(--neon-magenta); }
+        .cat-btn .cat-count { font-size: 10px; opacity: 0.7; margin-left: 2px; font-family: 'Orbitron', sans-serif; }
+
+        /* ============ GRILLA Y TARJETAS ============ */
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(clamp(130px, 28vw, 190px), 1fr)); gap: clamp(10px, 2vw, 18px); max-width: 1300px; margin: 0 auto; }
+        .card { background: var(--bg-card); border: 2px solid var(--border); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; position: relative; transition: transform 0.25s, border-color 0.25s; opacity: 0; animation: cardIn 0.4s ease forwards; }
+        @keyframes cardIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+        .card:hover { transform: translateY(-4px); border-color: var(--neon-cyan); }
+        .card .img-wrap { width: 100%; aspect-ratio: 3/4; background: var(--bg-input); cursor: pointer; }
+        .card .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .card-info { padding: 10px; display: flex; flex-direction: column; flex-grow: 1; }
+        .card-title { font-size: clamp(12px, 1.2vw + 9px, 14px); font-weight: 700; margin: 0 0 8px 0; flex-grow: 1; line-height: 1.3; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .card-precio { position: absolute; top: 8px; left: 8px; z-index: 4; max-width: calc(100% - 16px); background: var(--neon-yellow); color: #000; border-radius: 4px; padding: 4px 8px; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 10px; pointer-events: none; }
+        .card-fav { position: absolute; top: 8px; right: 8px; z-index: 5; background: rgba(0,0,0,0.65); border: 2px solid transparent; width: 32px; height: 32px; border-radius: 50%; color: #fff; font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+        .card-fav.active { color: #ff5e8a; border-color: #ff5e8a; }
+        .badge-new, .badge-top, .badge-promo { font-family: 'Orbitron', sans-serif; font-size: 9px; padding: 2px 6px; border-radius: 3px; margin-left: 4px; vertical-align: middle; font-weight: 700; }
+        .badge-new { background: var(--neon-cyan); color: #000; }
+        .badge-top { background: var(--neon-magenta); color: #fff; }
+        .badge-promo { background: var(--neon-yellow); color: #000; }
+        .btn-group { display: flex; flex-direction: column; gap: 6px; }
+        .btn { color: #000; border: none; padding: 10px; border-radius: 6px; cursor: pointer; font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 11px; text-align: center; text-decoration: none; display: flex; justify-content: center; align-items: center; gap: 5px; letter-spacing: 0.5px; min-height: 40px; }
+        .btn-add { background: var(--neon-green); color: #000; }
+        .btn-add.en-carrito { background: #666 !important; color: #fff; cursor: default; }
+        .btn-video { background: #ff0000; color: #fff; min-height: 34px; padding: 6px; font-size: 10px; }
+
+        /* ============ SKELETON ============ */
+        .skeleton-card { background: var(--bg-card); border: 2px solid var(--border); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+        .skeleton-img { width: 100%; aspect-ratio: 3/4; background: linear-gradient(90deg, var(--bg-input) 0%, var(--bg-card) 50%, var(--bg-input) 100%); background-size: 200% 100%; animation: shimmer 1.4s infinite; }
+        .skeleton-info { padding: 10px; }
+        .skeleton-line { height: 12px; background: linear-gradient(90deg, var(--bg-input) 0%, var(--bg-card) 50%, var(--bg-input) 100%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border-radius: 4px; margin-bottom: 6px; }
+        .skeleton-line.short { width: 60%; }
+        @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+        /* ============ FAB ============ */
+        .fab-container { position: fixed; bottom: max(20px, env(safe-area-inset-bottom)); right: max(20px, env(safe-area-inset-right)); display: flex; flex-direction: column; gap: 15px; z-index: 100; }
+        .fab { border: 2px solid var(--neon-cyan); border-radius: 50%; width: clamp(50px, 14vw, 60px); height: clamp(50px, 14vw, 60px); font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; position: relative; background: var(--bg-card); color: var(--neon-cyan); }
+        .fab:active { transform: scale(0.9); }
+        .fab-cart { border-color: var(--neon-green); color: var(--neon-green); }
+        .fab-share { border-color: var(--neon-magenta); color: var(--neon-magenta); }
+        .fab-cart .badge-count { position: absolute; top: -6px; right: -6px; background: var(--neon-magenta); color: #fff; font-family: 'Orbitron', sans-serif; font-size: 12px; font-weight: 700; min-width: 24px; height: 24px; border-radius: 12px; display: flex; align-items: center; justify-content: center; padding: 0 6px; border: 2px solid var(--bg-body); }
+
+        /* ============ CARRITO ============ */
+        .cart-overlay { position: fixed; inset: 0; background: rgba(5,8,24,0.85); z-index: 200; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+        .cart-overlay.open { opacity: 1; pointer-events: auto; }
+        .cart-panel { position: fixed; background: var(--bg-card); z-index: 201; display: flex; flex-direction: column; transition: transform 0.3s ease; left: 0; right: 0; bottom: 0; max-height: 85vh; border-radius: 16px 16px 0 0; transform: translateY(100%); border-top: 3px solid var(--neon-magenta); }
+        .cart-panel.open { transform: translateY(0); }
+        @media (min-width: 768px) {
+            .cart-panel { top: 0; bottom: 0; right: 0; left: auto; width: 400px; max-height: 100vh; border-radius: 16px 0 0 16px; transform: translateX(100%); }
+            .cart-panel.open { transform: translateX(0); }
+        }
+        .cart-header { display: flex; align-items: center; justify-content: space-between; padding: 18px; border-bottom: 2px solid var(--border); }
+        .cart-header h2 { font-family: 'Orbitron', sans-serif; font-size: 18px; color: var(--neon-cyan); letter-spacing: 1px; }
+        .cart-header-actions { display: flex; gap: 8px; align-items: center; }
+        .btn-clear { background: transparent; border: 1px solid #d9534f; color: #ff6b6b; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-family: 'Orbitron', sans-serif; cursor: pointer; font-weight: 700; }
+        .cart-close { background: transparent; border: none; color: var(--text-main); font-size: 30px; cursor: pointer; line-height: 1; }
+        .cart-body { padding: 15px 18px; overflow-y: auto; flex-grow: 1; }
+        .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: 14px; gap: 8px; }
+        .cart-item-info { flex: 1; min-width: 0; }
+        .cart-item-title { font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+        .cart-item-console { font-family: 'Orbitron', sans-serif; font-size: 9px; color: var(--neon-cyan); margin-top: 2px; }
+        .btn-remove { background: #d9534f; color: #fff; border: none; padding: 4px 8px; font-size: 12px; border-radius: 4px; cursor: pointer; flex-shrink: 0; }
+        .cart-footer { padding: 15px 18px 25px 18px; border-top: 2px solid var(--border); }
+        .cart-total { font-family: 'Orbitron', sans-serif; font-weight: 700; text-align: right; color: var(--neon-green); margin-bottom: 12px; font-size: 18px; }
+        .cart-breakdown { text-align: right; font-size: 12px; color: var(--text-muted); margin-bottom: 5px; }
+        .btn-pay { background: var(--neon-green); color: #000; width: 100%; font-size: 15px; padding: 15px; border-radius: 8px; font-weight: 700; border: none; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 10px; font-family: 'Orbitron', sans-serif; letter-spacing: 1px; }
+
+        /* ============ LOADING / ERROR ============ */
+        .loading { text-align: center; padding: 40px; color: var(--text-muted); grid-column: 1 / -1; font-family: 'Orbitron', sans-serif; font-size: 13px; letter-spacing: 1px; }
+        .error-box { color: #ff6b6b; background: rgba(231,76,60,0.1); border: 2px solid #e74c3c; padding: 15px; border-radius: 8px; text-align: center; grid-column: 1 / -1; }
+
+        /* ============ ZOOM ============ */
+        .zoom-modal { position: fixed; inset: 0; background: rgba(5,8,24,0.95); z-index: 1000; display: flex; justify-content: center; align-items: center; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; padding: 16px; }
+        .zoom-modal.open { opacity: 1; pointer-events: auto; }
+        .zoom-img-wrap { position: relative; max-width: 94vw; max-height: 90vh; border-radius: 10px; overflow: hidden; transform: scale(0.8); transition: transform 0.3s cubic-bezier(0.175,0.885,0.32,1.275); }
+        .zoom-modal.open .zoom-img-wrap { transform: scale(1); }
+        .zoom-img-wrap img { display: block; max-width: 94vw; max-height: 90vh; object-fit: contain; }
+        .zoom-close { position: absolute; top: 20px; right: 25px; color: #fff; font-size: 40px; cursor: pointer; background: none; border: none; font-weight: bold; z-index: 2; }
+
+        /* ============ PEDIDO MODAL ============ */
+        .pedido-overlay { position: fixed; inset: 0; z-index: 900; background: rgba(5,8,24,0.85); display: flex; align-items: center; justify-content: center; padding: 16px; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+        .pedido-overlay.open { opacity: 1; pointer-events: auto; }
+        .pedido-modal { width: min(100%, 480px); max-height: 92vh; overflow-y: auto; background: var(--bg-card); border: 2px solid var(--border); border-top: 3px solid var(--neon-magenta); border-radius: 16px; padding: 18px 20px 20px; transform: translateY(12px); transition: transform 0.25s; }
+        .pedido-overlay.open .pedido-modal { transform: none; }
+        .pedido-head { display: flex; justify-content: space-between; align-items: center; }
+        .pedido-head h2 { font-family: 'Orbitron', sans-serif; font-size: 18px; color: var(--neon-magenta); letter-spacing: 1px; }
+        .pedido-sub { color: var(--text-muted); font-size: 14px; margin: 6px 0 14px; }
+        .pedido-modal label { display: block; font-size: 13px; font-weight: 700; margin: 12px 0 6px; color: var(--neon-cyan); font-family: 'Orbitron', sans-serif; letter-spacing: 0.5px; }
+        .pedido-modal select, .pedido-modal textarea { width: 100%; background: var(--bg-input); color: var(--text-main); border: 2px solid var(--border); border-radius: 8px; padding: 12px; font-size: 16px; font-family: 'Rajdhani', sans-serif; font-weight: 600; outline: none; resize: vertical; }
+        .pedido-modal select:focus, .pedido-modal textarea:focus { border-color: var(--neon-cyan); }
+        .pedido-error { color: #ff6b6b; font-size: 13px; min-height: 18px; margin: 8px 0; }
+
+        /* ============ FICHA ============ */
+        .ficha-overlay { position: fixed; inset: 0; z-index: 950; background: rgba(5,8,24,0.9); display: flex; align-items: center; justify-content: center; padding: 16px; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+        .ficha-overlay.open { opacity: 1; pointer-events: auto; }
+        .ficha-modal { width: min(100%, 860px); max-height: 92vh; overflow-y: auto; background: var(--bg-card); border: 2px solid var(--border); border-top: 3px solid var(--neon-cyan); border-radius: 16px; transform: translateY(14px); transition: transform 0.25s; }
+        .ficha-overlay.open .ficha-modal { transform: none; }
+        .ficha-close { position: sticky; top: 0; float: right; margin: 10px 10px 0 0; z-index: 6; background: rgba(0,0,0,0.7); color: #fff; border: 2px solid var(--neon-cyan); width: 38px; height: 38px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; }
+        .ficha-top { display: flex; gap: 20px; padding: 18px 20px 8px; flex-wrap: wrap; }
+        .ficha-cover { width: clamp(140px, 34vw, 220px); aspect-ratio: 3/4; border-radius: 10px; overflow: hidden; background: var(--bg-input); flex-shrink: 0; border: 2px solid var(--neon-cyan); position: relative; cursor: zoom-in; }
+        .ficha-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .ficha-cover::after { content: '🔍'; position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.75); color: #fff; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; z-index: 2; }
+        .ficha-cover .img-shield { z-index: 2; cursor: zoom-in; }
+        .ficha-info { flex: 1 1 260px; min-width: 0; }
+        .ficha-info h2 { font-family: 'Orbitron', sans-serif; font-size: clamp(16px, 4vw, 24px); line-height: 1.3; margin-bottom: 8px; overflow-wrap: anywhere; letter-spacing: 0.5px; }
+        .ficha-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+        .ficha-chip { font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(0,240,255,0.1); border: 1px solid var(--neon-cyan); color: var(--neon-cyan); }
+        .ficha-chip.promo { background: rgba(255,230,0,0.15); border-color: var(--neon-yellow); color: var(--neon-yellow); }
+        .ficha-chip.top { background: rgba(255,43,214,0.15); border-color: var(--neon-magenta); color: var(--neon-magenta); }
+        .ficha-chip.retro { background: rgba(57,255,20,0.15); border-color: var(--neon-green); color: var(--neon-green); }
+        .ficha-chip.emu { background: rgba(123,92,255,0.15); border-color: var(--ps4-color); color: var(--ps4-color); }
+        .ficha-sinopsis { color: var(--text-muted); font-size: 14px; line-height: 1.6; margin-bottom: 16px; min-height: 60px; white-space: pre-line; }
+        .ficha-precio { font-family: 'Orbitron', sans-serif; font-size: 15px; font-weight: 700; color: var(--neon-green); margin-bottom: 14px; }
+        .ficha-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+        .ficha-actions .btn { min-height: 44px; padding: 12px 18px; font-size: 12px; }
+        .ficha-actions .btn-add { flex: 1 1 160px; }
+        .ficha-btn-fav { background: #ff5e8a; color: #fff; }
+        .ficha-btn-fav.active { background: #666 !important; color: #fff; }
+        .ficha-btn-share { background: var(--neon-cyan); color: #000; }
+        .ficha-similares { border-top: 2px solid var(--border); padding: 16px 20px 22px; }
+        .ficha-similares h3 { font-family: 'Orbitron', sans-serif; font-size: 14px; color: var(--neon-cyan); margin-bottom: 12px; letter-spacing: 1px; }
+        .similares-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }
+        .similar-card { cursor: pointer; border: none; background: none; padding: 0; text-align: left; color: var(--text-main); }
+        .similar-card .img-wrap { width: 100%; aspect-ratio: 3/4; border-radius: 8px; overflow: hidden; background: var(--bg-input); border: 2px solid transparent; }
+        .similar-card:hover .img-wrap { border-color: var(--neon-cyan); }
+        .similar-card .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+        .similar-card span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 11px; font-weight: 700; margin-top: 5px; line-height: 1.25; }
+
+        /* ============ FAVORITOS ============ */
+        .fav-panel { position: fixed; background: var(--bg-card); z-index: 201; display: flex; flex-direction: column; transition: transform 0.3s ease; left: 0; right: 0; bottom: 0; max-height: 85vh; border-radius: 16px 16px 0 0; transform: translateY(100%); border-top: 3px solid #ff5e8a; }
+        .fav-panel.open { transform: translateY(0); }
+        @media (min-width: 768px) {
+            .fav-panel { top: 0; bottom: 0; right: 0; left: auto; width: 400px; max-height: 100vh; border-radius: 16px 0 0 16px; transform: translateX(100%); }
+            .fav-panel.open { transform: translateX(0); }
+        }
+        .fav-header { display: flex; align-items: center; justify-content: space-between; padding: 18px; border-bottom: 2px solid var(--border); }
+        .fav-header h2 { font-family: 'Orbitron', sans-serif; font-size: 18px; color: #ff5e8a; letter-spacing: 1px; }
+        .fav-body { padding: 15px 18px; overflow-y: auto; flex-grow: 1; }
+        .fav-empty { text-align: center; color: var(--text-muted); margin-top: 20px; }
+
+        /* ============ MODO TV ============ */
+        .tv-mode { position: fixed; inset: 0; z-index: 2000; background: #000; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 20px; cursor: pointer; overflow: hidden; }
+        .tv-mode.open { display: flex; }
+        .tv-mode::before {
+            content: '';
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            pointer-events: none; z-index: 1;
+        }
+        .tv-mode.crt::after {
+            content: '';
+            position: absolute; inset: 0;
+            pointer-events: none; z-index: 10;
+            background-image: repeating-linear-gradient(0deg, rgba(0,0,0,0.18) 0px, rgba(0,0,0,0.18) 1px, transparent 1px, transparent 3px);
+            animation: crtFlicker 0.15s infinite;
+        }
+        .tv-mode.crt .tv-vignette {
+            position: absolute; inset: 0;
+            pointer-events: none; z-index: 11;
+            background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.35) 80%, rgba(0,0,0,0.75) 100%);
+            box-shadow: inset 0 0 80px 20px rgba(0,0,0,0.6);
+        }
+        .tv-mode.crt .tv-noise {
+            position: absolute; inset: 0;
+            pointer-events: none; z-index: 12;
+            opacity: 0.12;
+            mix-blend-mode: screen;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='0.9'/></svg>");
+            background-size: 200px 200px;
+            animation: tvNoise 0.4s steps(4) infinite;
+        }
+        .tv-mode.crt .tv-roll {
+            position: absolute; left: 0; right: 0;
+            height: 80px;
+            pointer-events: none; z-index: 13;
+            background: linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0.04) 50%, rgba(255,255,255,0) 100%);
+            animation: tvRoll 6s linear infinite;
+        }
+        @keyframes crtFlicker { 0% { opacity: 0.94; } 50% { opacity: 1; } 100% { opacity: 0.96; } }
+        @keyframes tvNoise {
+            0% { background-position: 0 0; }
+            25% { background-position: -50px 30px; }
+            50% { background-position: 40px -20px; }
+            75% { background-position: -30px 50px; }
+            100% { background-position: 20px -40px; }
+        }
+        @keyframes tvRoll { 0% { top: -80px; } 100% { top: 100%; } }
+        .tv-logo {
+            position: absolute; top: 20px; left: 20px;
+            font-family: 'Press Start 2P', monospace;
+            font-size: clamp(10px, 1.5vw, 16px);
+            background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta), var(--neon-yellow), var(--neon-cyan));
+            background-size: 300% 100%;
+            -webkit-background-clip: text; background-clip: text;
+            -webkit-text-fill-color: transparent; color: transparent;
+            animation: logoTextShine 4s linear infinite;
+            z-index: 20;
+        }
+        .tv-close { position: absolute; top: 20px; right: 20px; background: rgba(0,0,0,0.6); border: 2px solid var(--neon-magenta); color: var(--neon-magenta); width: 44px; height: 44px; border-radius: 50%; font-size: 24px; line-height: 1; cursor: pointer; z-index: 20; }
+        .tv-content { position: relative; z-index: 5; display: flex; align-items: center; justify-content: center; gap: clamp(20px, 5vw, 60px); max-width: 95vw; max-height: 85vh; animation: tvFadeIn 0.6s ease; }
+        @keyframes tvFadeIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+        .tv-cover { flex-shrink: 0; height: min(80vh, 620px); aspect-ratio: 3/4; border-radius: 16px; overflow: hidden; border: 4px solid var(--neon-cyan); position: relative; }
+        .tv-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .tv-info { max-width: 500px; display: flex; flex-direction: column; gap: 16px; }
+        .tv-console { font-family: 'Orbitron', sans-serif; font-size: clamp(12px, 1.8vw, 18px); font-weight: 700; color: var(--neon-magenta); letter-spacing: 3px; text-transform: uppercase; }
+        .tv-title { font-family: 'Orbitron', sans-serif; font-size: clamp(24px, 4.5vw, 56px); font-weight: 900; line-height: 1.1; letter-spacing: 1px; }
+        .tv-category { display: inline-block; font-size: clamp(12px, 1.4vw, 16px); font-weight: 700; color: var(--neon-cyan); border: 2px solid var(--neon-cyan); border-radius: 999px; padding: 6px 16px; letter-spacing: 1px; width: fit-content; }
+        .tv-price { font-family: 'Orbitron', sans-serif; font-size: clamp(22px, 3.5vw, 42px); font-weight: 900; color: var(--neon-green); }
+        .tv-hint { position: absolute; bottom: 30px; font-size: clamp(12px, 1.3vw, 15px); color: var(--text-muted); letter-spacing: 2px; z-index: 20; animation: tvHintPulse 2s ease-in-out infinite; }
+        @keyframes tvHintPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+        .tv-progress { position: absolute; bottom: 0; left: 0; height: 4px; background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta)); z-index: 20; width: 0%; }
+        .tv-dots { position: absolute; bottom: 60px; display: flex; gap: 8px; z-index: 20; }
+        .tv-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.2); transition: all 0.3s; }
+        .tv-dot.active { background: var(--neon-cyan); width: 24px; border-radius: 4px; }
+
+        @media (max-width: 700px) {
+            .tv-content { flex-direction: column; gap: 20px; max-height: 90vh; }
+            .tv-cover { height: auto; width: min(50vw, 240px); max-height: 40vh; }
+            .tv-info { text-align: center; align-items: center; gap: 10px; }
+            .tv-title { font-size: clamp(20px, 6vw, 32px); }
+            .ficha-overlay { padding: 8px; }
+            .ficha-top { flex-direction: column; gap: 14px; padding: 14px 14px 10px; align-items: center; }
+            .ficha-cover { width: min(100%, 260px); max-width: 260px; }
+            .ficha-info { width: 100%; text-align: left; }
+            .ficha-info h2 { text-align: center; }
+            .ficha-meta { justify-content: center; }
+            .ficha-precio { text-align: center; }
+            .ficha-actions { flex-direction: column; width: 100%; gap: 8px; }
+            .ficha-actions .btn { width: 100%; justify-content: center; min-height: 46px; }
+        }
+        @media (orientation: landscape) and (max-height: 520px) {
+            .cart-panel { top: 0; bottom: 0; right: 0; left: auto; width: min(420px, 60vw); max-height: 100%; border-radius: 16px 0 0 16px; transform: translateX(100%); }
+            .cart-panel.open { transform: translateX(0); }
+            .fab-container { flex-direction: row; gap: 10px; }
+        }
+        @media (min-width: 1600px) {
+            .header, .promo-banner, .search-container, .grid, .home-section, .footer-copyright { max-width: 1560px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo-container" onclick="volverAlInicio()">
+            <img id="logo-img" class="logo-img" src="https://raw.githubusercontent.com/pololaucha54-coder/iconos/main/logue%201.png" data-alt="https://cdn.jsdelivr.net/gh/pololaucha54-coder/iconos/logue%201.png" alt="Juegos Digitales" onerror="logoFallback(this)">
+            <div id="logo-emoji" class="logo-emoji">🎮</div>
+            <div>
+                <div class="logo-text">JUEGOS DIGITALES</div>
+                <div class="logo-subtext">Arcade Retro</div>
+            </div>
+        </div>
+        <div class="header-actions">
+            <a class="news-toggle" href="noticias.html" title="Noticias de videojuegos, hack y homebrew">📰 ARCADE NEWS</a>
+            <button id="tv-toggle" class="tv-toggle" title="Modo TV">📺</button>
+            <button id="fav-toggle" class="fav-toggle" title="Mis favoritos">❤️<span id="fav-count" class="fav-count" style="display:none;">0</span></button>
+            <button id="sound-toggle" class="sound-toggle" title="Sonido">🔊</button>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </div>
+    </div>
+
+    <!-- HOME -->
+    <div id="home-screen">
+        <div class="home-title">ELEGÍ TU <span class="hl">CONSOLA</span></div>
+        <div class="home-subtitle">INSERT COIN · Seleccioná una plataforma para explorar el catálogo</div>
+
+        <div class="global-search-wrap">
+            <span class="global-search-icon">🔍</span>
+            <input type="text" id="global-search" class="global-search" placeholder="Buscar en todas las consolas..." autocomplete="off">
+            <div id="global-search-results" class="global-search-results"></div>
+        </div>
+
+        <div class="console-grid">
+            <div class="console-card card-ps2" onclick="abrirConsola('ps2')">
+                <div class="console-img-container" id="container-ps2"><div style="font-size:60px;">🎮</div></div>
+                <div class="console-name">PLAYSTATION 2</div>
+            </div>
+            <div class="console-card card-ps3" onclick="abrirConsola('ps3')">
+                <div class="console-img-container" id="container-ps3"><div style="font-size:60px;">🎮</div></div>
+                <div class="console-name">PLAYSTATION 3</div>
+            </div>
+            <div class="console-card card-ps4" onclick="abrirConsola('ps4')">
+                <div class="console-img-container" id="container-ps4"><div style="font-size:60px;">🎮</div></div>
+                <div class="console-name">PLAYSTATION 4</div>
+            </div>
+            <div class="console-card card-xbox" onclick="abrirConsola('xbox')">
+                <div class="console-img-container" id="container-xbox"><div style="font-size:60px;">🟢</div></div>
+                <div class="console-name">XBOX</div>
+            </div>
+            <div class="console-card card-wii" onclick="abrirConsola('wii')">
+                <div class="console-img-container" id="container-wii"><div style="font-size:60px;">🎮</div></div>
+                <div class="console-name">NINTENDO WII</div>
+            </div>
+        </div>
+
+        <div class="home-section">
+            <div class="home-section-title">🔥 LO MÁS PEDIDO</div>
+            <div id="home-top-row" class="home-row"><div class="home-row-empty">Cargando destacados...</div></div>
+        </div>
+
+        <div class="home-section" id="home-recientes-section" style="display:none;">
+            <div class="home-section-title">👀 VISTOS RECIENTEMENTE</div>
+            <div id="home-recent-row" class="home-row"></div>
+        </div>
+
+        <div class="home-section">
+            <div class="home-section-title">🆕 RECIÉN LLEGADOS</div>
+            <div id="home-new-row" class="home-row"><div class="home-row-empty">Cargando novedades...</div></div>
+        </div>
+
+        <button class="pedir-home" onclick="abrirPedido()">
+            <span class="pedir-ico">🔎</span>
+            <span><strong>¿NO ENCONTRÁS TU JUEGO?</strong><span class="t">Pedilo acá y te lo conseguimos</span></span>
+        </button>
+
+        <div class="faq-section">
+            <div class="faq-title">❓ PREGUNTAS FRECUENTES</div>
+            <div id="faq-container"></div>
+        </div>
+
+        <div class="footer-copyright">
+            <strong>© 2026 JUEGOS DIGITALES</strong><br>
+            Todos los derechos reservados.
+            <span class="legal">
+                El diseño, estructura, código, carátulas y elementos gráficos de este sitio son propiedad exclusiva de Juegos Digitales.
+                Queda prohibida su reproducción total o parcial sin autorización expresa.<br>
+                Sitio creado y desarrollado por <a href="https://wa.me/5492975015255" target="_blank" rel="noopener">Juegos Digitales</a>.
+            </span>
+        </div>
+    </div>
+
+    <!-- PS2 -->
+    <div id="eco-ps2" class="ecosystem ps2-theme">
+        <div class="eco-top"><button class="back-btn" onclick="volverAlInicio()">← VOLVER</button><button class="pedir-link" onclick="abrirPedido('ps2')">📩 PEDIR JUEGO</button></div>
+        <div class="promo-banner promo-ps2">⚡ PRECIOS PS2: Llevá todos los juegos que quieras por solo $10.000</div>
+        <div class="search-container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('ps2','todos')">📀 CATÁLOGO</button>
+                <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('ps2','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('ps2','promociones')">🎁 PROMOS</button>
+                <button class="tab-btn" data-tab="emuladores" onclick="cambiarTab('ps2','emuladores')">🖥️ EMULADORES</button>
+                <button class="tab-btn" data-tab="retrocompatibilidad" onclick="cambiarTab('ps2','retrocompatibilidad')">🔄 RETROCOMPATIBILIDAD</button>
+            </div>
+            <div class="filtros-ps2" id="filtros-ps2">
+                <div class="search-row">
+                    <input type="text" id="search-ps2" class="search-bar" placeholder="🔍 Buscar juego de PS2..." oninput="buscar('ps2', this.value)">
+                    <button class="btn-refresh" onclick="cargarTodo(true)">🔄</button>
+                </div>
+                <div class="categories" id="cats-ps2"></div>
+            </div>
+        </div>
+        <div id="grid-ps2" class="grid"></div>
+    </div>
+
+    <!-- PS3 -->
+    <div id="eco-ps3" class="ecosystem ps3-theme">
+        <div class="eco-top"><button class="back-btn" onclick="volverAlInicio()">← VOLVER</button><button class="pedir-link" onclick="abrirPedido('ps3')">📩 PEDIR JUEGO</button></div>
+        <div class="promo-banner promo-ps3">⚡ PRECIOS PS3: 1 juego x $1.500 · Combo 3 x $3.500</div>
+        <div class="search-container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('ps3','todos')">💿 CATÁLOGO</button>
+                <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('ps3','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('ps3','promociones')">🎁 PROMOS</button>
+            </div>
+            <div class="filtros-ps3" id="filtros-ps3">
+                <div class="search-row">
+                    <input type="text" id="search-ps3" class="search-bar" placeholder="🔍 Buscar juego de PS3..." oninput="buscar('ps3', this.value)">
+                    <button class="btn-refresh" onclick="cargarTodo(true)">🔄</button>
+                </div>
+                <div class="categories" id="cats-ps3"></div>
+            </div>
+        </div>
+        <div id="grid-ps3" class="grid"></div>
+    </div>
+
+    <!-- PS4 -->
+    <div id="eco-ps4" class="ecosystem ps4-theme">
+        <div class="eco-top"><button class="back-btn" onclick="volverAlInicio()">← VOLVER</button><button class="pedir-link" onclick="abrirPedido('ps4')">📩 PEDIR JUEGO</button></div>
+        <div class="search-container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('ps4','todos')">🎮 CATÁLOGO</button>
+                <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('ps4','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('ps4','promociones')">🎁 PROMOS</button>
+            </div>
+            <div class="filtros-ps4" id="filtros-ps4">
+                <div class="search-row">
+                    <input type="text" id="search-ps4" class="search-bar" placeholder="🔍 Buscar juego de PS4..." oninput="buscar('ps4', this.value)">
+                    <button class="btn-refresh" onclick="cargarTodo(true)">🔄</button>
+                </div>
+                <div class="categories" id="cats-ps4"></div>
+            </div>
+        </div>
+        <div id="grid-ps4" class="grid"></div>
+    </div>
+
+    <!-- XBOX -->
+    <div id="eco-xbox" class="ecosystem xbox-theme">
+        <div class="eco-top"><button class="back-btn" onclick="volverAlInicio()">← VOLVER</button><button class="pedir-link" onclick="abrirPedido('xbox')">📩 PEDIR JUEGO</button></div>
+        <div class="promo-banner promo-xbox">⚡ PRECIOS XBOX: 1 juego x $1.500 · Combo 3 x $3.500</div>
+        <div class="search-container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('xbox','todos')">🟢 CATÁLOGO</button>
+                <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('xbox','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('xbox','promociones')">🎁 PROMOS</button>
+            </div>
+            <div class="filtros-xbox" id="filtros-xbox">
+                <div class="search-row">
+                    <input type="text" id="search-xbox" class="search-bar" placeholder="🔍 Buscar juego de Xbox..." oninput="buscar('xbox', this.value)">
+                    <button class="btn-refresh" onclick="cargarTodo(true)">🔄</button>
+                </div>
+                <div class="categories" id="cats-xbox"></div>
+            </div>
+        </div>
+        <div id="grid-xbox" class="grid"></div>
+    </div>
+
+    <!-- WII -->
+    <div id="eco-wii" class="ecosystem wii-theme">
+        <div class="eco-top"><button class="back-btn" onclick="volverAlInicio()">← VOLVER</button><button class="pedir-link" onclick="abrirPedido('wii')">📩 PEDIR JUEGO</button></div>
+        <div class="promo-banner promo-wii">⚡ PRECIOS WII: Llevá todos los juegos que quieras por solo $10.000</div>
+        <div class="search-container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('wii','todos')">🎮 CATÁLOGO</button>
+                <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('wii','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('wii','promociones')">🎁 PROMOS</button>
+            </div>
+            <div class="filtros-wii" id="filtros-wii">
+                <div class="search-row">
+                    <input type="text" id="search-wii" class="search-bar" placeholder="🔍 Buscar juego de Wii..." oninput="buscar('wii', this.value)">
+                    <button class="btn-refresh" onclick="cargarTodo(true)">🔄</button>
+                </div>
+                <div class="categories" id="cats-wii"></div>
+            </div>
+        </div>
+        <div id="grid-wii" class="grid"></div>
+    </div>
+
+    <!-- FAB -->
+    <div class="fab-container">
+        <button class="fab fab-share" onclick="compartirCatalogo()" title="Compartir catálogo">🔗</button>
+        <button id="cart-fab" class="fab fab-cart" onclick="abrirCarrito()">🛒<span id="cart-badge" class="badge-count" style="display:none;">0</span></button>
+    </div>
+
+    <!-- CARRITO -->
+    <div id="cart-overlay" class="cart-overlay" onclick="cerrarCarrito()"></div>
+    <aside id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+            <h2>🛒 MI PEDIDO</h2>
+            <div class="cart-header-actions">
+                <button id="btn-clear-cart" class="btn-clear" onclick="vaciarCarrito()" style="display:none;">VACIAR</button>
+                <button class="cart-close" onclick="cerrarCarrito()">&times;</button>
+            </div>
+        </div>
+        <div id="cart-items" class="cart-body">
+            <p style="text-align:center; color:var(--text-muted); margin-top:20px;">El carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div id="cart-breakdown" class="cart-breakdown"></div>
+            <div id="cart-total" class="cart-total"></div>
+            <button id="pay-btn" class="btn-pay" style="display:none;" onclick="pagarPorWhatsApp()">📱 PAGAR POR WHATSAPP</button>
+        </div>
+    </aside>
+
+    <!-- FAVORITOS -->
+    <div id="fav-overlay" class="cart-overlay" onclick="cerrarFavoritos()"></div>
+    <aside id="fav-panel" class="fav-panel">
+        <div class="fav-header">
+            <h2>❤️ MIS FAVORITOS</h2>
+            <button class="cart-close" onclick="cerrarFavoritos()">&times;</button>
+        </div>
+        <div id="fav-items" class="fav-body">
+            <p class="fav-empty">Todavía no guardaste ningún favorito.</p>
+        </div>
+    </aside>
+
+    <!-- MODO TV -->
+    <div id="tv-mode" class="tv-mode" onclick="salirModoTV()">
+        <div class="tv-roll"></div>
+        <div class="tv-noise"></div>
+        <div class="tv-vignette"></div>
+        <div class="tv-logo">JUEGOS DIGITALES · MODO TV</div>
+        <button class="tv-close" onclick="event.stopPropagation(); salirModoTV()" aria-label="Cerrar modo TV">&times;</button>
+        <div class="tv-content" id="tv-content"></div>
+        <div class="tv-dots" id="tv-dots"></div>
+        <div class="tv-hint">👆 TOCÁ EN CUALQUIER LADO PARA VOLVER AL CATÁLOGO</div>
+        <div class="tv-progress" id="tv-progress"></div>
+    </div>
+
+    <!-- PEDIDO -->
+    <div id="pedido-overlay" class="pedido-overlay" onclick="if (event.target === this) cerrarPedido()">
+        <div class="pedido-modal" role="dialog" aria-modal="true">
+            <div class="pedido-head">
+                <h2>📩 PEDIR JUEGO</h2>
+                <button class="cart-close" onclick="cerrarPedido()" aria-label="Cerrar">&times;</button>
+            </div>
+            <p class="pedido-sub">¿No encontraste lo que buscabas? Contanos cuál es y te lo conseguimos.</p>
+            <label for="pedido-plataforma">PLATAFORMA</label>
+            <select id="pedido-plataforma">
+                <option value="">Elegí la plataforma…</option>
+                <option value="ps2">PlayStation 2</option>
+                <option value="ps3">PlayStation 3</option>
+                <option value="ps4">PlayStation 4</option>
+                <option value="xbox">Xbox</option>
+                <option value="wii">Nintendo Wii</option>
+                <option value="otra">Otra / No estoy seguro</option>
+            </select>
+            <label for="pedido-texto">JUEGO O DESCRIPCIÓN</label>
+            <textarea id="pedido-texto" rows="4" maxlength="500" placeholder="Ej: Gran Turismo 4..."></textarea>
+            <div id="pedido-error" class="pedido-error" role="alert"></div>
+            <button class="btn-pay" onclick="enviarPedido()">📱 ENVIAR POR WHATSAPP</button>
+        </div>
+    </div>
+
+    <!-- ZOOM -->
+    <div id="zoom-modal" class="zoom-modal" onclick="cerrarZoom()">
+        <button class="zoom-close" aria-label="Cerrar">&times;</button>
+        <div class="zoom-img-wrap">
+            <img id="zoom-img" src="" alt="Portada ampliada">
+            <div class="img-shield"></div>
+        </div>
+    </div>
+
+    <!-- FICHA -->
+    <div id="ficha-overlay" class="ficha-overlay" onclick="if (event.target === this) cerrarFicha()">
+        <div class="ficha-modal" role="dialog" aria-modal="true">
+            <button class="ficha-close" onclick="cerrarFicha()" aria-label="Cerrar">&times;</button>
+            <div class="ficha-top">
+                <div class="ficha-cover" id="ficha-cover" onclick="abrirZoomFicha()" title="Tocá para ampliar">
+                    <img id="ficha-img" src="" alt="">
+                    <div class="img-shield"></div>
+                </div>
+                <div class="ficha-info">
+                    <h2 id="ficha-titulo"></h2>
+                    <div id="ficha-meta" class="ficha-meta"></div>
+                    <p id="ficha-sinopsis" class="ficha-sinopsis"></p>
+                    <div id="ficha-precio" class="ficha-precio"></div>
+                    <div class="ficha-actions">
+                        <button id="ficha-btn-add" class="btn btn-add">+ AGREGAR AL PEDIDO</button>
+                        <button id="ficha-btn-fav" class="btn ficha-btn-fav">❤️ FAVORITO</button>
+                        <a id="ficha-btn-share" class="btn ficha-btn-share" onclick="compartirJuego()">📲 COMPARTIR</a>
+                        <a id="ficha-btn-video" class="btn btn-video" target="_blank" rel="noopener">▶ VER VIDEO</a>
+                    </div>
+                </div>
+            </div>
+            <div class="ficha-similares" id="ficha-similares-wrap">
+                <h3>🎮 JUEGOS SIMILARES</h3>
+                <div id="ficha-similares" class="similares-row"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ===================================================================
+           DISEÑO Y DESARROLLO: Juegos Digitales – Arcade Retro
+           © 2026 Juegos Digitales. Todos los derechos reservados.
+           =================================================================== */
+
+        console.log('%c© 2026 JUEGOS DIGITALES – Arcade Retro', 'color:#00f0ff; font-size:16px; font-weight:bold;');
+        console.log('%cDiseño y desarrollo: Juegos Digitales.', 'color:#ff2bd6; font-size:12px; font-weight:bold;');
+        console.log('%cTodas las carátulas son propiedad de Juegos Digitales.', 'color:#ffe600; font-size:11px;');
+
+        // ===== PROTECCIÓN DE CARÁTULAS =====
+        document.addEventListener('contextmenu', e => { if (e.target.tagName === 'IMG') { e.preventDefault(); return false; } }, true);
+        document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') { e.preventDefault(); return false; } }, true);
+        document.addEventListener('selectstart', e => { if (e.target.tagName === 'IMG') { e.preventDefault(); return false; } }, true);
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); return false; }
+            if (e.key === 'F12') { e.preventDefault(); return false; }
+            if ((e.ctrlKey || e.metaKey) && e.shiftKey && ['I','J','C'].includes(e.key.toUpperCase())) { e.preventDefault(); return false; }
+            if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'u') { e.preventDefault(); return false; }
+        });
+
+        // ===== CONFIG =====
+        const USER_GITHUB = "pololaucha54-coder";
+        const REPO_PS2 = "covers-ps2";
+        const REPO_PS3_1 = "cover-ps3";
+        const REPO_PS3_2 = "covers-ps3";
+        const REPO_XBOX = "covers-xbox";
+        const REPO_WII = "covers-Wii";
+        const REPO_PS4 = "covers-ps4";
+        const REPO_ICONOS = "iconos";
+
+        const WHATSAPP_NUMERO = "5492975015255";
+        const TTL_CACHE_MS = 10 * 60 * 1000;
+        const TTL_INDICE_MS = 24 * 60 * 60 * 1000;
+
+        const TV_MODO_QUE_MOSTRAR = "top_y_novedades";
+        const TV_SEGUNDOS_POR_JUEGO = 5;
+        const TV_EFECTOS_CRT = true;
+
+        const VIDEOS_FIJOS = [
+            { repo: REPO_PS2, contiene: ['n64', 'nintendo 64'], url: 'https://www.youtube.com/watch?v=osbbLAdpwZI' }
+        ];
+
+        const PRECIO_PS2 = 10000;
+        const PRECIO_PS3_UNITARIO = 1500;
+        const PRECIO_PS3_COMBO = 3500;
+        const PRECIO_XBOX_UNITARIO = 1500;
+        const PRECIO_XBOX_COMBO = 3500;
+        const PRECIO_WII = 10000;
+
+        const PROMOS = [
+            { nombre: 'Promos Xbox', repo: [REPO_XBOX], modo: 'escalon', unit: 5000, multi: 3000, etiqueta: '$5.000 · $3.000 c/u si llevás 2 o más', items: [/retro ?arch/, /god ?stix/, /nexus/, /x ?cloud/, /\bn64\b/] },
+            { nombre: 'Flash Xbox', repo: [REPO_XBOX], modo: 'fijo', unit: 15000, etiqueta: '$15.000', items: [/fla(sh|hs)/] },
+            { nombre: 'Promos Wii', repo: [REPO_WII], modo: 'escalon', unit: 5000, multi: 3000, etiqueta: '$5.000 · $3.000 c/u si llevás 2 o más', items: [/\bsnes\b/, /mega ?drive/, /\bnes\b/, /\bn64\b/, /game ?cube/, /game ?boy/, /atari/] },
+            { nombre: 'Promos PS3', repo: [REPO_PS3_1, REPO_PS3_2], modo: 'fijo', unit: 5000, etiqueta: '$5.000', items: [/\bhen\b/, /\btiendas?\b/] },
+            { nombre: 'Flash PS4', repo: [REPO_PS4], modo: 'fijo', unit: 20000, nota: '1 juego a elección incluido', etiqueta: '$20.000 + 1 juego a elección incluido', items: [/fla(sh|hs)/] },
+            { nombre: 'Emuladores PS4', repo: [REPO_PS4], modo: 'fijo', unit: 5000, multi: 3000, desde: 3, etiqueta: '$5.000 c/u · $3.000 c/u si llevás 3 o más', items: [/rpcs3/, /dawn ?station/, /\bps1\b/, /crema/, /dolphin/] }
+        ];
+
+        const FAQ_DATA = [
+            { q: '¿Cómo pago?', a: 'Seleccioná los juegos que quieras, tocá el carrito 🛒 y luego "PAGAR POR WHATSAPP". Te abrimos un chat con el resumen del pedido. Ahí te pasamos los datos para transferir.' },
+            { q: '¿Cómo recibo el juego?', a: 'Una vez confirmado el pago, te enviamos el link de descarga por el mismo chat de WhatsApp. Todos los juegos son digitales.' },
+            { q: '¿Qué pasa si un juego no funciona?', a: 'Escribinos por WhatsApp y lo revisamos juntos. Si no se puede solucionar, te devolvemos el dinero o te cambiamos por otro juego.' },
+            { q: '¿Puedo pedir un juego que no está en el catálogo?', a: 'Sí. Tocá el botón "¿NO ENCONTRÁS TU JUEGO?" y completá el formulario. Te lo conseguimos si está disponible.' },
+            { q: '¿Los juegos son originales?', a: 'Sí, todos son versiones digitales originales y verificadas. No vendemos copias piratas.' },
+            { q: '¿Cómo sé qué juego es?', a: 'Tocá la portada de cualquier juego para abrir su ficha completa: sinopsis, precio, video y juegos similares.' }
+        ];
+
+        // ===== SINOPSIS LOCAL =====
+        const SINOPSIS_PLANTILLAS = {
+            'GTA': t => `${t} es un clásico de mundo abierto de Rockstar. Explorá la ciudad, cumplí misiones y hacete dueño de las calles en una de las sagas más icónicas del gaming.`,
+            'Dragon Ball': t => `${t} te sumerge en el universo de Goku y compañía: combates espectaculares, transformaciones y torneos legendarios. Un imprescindible para fans del anime.`,
+            'Sonic': t => `${t} trae la velocidad del erizo azul de SEGA: niveles vertiginosos, anillos y desafíos clásicos que definieron una era.`,
+            'Resident Evil': t => `${t} es survival horror puro de Capcom: atmósfera opresiva, puzzles y criaturas que te van a poner los pelos de punta.`,
+            'Fútbol': t => `${t} te pone en la cancha: equipos licenciados, torneos y jugadas que definen campeonatos. Fútbol virtual en su máxima expresión.`,
+            'Carreras': t => `${t} es velocidad sobre ruedas: circuitos, autos y rivales al límite. Domina cada curva y cruzá primero la meta.`,
+            'Acción': t => `${t} combina acción frenética, combates y narrativa intensa. Un título pensado para quienes buscan adrenalina pura.`,
+            'Infantiles': t => `${t} es diversión para toda la familia: personajes queridos, niveles coloridos y jugabilidad accesible para los más chicos.`,
+            'Mario Bros': t => `${t} trae al fontanero más famoso de Nintendo: plataformas, power-ups y aventuras que marcaron generaciones.`,
+            'Otros': t => `${t} es parte del catálogo digital de Juegos Digitales. Un título seleccionado para que disfrutes en tu consola. Consultanos por WhatsApp si querés más detalles.`
+        };
+
+        function generarSinopsisLocal(titulo, categoria, consola) {
+            const cat = categoria || 'Otros';
+            const plantilla = SINOPSIS_PLANTILLAS[cat] || SINOPSIS_PLANTILLAS['Otros'];
+            const consolaLabel = (consola || '').toUpperCase();
+            return `${plantilla(titulo)}\n\nDisponible para ${consolaLabel}. Entrega digital inmediata tras confirmar el pago.`;
+        }
+
+        // ===== HELPERS =====
+        function normTxt(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+        function fmt(n) { return (n || 0).toLocaleString('es-AR'); }
+
+        function grupoPromo(item) {
+            if (item.tipo !== 'promocion') return null;
+            const t = normTxt(item.title);
+            const candidatas = PROMOS.filter(p => p.repo.includes(item.repo) && p.items.some(re => re.test(t)));
+            if (candidatas.length === 0) return null;
+            candidatas.sort((a, b) => {
+                const score = p => (p.desde ? 3 : 0) + (p.modo === 'fijo' ? 1 : 0);
+                return score(b) - score(a);
+            });
+            return candidatas[0];
+        }
+
+        function precioPromo(p, n) {
+            if (!p || n < 1) return 0;
+            if (p.modo === 'escalon') return n === 1 ? p.unit : n * p.multi;
+            if (p.desde && n >= p.desde) return n * (p.multi ?? p.unit);
+            return n * p.unit;
+        }
+
+        function calcularPedido() {
+            const resultado = { total: 0, lineas: [], errores: [] };
+            try {
+                const reg = carrito.filter(i => !grupoPromo(i));
+                const packs = {
+                    ps2: { items: reg.filter(i => i.repo === REPO_PS2), precio: PRECIO_PS2, label: 'Pack PS2' },
+                    wii: { items: reg.filter(i => i.repo === REPO_WII), precio: PRECIO_WII, label: 'Pack Wii' },
+                    ps3: { items: reg.filter(i => i.repo === REPO_PS3_1 || i.repo === REPO_PS3_2), unit: PRECIO_PS3_UNITARIO, combo: PRECIO_PS3_COMBO, label: 'PS3' },
+                    xbox: { items: reg.filter(i => i.repo === REPO_XBOX), unit: PRECIO_XBOX_UNITARIO, combo: PRECIO_XBOX_COMBO, label: 'Xbox' },
+                    ps4: { items: reg.filter(i => i.repo === REPO_PS4), label: 'PS4' }
+                };
+                for (const key of ['ps2', 'wii']) {
+                    const p = packs[key];
+                    if (p.items.length > 0) {
+                        resultado.total += p.precio;
+                        resultado.lineas.push(`${p.label}: $${fmt(p.precio)}`);
+                    }
+                }
+                for (const key of ['ps3', 'xbox']) {
+                    const p = packs[key];
+                    const n = p.items.length;
+                    if (n > 0) {
+                        const combos = Math.floor(n / 3);
+                        const sueltos = n % 3;
+                        const sub = combos * p.combo + sueltos * p.unit;
+                        resultado.total += sub;
+                        const detalle = combos > 0 ? `${combos} combo(s) + ${sueltos} suelto(s)` : `${n} suelto(s)`;
+                        resultado.lineas.push(`${p.label} (${n} juegos, ${detalle}): $${fmt(sub)}`);
+                    }
+                }
+                if (packs.ps4.items.length > 0) resultado.lineas.push(`PS4 (${packs.ps4.items.length} juegos): cotización por WhatsApp`);
+                PROMOS.forEach(p => {
+                    const items = carrito.filter(i => grupoPromo(i) === p);
+                    const n = items.length;
+                    if (n > 0) {
+                        const sub = precioPromo(p, n);
+                        if (!Number.isFinite(sub) || sub < 0) { resultado.errores.push(`Promo "${p.nombre}" con precio inválido`); return; }
+                        resultado.total += sub;
+                        resultado.lineas.push(`${p.nombre} (${n}): $${fmt(sub)}${p.nota ? ' – ' + p.nota : ''}`);
+                    }
+                });
+                if (!Number.isFinite(resultado.total) || resultado.total < 0) { resultado.errores.push('Total inválido'); resultado.total = 0; }
+            } catch (e) { console.error('[calcularPedido]', e); resultado.errores.push('Error calculando el pedido'); }
+            return resultado;
+        }
+
+        function testPromos() {
+            const casos = [
+                ['PS2: 1 juego → $10.000', [{ repo: REPO_PS2, title: 'GTA San Andreas', tipo: 'catalogo' }], 10000],
+                ['PS2: 5 juegos → $10.000', Array(5).fill(0).map((_, i) => ({ repo: REPO_PS2, title: `Juego ${i}`, tipo: 'catalogo' })), 10000],
+                ['PS3: 1 juego → $1.500', [{ repo: REPO_PS3_1, title: 'God of War 3', tipo: 'catalogo' }], 1500],
+                ['PS3: 3 juegos → $3.500', Array(3).fill(0).map((_, i) => ({ repo: REPO_PS3_1, title: `Juego ${i}`, tipo: 'catalogo' })), 3500],
+                ['PS3: 4 juegos → $5.000', Array(4).fill(0).map((_, i) => ({ repo: REPO_PS3_1, title: `Juego ${i}`, tipo: 'catalogo' })), 5000],
+                ['PS3: 6 juegos → $7.000', Array(6).fill(0).map((_, i) => ({ repo: REPO_PS3_1, title: `Juego ${i}`, tipo: 'catalogo' })), 7000],
+                ['Xbox: 2 escalón → $6.000', [{ repo: REPO_XBOX, title: 'Retro Arch', tipo: 'promocion' }, { repo: REPO_XBOX, title: 'N64 Pack', tipo: 'promocion' }], 6000],
+                ['Xbox: 1 normal → $1.500', [{ repo: REPO_XBOX, title: 'Halo 3', tipo: 'catalogo' }], 1500],
+                ['Wii: 10 juegos → $10.000', Array(10).fill(0).map((_, i) => ({ repo: REPO_WII, title: `Juego ${i}`, tipo: 'catalogo' })), 10000],
+                ['PS4 Flash: 1 → $20.000', [{ repo: REPO_PS4, title: 'Flash PS4', tipo: 'promocion' }], 20000],
+                ['PS4 Emuladores: 3 → $9.000', Array(3).fill(0).map((_, i) => ({ repo: REPO_PS4, title: `RPCS3 v${i}`, tipo: 'promocion' })), 9000],
+                ['Carrito vacío → $0', [], 0]
+            ];
+            let ok = 0, fail = 0;
+            const carritoOriginal = carrito;
+            console.group('🧪 Tests de cálculo');
+            casos.forEach(([desc, items, esperado]) => {
+                carrito = items;
+                const r = calcularPedido();
+                const paso = r.total === esperado && r.errores.length === 0;
+                console.log(`%c${paso ? '✅' : '❌'} ${desc}%c → esperado $${fmt(esperado)}, obtenido $${fmt(r.total)}`,
+                    `color:${paso ? '#39ff14' : '#ff2bd6'}; font-weight:bold`, 'color:inherit');
+                paso ? ok++ : fail++;
+            });
+            console.groupEnd();
+            carrito = carritoOriginal;
+            console.log(`%c${ok}/${casos.length} tests OK${fail ? ' · ' + fail + ' fallaron' : ''}`,
+                `color:${fail ? '#ff2bd6' : '#39ff14'}; font-size:14px; font-weight:bold`);
+            return { ok, fail };
+        }
+        window.testPromos = testPromos;
+
+        // ===== ESTADO =====
+        let datosPS2 = [], datosPS3 = [], datosXbox = [], datosWii = [], datosPS4 = [], carrito = [], favoritos = [], vistos = [];
+        let ramaPS2 = "main", ramaPS3 = "main", ramaXbox = "main", ramaWii = "master", ramaPS4 = "main", ramaIconos = "main";
+        const estado = {
+            ps2: { tab: 'todos', cat: 'Todos', busqueda: '' },
+            ps3: { tab: 'todos', cat: 'Todos', busqueda: '' },
+            ps4: { tab: 'todos', cat: 'Todos', busqueda: '' },
+            xbox: { tab: 'todos', cat: 'Todos', busqueda: '' },
+            wii: { tab: 'todos', cat: 'Todos', busqueda: '' }
+        };
+        let cargaFallida = false, ultimoFallo = 0; const avisosGrid = {};
+        let sonidoActivo = localStorage.getItem('sonido_activo') !== 'off';
+
+        const PALABRAS_TOP = ['gta san andreas', 'gta vice city', 'gta v', 'gta iv', 'gta 5', 'budokai tenkaichi 3', 'god of war', 'pes 2014', 'resident evil 4', 'the last of us', 'uncharted', 'halo', 'gears of war', 'bioshock', 'borderlands', 'mario', 'zelda', 'super smash', 'wii sports'];
+        const PALABRAS_ACCION = ['god of war', 'silent hill', 'devil may cry', '50 cent', '007 quantum', '25 to life', 'god hand', 'batman begins', 'bad boys', 'bully', 'cold fear', 'darkwatch', 'dead to rights', 'devil kings', 'el padrino', 'evil dead', 'fahrenheit', 'gladius', 'headhunter', 'just cause', 'iron man', 'killer 7', 'killzone', 'mercenarios', 'mgs 3', 'metal gear', 'nightshade', 'okami', 'prince of persia', 'quake', 'red dead', 'scarface', 'shadow', 'shinobi', 'spartan total warrior', 'spawn', 'syphon filter', 'rainbow six', 'terminator', 'punisher', 'splinter cell', 'transformers', 'true crime', 'turok', 'yakuza', 'black', 'halo', 'gears of war', 'alan wake', 'dead space', 'crysis', 'bioshock', 'borderlands', 'tomb raider', 'the witcher', 'zelda', 'metroid', 'assassins creed', 'hitman', 'gta', 'the last of us', 'uncharted', 'infamous', 'killzone', 'resistance', 'heavy rain', 'beyond two souls', 'metal gear solid', 'demons souls', 'dark souls', 'bayonetta'];
+
+        const PALABRAS_GTA = ['gta', 'grand theft auto', 'san andreas', 'vice city', 'chinatown wars', 'liberty city stories', 'vice city stories'];
+        function esGTA(titulo) { const t = normTxt(titulo); return PALABRAS_GTA.some(p => t.includes(p)); }
+
+        const CATS_PS2 = ['Todos', 'GTA', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
+        const CATS_GENERAL = ['Todos', 'Mario Bros', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
+        function categoriasDe(consola) { return consola === 'ps2' ? CATS_PS2 : CATS_GENERAL; }
+
+        // ===== AUDIO =====
+        function crearContextoAudio() { try { return new (window.AudioContext || window.webkitAudioContext)(); } catch(e) { return null; } }
+        function beep(freqs, dur = 0.2, vol = 0.08) {
+            if (!sonidoActivo) return;
+            const ctx = crearContextoAudio(); if (!ctx) return;
+            const osc = ctx.createOscillator(), gain = ctx.createGain();
+            osc.connect(gain); gain.connect(ctx.destination);
+            osc.type = 'square';
+            freqs.forEach((f, i) => osc.frequency.setValueAtTime(f, ctx.currentTime + i * (dur / freqs.length)));
+            gain.gain.setValueAtTime(vol, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+            osc.start(); osc.stop(ctx.currentTime + dur);
+        }
+        function reproducirSonido() { beep([880, 1320], 0.2); }
+        function sonidoSeleccion() { beep([523, 784, 1046], 0.28, 0.09); }
+        function sonidoTab() { beep([1200, 700], 0.1, 0.07); }
+        function sonidoVolver() { beep([1046, 784, 523], 0.25); }
+
+        function mostrarSkeleton(gridId, cantidad = 8) {
+            const grid = document.getElementById(gridId);
+            if (!grid) return;
+            let html = '';
+            for (let i = 0; i < cantidad; i++) html += `<div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-info"><div class="skeleton-line"></div><div class="skeleton-line short"></div></div></div>`;
+            grid.innerHTML = html;
+        }
+
+        // ===== CARGA DESDE GITHUB =====
+        const motivosCarga = {};
+        const indiceCache = {};
+
+        async function listarRepo(repo, forceRefresh = false) {
+            delete motivosCarga[repo];
+            const mem = indiceCache[repo];
+            if (!forceRefresh && mem && (Date.now() - mem.ts) < TTL_INDICE_MS) return { paths: mem.paths, rama: mem.rama, fuente: 'memoria' };
+
+            const lsKey = `indice_${repo}`, lsTimeKey = `indice_time_${repo}`;
+            if (!forceRefresh) {
+                try {
+                    const cached = JSON.parse(localStorage.getItem(lsKey) || 'null');
+                    const ts = parseInt(localStorage.getItem(lsTimeKey) || '0', 10);
+                    if (cached && Array.isArray(cached.paths) && (Date.now() - ts) < TTL_INDICE_MS) {
+                        indiceCache[repo] = { paths: cached.paths, rama: cached.rama || 'HEAD', ts };
+                        return { paths: cached.paths, rama: cached.rama || 'HEAD', fuente: 'localStorage' };
+                    }
+                } catch(e) {}
+            }
+
+            try {
+                const r = await fetch(`https://raw.githubusercontent.com/${USER_GITHUB}/${repo}/HEAD/indice.json`, { cache: forceRefresh ? 'reload' : 'default' });
+                if (r.ok) {
+                    const j = await r.json();
+                    if (j && Array.isArray(j.paths) && j.paths.length > 0) {
+                        const rama = j.rama || 'HEAD';
+                        indiceCache[repo] = { paths: j.paths, rama, ts: Date.now() };
+                        try { localStorage.setItem(lsKey, JSON.stringify({ paths: j.paths, rama })); localStorage.setItem(lsTimeKey, Date.now().toString()); } catch(e) {}
+                        return { paths: j.paths, rama, fuente: 'indice.json' };
+                    }
+                }
+            } catch(e) {}
+
+            try {
+                const r = await fetch(`https://api.github.com/repos/${USER_GITHUB}/${repo}/git/trees/HEAD?recursive=1`, { cache: 'no-store' });
+                if (r.ok) {
+                    const data = await r.json();
+                    if (data.truncated) { motivosCarga[repo] = 'GitHub truncó la lista'; }
+                    else {
+                        const paths = (data.tree || []).filter(x => x.type === 'blob').map(x => x.path);
+                        indiceCache[repo] = { paths, rama: 'HEAD', ts: Date.now() };
+                        return { paths, rama: 'HEAD', fuente: 'github-api' };
+                    }
+                } else if (r.status === 404) { return { noExiste: true }; }
+                else { motivosCarga[repo] = (r.status === 403 || r.status === 429) ? 'GitHub bloqueó por exceso de uso' : `GitHub respondió ${r.status}`; }
+            } catch(e) { motivosCarga[repo] = 'sin conexión con GitHub'; }
+
+            for (const rama of ['main', 'master', 'HEAD']) {
+                try {
+                    const r = await fetch(`https://data.jsdelivr.com/v1/packages/gh/${USER_GITHUB}/${repo}@${rama}?structure=flat`);
+                    if (r.ok) {
+                        const j = await r.json();
+                        if (j && Array.isArray(j.files)) {
+                            const paths = j.files.map(f => f.name.replace(/^\//, '')).filter(Boolean);
+                            if (paths.length > 0) {
+                                indiceCache[repo] = { paths, rama, ts: Date.now() };
+                                return { paths, rama, fuente: 'jsdelivr' };
+                            }
+                        }
+                    }
+                } catch(e) {}
+            }
+            return null;
+        }
+
+        async function cargarIconos() {
+            try {
+                const lista = await listarRepo(REPO_ICONOS);
+                if (!lista || lista.noExiste) return;
+                ramaIconos = lista.rama;
+                const extValidas = /\.(jpg|jpeg|png|gif|webp|svg|jfif|avif)$/i;
+                const imagenes = lista.paths.filter(p => !p.includes('/') && extValidas.test(p));
+                let imgPS2 = null, imgPS3 = null, imgXbox = null, imgWii = null, imgPS4 = null;
+                imagenes.forEach(archivo => {
+                    const nombre = archivo.toLowerCase();
+                    const url = `https://raw.githubusercontent.com/${USER_GITHUB}/${REPO_ICONOS}/${ramaIconos}/${encodeURIComponent(archivo)}`;
+                    if (nombre.includes('ps4') || nombre.includes('playstation 4')) imgPS4 = url;
+                    else if (nombre.includes('ps3') || nombre.includes('playstation 3')) imgPS3 = url;
+                    else if (nombre.includes('ps2') || nombre.includes('play')) imgPS2 = url;
+                    if (nombre.includes('xbox')) imgXbox = url;
+                    if (nombre.includes('wii') || nombre.includes('nintendo')) imgWii = url;
+                });
+                if (imgPS2) document.getElementById('container-ps2').innerHTML = `<img src="${imgPS2}">`;
+                if (imgPS3) document.getElementById('container-ps3').innerHTML = `<img src="${imgPS3}">`;
+                if (imgXbox) document.getElementById('container-xbox').innerHTML = `<img src="${imgXbox}">`;
+                if (imgWii) document.getElementById('container-wii').innerHTML = `<img src="${imgWii}">`;
+                if (imgPS4) document.getElementById('container-ps4').innerHTML = `<img src="${imgPS4}">`;
+            } catch(e) {}
+        }
+
+        function abrirConsola(consola) {
+            sonidoSeleccion();
+            document.getElementById('home-screen').style.display = 'none';
+            const eco = document.getElementById('eco-' + consola);
+            if (eco) eco.classList.add('active');
+            const datos = datosDeConsola(consola);
+            if (datos.length === 0) cargarTodo(); else renderConsola(consola);
+            window.scrollTo(0, 0);
+        }
+        window.abrirConsola = abrirConsola;
+
+        function volverAlInicio() {
+            sonidoVolver();
+            document.getElementById('home-screen').style.display = 'flex';
+            ['ps2','ps3','ps4','xbox','wii'].forEach(c => {
+                const el = document.getElementById('eco-' + c);
+                if (el) el.classList.remove('active');
+            });
+            document.getElementById('global-search').value = '';
+            document.getElementById('global-search-results').classList.remove('open');
+        }
+        window.volverAlInicio = volverAlInicio;
+
+        function limpiarNombre(archivo) {
+            let n = archivo.replace(/\.(jpg|jpeg|png|gif|webp|jfif|avif)$/i, '');
+            n = n.replace(/[_-]/g, ' ').replace(/\[.*?\]/g, '').replace(/\(.*?\)/g, '');
+            return n.replace(/\s+/g, ' ').trim();
+        }
+
+        function obtenerCategoria(titulo) {
+            const t = titulo.toLowerCase();
+            if (esGTA(titulo)) return 'GTA';
+            if (t.includes('mario')) return 'Mario Bros';
+            if (t.includes('dragon ball') || t.includes('dragonball') || t.includes('dbz') || t.includes('piccolo') || t.includes('budokai')) return 'Dragon Ball';
+            if (t.includes('resident evil') || t.includes('residen evil')) return 'Resident Evil';
+            if (t.includes('sonic') && !t.includes('hypersonic') && !t.includes('hsx')) return 'Sonic';
+            if (t.includes('fifa') || t.includes('pes') || t.includes('efootball') || t.includes('wining') || t.includes('winning eleven') || t.includes('virtua pro')) return 'Fútbol';
+            if (PALABRAS_ACCION.some(p => t.includes(p))) return 'Acción';
+            if (t.includes('nfs') || t.includes('need for speed') || t.includes('burnout') || t.includes('gran turismo') || t.includes('racing') || t.includes('forza') || t.includes('rally') || t.includes('dirt') || t.includes('grid') || t.includes('motogp')) return 'Carreras';
+            if (t.includes('ben 10') || t.includes('bob esponja') || t.includes('shrek') || t.includes('cars') || t.includes('lego') || t.includes('toy story') || t.includes('minecraft') || t.includes('disney') || t.includes('kirby') || t.includes('rayman') || t.includes('just dance') || t.includes('wii play') || t.includes('wii sports')) return 'Infantiles';
+            return 'Otros';
+        }
+
+        const IMG_SIN_PORTADA = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400"><rect width="300" height="400" fill="#121a3a"/><text x="150" y="205" font-family="Arial" font-size="20" fill="#7a8bb8" text-anchor="middle">Sin portada</text></svg>');
+
+        function ramaDe(repo) {
+            if (repo === REPO_PS3_1 || repo === REPO_PS3_2) return ramaPS3;
+            if (repo === REPO_XBOX) return ramaXbox;
+            if (repo === REPO_WII) return ramaWii;
+            if (repo === REPO_PS4) return ramaPS4;
+            return ramaPS2;
+        }
+        function getCoverUrl(archivo, repo, carpeta = "") {
+            const ruta = carpeta ? `${carpeta}/${archivo}` : archivo;
+            return `https://raw.githubusercontent.com/${USER_GITHUB}/${repo}/${ramaDe(repo)}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+        }
+        function getCoverUrlAlt(archivo, repo, carpeta = "") {
+            const ruta = carpeta ? `${carpeta}/${archivo}` : archivo;
+            const ver = ramaDe(repo) === 'HEAD' ? '' : '@' + ramaDe(repo);
+            return `https://cdn.jsdelivr.net/gh/${USER_GITHUB}/${repo}${ver}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+        }
+        function imgFallback(img) {
+            if (img.dataset.alt && !img.dataset.probado) { img.dataset.probado = '1'; img.src = img.dataset.alt; return; }
+            img.onerror = null; img.src = IMG_SIN_PORTADA;
+        }
+        function logoFallback(img) {
+            if (img.dataset.alt && !img.dataset.probado) { img.dataset.probado = '1'; img.src = img.dataset.alt; return; }
+            img.style.display = 'none';
+            const emoji = document.getElementById('logo-emoji');
+            if (emoji) emoji.classList.add('visible');
+        }
+        window.logoFallback = logoFallback;
+        window.imgFallback = imgFallback;
+
+        function detectarTipo(carpeta, repo) {
+            const partes = carpeta.toLowerCase().split('/').filter(Boolean);
+            const esPS2 = (repo === REPO_PS2);
+            for (const p of partes) {
+                if (p === 'retrocompatibilidad' || p === 'retro' || p === 'retrocompatible') return 'retrocompatibilidad';
+                if (p === 'novedad' || p === 'novedades' || p === 'new' || p === 'nuevo' || p === 'nuevos' || p === 'recientes') return 'novedad';
+                if (p === 'promocion' || p === 'promociones' || p === 'promos' || p === 'promo' || p === 'ofertas' || p === 'oferta') return 'promocion';
+                if (p === 'emulador' || p === 'emuladores' || p === 'emulation' || p === 'emu' || p === 'emulador ps2' || p === 'emuladores ps2') return esPS2 ? 'emulador' : 'novedad';
+            }
+            return 'catalogo';
+        }
+
+        async function cargarTodo(forceRefresh = false) {
+            const cacheKey = 'juegos_digitales_cache_v54';
+            const cacheTimeKey = 'juegos_digitales_time_v54';
+            if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
+
+            let cacheViejo = null;
+            try { cacheViejo = JSON.parse(localStorage.getItem(cacheKey) || 'null'); } catch(e) {}
+
+            if (forceRefresh) {
+                localStorage.removeItem(cacheKey);
+                localStorage.removeItem(cacheTimeKey);
+                ['grid-ps2','grid-ps3','grid-ps4','grid-xbox','grid-wii'].forEach(id => mostrarSkeleton(id));
+            }
+
+            const cached = localStorage.getItem(cacheKey);
+            const time = localStorage.getItem(cacheTimeKey);
+            if (!forceRefresh && cached && time && (new Date().getTime() - time < TTL_CACHE_MS)) {
+                try {
+                    const parsed = JSON.parse(cached);
+                    datosPS2 = parsed.ps2 || []; datosPS3 = parsed.ps3 || []; datosXbox = parsed.xbox || []; datosWii = parsed.wii || []; datosPS4 = parsed.ps4 || [];
+                    ramaPS2 = parsed.ramaPS2 || "main"; ramaPS3 = parsed.ramaPS3 || "main"; ramaXbox = parsed.ramaXbox || "main"; ramaWii = parsed.ramaWii || "master"; ramaPS4 = parsed.ramaPS4 || "main";
+                    if (datosPS2.length || datosPS3.length || datosXbox.length || datosWii.length || datosPS4.length) { inicializarInterfaces(); return; }
+                } catch(e) {}
+            }
+
+            try {
+                const extValidas = /\.(jpg|jpeg|png|gif|webp|jfif|avif)$/i;
+                let huboError = false;
+                cargaFallida = false;
+                Object.keys(avisosGrid).forEach(k => delete avisosGrid[k]);
+
+                async function fetchRepo(repo, gridId, clave, claveRama, fr) {
+                    const respaldo = () => (cacheViejo && cacheViejo[clave] && cacheViejo[clave].length) ? { datos: cacheViejo[clave], rama: cacheViejo[claveRama] || "main" } : null;
+                    const lista = await listarRepo(repo, fr);
+                    if (lista === null) {
+                        if (respaldo()) { huboError = true; return respaldo(); }
+                        cargaFallida = true;
+                        avisosGrid[gridId] = `⚠️ No se pudieron cargar los juegos${motivosCarga[repo] ? ' (' + motivosCarga[repo] + ')' : ''}. Esperá unos minutos y tocá 🔄.`;
+                        return { datos: [], rama: "HEAD" };
+                    }
+                    if (lista.noExiste) { avisosGrid[gridId] = `❌ El repositorio "${repo}" no existe o es privado.`; return { datos: [], rama: "HEAD" }; }
+                    const archivos = lista.paths.filter(p => extValidas.test(p) && !p.toLowerCase().includes('logo') && !p.toLowerCase().includes('readme'));
+                    const datos = archivos.map(p => {
+                        const partes = p.split('/');
+                        const nombreArchivo = partes.pop();
+                        const carpeta = partes.join('/');
+                        const t = limpiarNombre(nombreArchivo);
+                        return { archivo: nombreArchivo, title: t, categoria: obtenerCategoria(t), repo, carpeta, tipo: detectarTipo(carpeta, repo), esTop: PALABRAS_TOP.some(x => t.includes(x)) };
+                    });
+                    return { datos, rama: lista.rama, fuente: lista.fuente };
+                }
+
+                let resPS3a = await fetchRepo(REPO_PS3_1, 'grid-ps3', 'ps3', 'ramaPS3', forceRefresh);
+                let resPS3 = resPS3a;
+                if (!resPS3a || resPS3a.datos.length === 0) {
+                    const resPS3b = await fetchRepo(REPO_PS3_2, 'grid-ps3', 'ps3', 'ramaPS3', forceRefresh);
+                    if (resPS3b && resPS3b.datos.length > 0) resPS3 = resPS3b;
+                    else if (!resPS3a) resPS3 = resPS3b || { datos: [], rama: "main" };
+                }
+
+                const [resPS2, resXbox, resWii, resPS4] = await Promise.all([
+                    fetchRepo(REPO_PS2, 'grid-ps2', 'ps2', 'ramaPS2', forceRefresh),
+                    fetchRepo(REPO_XBOX, 'grid-xbox', 'xbox', 'ramaXbox', forceRefresh),
+                    fetchRepo(REPO_WII, 'grid-wii', 'wii', 'ramaWii', forceRefresh),
+                    fetchRepo(REPO_PS4, 'grid-ps4', 'ps4', 'ramaPS4', forceRefresh)
+                ]);
+
+                datosPS2 = resPS2.datos.sort((a,b) => a.title.localeCompare(b.title));
+                datosPS3 = resPS3.datos.sort((a,b) => a.title.localeCompare(b.title));
+                datosXbox = resXbox.datos.sort((a,b) => a.title.localeCompare(b.title));
+                datosWii = resWii.datos.sort((a,b) => a.title.localeCompare(b.title));
+                datosPS4 = resPS4.datos.sort((a,b) => a.title.localeCompare(b.title));
+                ramaPS2 = resPS2.rama; ramaPS3 = resPS3.rama; ramaXbox = resXbox.rama; ramaWii = resWii.rama; ramaPS4 = resPS4.rama;
+
+                if (!huboError && (datosPS2.length || datosPS3.length || datosXbox.length || datosWii.length || datosPS4.length)) {
+                    localStorage.setItem(cacheKey, JSON.stringify({ ps2: datosPS2, ps3: datosPS3, xbox: datosXbox, wii: datosWii, ps4: datosPS4, ramaPS2, ramaPS3, ramaXbox, ramaWii, ramaPS4 }));
+                    localStorage.setItem(cacheTimeKey, new Date().getTime().toString());
+                }
+                ultimoFallo = cargaFallida ? Date.now() : 0;
+
+                if (console.table) {
+                    console.table({
+                        'PS2': { count: datosPS2.length, fuente: resPS2.fuente || '?' },
+                        'PS3': { count: datosPS3.length, fuente: resPS3.fuente || '?' },
+                        'Xbox': { count: datosXbox.length, fuente: resXbox.fuente || '?' },
+                        'Wii': { count: datosWii.length, fuente: resWii.fuente || '?' },
+                        'PS4': { count: datosPS4.length, fuente: resPS4.fuente || '?' }
+                    });
+                }
+
+                inicializarInterfaces();
+            } catch(e) {
+                console.error(e);
+                ['grid-ps2','grid-ps3','grid-ps4','grid-xbox','grid-wii'].forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.innerHTML = `<div class="error-box">⚠️ No se pudo cargar el catálogo. Revisá tu conexión y tocá 🔄.</div>`;
+                });
+            }
+        }
+        window.cargarTodo = cargarTodo;
+
+        function inicializarInterfaces() {
+            ['ps2','ps3','ps4','xbox','wii'].forEach(c => {
+                generarCategorias('cats-' + c, categoriasDe(c), c);
+                renderConsola(c);
+            });
+            renderFilasHome();
+            renderRecientes();
+            renderFAQ();
+        }
+
+        function datosDeConsola(consola) {
+            if (consola === 'ps2') return datosPS2;
+            if (consola === 'ps3') return datosPS3;
+            if (consola === 'ps4') return datosPS4;
+            if (consola === 'xbox') return datosXbox;
+            if (consola === 'wii') return datosWii;
+            return [];
+        }
+
+        function contarPorCategoria(datos, consola) {
+            const cats = categoriasDe(consola);
+            const conteo = {};
+            cats.forEach(c => conteo[c] = 0);
+            datos.forEach(g => {
+                const c = g.categoria || obtenerCategoria(g.title);
+                if (conteo[c] !== undefined) conteo[c]++;
+                conteo['Todos']++;
+            });
+            return conteo;
+        }
+
+        function generarCategorias(containerId, categorias, consola) {
+            const cont = document.getElementById(containerId);
+            if (!cont) return;
+            const catActual = estado[consola].cat;
+            const datos = datosDeConsola(consola);
+            const conteo = contarPorCategoria(datos, consola);
+            cont.innerHTML = categorias.map(c => {
+                const num = conteo[c] || 0;
+                return `<button class="cat-btn ${c === catActual ? 'active' : ''}" onclick="setCat('${consola}', '${c}')">${c} <span class="cat-count">(${num})</span></button>`;
+            }).join('');
+        }
+
+        function setCat(consola, cat) {
+            sonidoTab();
+            estado[consola].cat = cat;
+            generarCategorias('cats-' + consola, categoriasDe(consola), consola);
+            renderConsola(consola);
+        }
+        window.setCat = setCat;
+
+        function cambiarTab(consola, tab) {
+            sonidoTab();
+            estado[consola].tab = tab;
+            estado[consola].busqueda = '';
+            const campo = document.getElementById('search-' + consola);
+            if (campo) campo.value = '';
+            document.querySelectorAll(`#eco-${consola} .tab-btn`).forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+            const filtros = document.getElementById('filtros-' + consola);
+            if (filtros) filtros.classList.toggle('oculto', tab !== 'todos');
+            renderConsola(consola);
+        }
+        window.cambiarTab = cambiarTab;
+
+        function buscar(consola, txt) {
+            estado[consola].busqueda = txt;
+            renderConsola(consola);
+        }
+        window.buscar = buscar;
+
+        function renderConsola(consola) {
+            const grid = document.getElementById('grid-' + consola);
+            if (!grid) return;
+            const est = estado[consola];
+            const datos = datosDeConsola(consola);
+            let f = datos.filter(g => g.title.toLowerCase().includes(est.busqueda.toLowerCase()));
+            if (est.tab === 'novedades') f = f.filter(g => g.tipo === 'novedad');
+            else if (est.tab === 'promociones') f = f.filter(g => g.tipo === 'promocion');
+            else if (est.tab === 'emuladores') f = f.filter(g => g.tipo === 'emulador');
+            else if (est.tab === 'retrocompatibilidad') f = f.filter(g => g.tipo === 'retrocompatibilidad');
+            else f = f.filter(g => g.tipo === 'catalogo');
+            if (est.tab === 'todos' && est.cat !== 'Todos') f = f.filter(g => g.categoria === est.cat);
+            if (f.length === 0) { grid.innerHTML = mensajeVacio(grid.id); return; }
+            grid.innerHTML = f.map((g, i) => generarTarjeta(g).replace('<div class="card"', `<div class="card" style="animation-delay:${Math.min(i * 30, 600)}ms"`)).join('');
+        }
+
+        function mensajeVacio(gridId) {
+            if (avisosGrid[gridId]) return `<div class="error-box">${avisosGrid[gridId]}</div>`;
+            return '<div class="loading">No hay juegos en esta sección.</div>';
+        }
+
+        function precioLabel(g) {
+            if (g.tipo === 'promocion') {
+                const p = grupoPromo(g);
+                if (p) return p.etiqueta || 'PROMO';
+            }
+            if (g.repo === REPO_PS2 || g.repo === REPO_WII) return '$10.000';
+            if (g.repo === REPO_PS3_1 || g.repo === REPO_PS3_2 || g.repo === REPO_XBOX) return '$1.500';
+            return 'COTIZAR';
+        }
+
+        function generarTarjeta(g) {
+            const url = getCoverUrl(g.archivo, g.repo, g.carpeta);
+            const alt = getCoverUrlAlt(g.archivo, g.repo, g.carpeta);
+            const esFav = favoritos.some(f => f.repo === g.repo && f.archivo === g.archivo && f.carpeta === g.carpeta);
+            const enCarrito = carrito.some(c => c.repo === g.repo && c.archivo === g.archivo && c.carpeta === g.carpeta);
+            const badge = g.tipo === 'promocion' ? '<span class="badge-promo">PROMO</span>'
+                : g.esTop ? '<span class="badge-top">TOP</span>'
+                : g.tipo === 'novedad' ? '<span class="badge-new">NEW</span>' : '';
+            const video = VIDEOS_FIJOS.find(v => v.repo === g.repo && v.contiene.some(c => normTxt(g.title).includes(c)));
+            return `
+                <div class="card">
+                    <div class="card-precio">${precioLabel(g)}</div>
+                    <button class="card-fav ${esFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFavorito('${g.repo}', '${encodeURIComponent(g.archivo)}', '${encodeURIComponent(g.carpeta)}')">❤️</button>
+                    <div class="img-wrap" onclick="abrirFicha('${g.repo}', '${encodeURIComponent(g.archivo)}', '${encodeURIComponent(g.carpeta)}')">
+                        <img src="${url}" data-alt="${alt}" alt="${g.title}" loading="lazy" onerror="imgFallback(this)">
+                        <div class="img-shield"></div>
+                    </div>
+                    <div class="card-info">
+                        <div class="card-title">${g.title} ${badge}</div>
+                        <div class="btn-group">
+                            <button class="btn btn-add ${enCarrito ? 'en-carrito' : ''}" onclick="event.stopPropagation(); agregarAlCarrito('${g.repo}', '${encodeURIComponent(g.archivo)}', '${encodeURIComponent(g.carpeta)}')">
+                                ${enCarrito ? '✓ EN PEDIDO' : '+ AGREGAR'}
+                            </button>
+                            ${video ? `<a class="btn btn-video" href="${video.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">▶ VIDEO</a>` : ''}
+                        </div>
+                    </div>
+                </div>`;
+        }
+
+        function renderFilasHome() {
+            const todos = [
+                ...datosPS2.map(g => ({ ...g, _consola: 'PS2' })),
+                ...datosPS3.map(g => ({ ...g, _consola: 'PS3' })),
+                ...datosXbox.map(g => ({ ...g, _consola: 'XBOX' })),
+                ...datosWii.map(g => ({ ...g, _consola: 'WII' })),
+                ...datosPS4.map(g => ({ ...g, _consola: 'PS4' }))
+            ];
+            const top = todos.filter(g => g.esTop).slice(0, 12);
+            const contTop = document.getElementById('home-top-row');
+            if (contTop) contTop.innerHTML = top.length ? top.map(g => tarjetaFilaHome(g)).join('') : '<div class="home-row-empty">No hay destacados cargados.</div>';
+            const nuevos = todos.filter(g => g.tipo === 'novedad').slice(0, 12);
+            const contNew = document.getElementById('home-new-row');
+            if (contNew) contNew.innerHTML = nuevos.length ? nuevos.map(g => tarjetaFilaHome(g)).join('') : '<div class="home-row-empty">No hay novedades por ahora.</div>';
+        }
+
+        function tarjetaFilaHome(g) {
+            const url = getCoverUrl(g.archivo, g.repo, g.carpeta);
+            const alt = getCoverUrlAlt(g.archivo, g.repo, g.carpeta);
+            return `
+                <div class="home-row-card" onclick="abrirFicha('${g.repo}', '${encodeURIComponent(g.archivo)}', '${encodeURIComponent(g.carpeta)}')">
+                    <div class="img-wrap">
+                        <img src="${url}" data-alt="${alt}" alt="${g.title}" loading="lazy" onerror="imgFallback(this)">
+                        <div class="img-shield"></div>
+                    </div>
+                    <div class="home-row-card-info">
+                        <div class="home-row-card-title">${g.title}</div>
+                        <div class="home-row-card-console">${g._consola}</div>
+                    </div>
+                </div>`;
+        }
+
+        function renderRecientes() {
+            const sec = document.getElementById('home-recientes-section');
+            const row = document.getElementById('home-recent-row');
+            if (!sec || !row) return;
+            if (!vistos || vistos.length === 0) { sec.style.display = 'none'; return; }
+            sec.style.display = 'block';
+            row.innerHTML = vistos.slice(0, 12).map(v => {
+                const datos = datosDeConsola(v.consola);
+                const g = datos.find(x => x.archivo === v.archivo && x.repo === v.repo && x.carpeta === v.carpeta);
+                if (!g) return '';
+                return tarjetaFilaHome({ ...g, _consola: v.consola.toUpperCase() });
+            }).join('') || '<div class="home-row-empty">Sin vistos recientes.</div>';
+        }
+
+        function renderFAQ() {
+            const cont = document.getElementById('faq-container');
+            if (!cont) return;
+            cont.innerHTML = FAQ_DATA.map((f, i) => `
+                <div class="faq-item" id="faq-${i}">
+                    <button class="faq-question" onclick="toggleFAQ(${i})">${f.q}</button>
+                    <div class="faq-answer">${f.a}</div>
+                </div>`).join('');
+        }
+
+        function toggleFAQ(i) {
+            sonidoTab();
+            const item = document.getElementById('faq-' + i);
+            if (!item) return;
+            const abierto = item.classList.contains('open');
+            document.querySelectorAll('.faq-item').forEach(x => x.classList.remove('open'));
+            if (!abierto) item.classList.add('open');
+        }
+        window.toggleFAQ = toggleFAQ;
+
+        // ===== CARRITO =====
+        function repoAConsola(repo) {
+            if (repo === REPO_PS2) return 'ps2';
+            if (repo === REPO_PS3_1 || repo === REPO_PS3_2) return 'ps3';
+            if (repo === REPO_PS4) return 'ps4';
+            if (repo === REPO_XBOX) return 'xbox';
+            if (repo === REPO_WII) return 'wii';
+            return 'ps2';
+        }
+
+        function agregarAlCarrito(repo, archivoEnc, carpetaEnc) {
+            const archivo = decodeURIComponent(archivoEnc);
+            const carpeta = decodeURIComponent(carpetaEnc);
+            if (carrito.some(c => c.repo === repo && c.archivo === archivo && c.carpeta === carpeta)) return;
+            const datos = datosDeConsola(repoAConsola(repo));
+            const g = datos.find(x => x.archivo === archivo && x.repo === repo && x.carpeta === carpeta);
+            if (!g) return;
+            carrito.push({ repo: g.repo, archivo: g.archivo, carpeta: g.carpeta, title: g.title, tipo: g.tipo });
+            guardarCarrito();
+            reproducirSonido();
+            renderConsola(repoAConsola(repo));
+            actualizarCarritoUI();
+        }
+        window.agregarAlCarrito = agregarAlCarrito;
+
+        function quitarDelCarrito(idx) {
+            carrito.splice(idx, 1);
+            guardarCarrito();
+            actualizarCarritoUI();
+            ['ps2','ps3','ps4','xbox','wii'].forEach(c => renderConsola(c));
+        }
+        window.quitarDelCarrito = quitarDelCarrito;
+
+        function vaciarCarrito() {
+            if (!confirm('¿Vaciar el pedido?')) return;
+            carrito = [];
+            guardarCarrito();
+            actualizarCarritoUI();
+            ['ps2','ps3','ps4','xbox','wii'].forEach(c => renderConsola(c));
+        }
+        window.vaciarCarrito = vaciarCarrito;
+
+        function guardarCarrito() {
+            try { localStorage.setItem('carrito_v1', JSON.stringify(carrito)); } catch(e) {}
+        }
+        function cargarCarrito() {
+            try { carrito = JSON.parse(localStorage.getItem('carrito_v1') || '[]'); } catch(e) { carrito = []; }
+        }
+
+        function actualizarCarritoUI() {
+            const badge = document.getElementById('cart-badge');
+            const items = document.getElementById('cart-items');
+            const total = document.getElementById('cart-total');
+            const breakdown = document.getElementById('cart-breakdown');
+            const pay = document.getElementById('pay-btn');
+            const clear = document.getElementById('btn-clear-cart');
+            if (!items) return;
+            if (carrito.length === 0) {
+                items.innerHTML = '<p style="text-align:center; color:var(--text-muted); margin-top:20px;">El carrito está vacío.</p>';
+                total.textContent = ''; breakdown.textContent = ''; pay.style.display = 'none';
+                if (clear) clear.style.display = 'none';
+                if (badge) badge.style.display = 'none';
+                return;
+            }
+            const r = calcularPedido();
+            items.innerHTML = carrito.map((c, i) => `
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">${c.title}</div>
+                        <div class="cart-item-console">${repoAConsola(c.repo).toUpperCase()}</div>
+                    </div>
+                    <button class="btn-remove" onclick="quitarDelCarrito(${i})">✕</button>
+                </div>`).join('');
+            breakdown.innerHTML = r.lineas.map(l => `<div>${l}</div>`).join('');
+            total.textContent = r.errores.length ? '⚠️ Revisá el pedido' : `TOTAL: $${fmt(r.total)}`;
+            pay.style.display = r.errores.length ? 'none' : 'flex';
+            if (clear) clear.style.display = 'inline-block';
+            if (badge) { badge.textContent = carrito.length; badge.style.display = 'flex'; }
+        }
+
+        function abrirCarrito() {
+            actualizarCarritoUI();
+            document.getElementById('cart-overlay').classList.add('open');
+            document.getElementById('cart-panel').classList.add('open');
+        }
+        function cerrarCarrito() {
+            document.getElementById('cart-overlay').classList.remove('open');
+            document.getElementById('cart-panel').classList.remove('open');
+        }
+        window.abrirCarrito = abrirCarrito;
+        window.cerrarCarrito = cerrarCarrito;
+
+        // ===== FAVORITOS =====
+        function toggleFavorito(repo, archivoEnc, carpetaEnc) {
+            const archivo = decodeURIComponent(archivoEnc);
+            const carpeta = decodeURIComponent(carpetaEnc);
+            const idx = favoritos.findIndex(f => f.repo === repo && f.archivo === archivo && f.carpeta === carpeta);
+            if (idx >= 0) favoritos.splice(idx, 1);
+            else {
+                const datos = datosDeConsola(repoAConsola(repo));
+                const g = datos.find(x => x.archivo === archivo && x.repo === repo && x.carpeta === carpeta);
+                if (g) favoritos.push({ repo, archivo, carpeta, title: g.title });
+            }
+            guardarFavoritos();
+            reproducirSonido();
+            actualizarFavUI();
+            ['ps2','ps3','ps4','xbox','wii'].forEach(c => renderConsola(c));
+        }
+        window.toggleFavorito = toggleFavorito;
+
+        function guardarFavoritos() { try { localStorage.setItem('favoritos_v1', JSON.stringify(favoritos)); } catch(e) {} }
+        function cargarFavoritos() { try { favoritos = JSON.parse(localStorage.getItem('favoritos_v1') || '[]'); } catch(e) { favoritos = []; } }
+
+        function actualizarFavUI() {
+            const count = document.getElementById('fav-count');
+            const items = document.getElementById('fav-items');
+            if (count) { count.textContent = favoritos.length; count.style.display = favoritos.length > 0 ? 'flex' : 'none'; }
+            if (!items) return;
+            if (favoritos.length === 0) { items.innerHTML = '<p class="fav-empty">Todavía no guardaste ningún favorito.</p>'; return; }
+            items.innerHTML = favoritos.map(f => `
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-title">${f.title}</div>
+                        <div class="cart-item-console">${repoAConsola(f.repo).toUpperCase()}</div>
+                    </div>
+                    <button class="btn-remove" onclick="toggleFavorito('${f.repo}', '${encodeURIComponent(f.archivo)}', '${encodeURIComponent(f.carpeta)}')">✕</button>
+                </div>`).join('');
+        }
+
+        function abrirFavoritos() {
+            actualizarFavUI();
+            document.getElementById('fav-overlay').classList.add('open');
+            document.getElementById('fav-panel').classList.add('open');
+        }
+        function cerrarFavoritos() {
+            document.getElementById('fav-overlay').classList.remove('open');
+            document.getElementById('fav-panel').classList.remove('open');
+        }
+        window.abrirFavoritos = abrirFavoritos;
+        window.cerrarFavoritos = cerrarFavoritos;
+
+        // ===== FICHA =====
+        let fichaActual = null;
+
+        function abrirFicha(repo, archivoEnc, carpetaEnc) {
+            const archivo = decodeURIComponent(archivoEnc);
+            const carpeta = decodeURIComponent(carpetaEnc);
+            const datos = datosDeConsola(repoAConsola(repo));
+            const g = datos.find(x => x.archivo === archivo && x.repo === repo && x.carpeta === carpeta);
+            if (!g) return;
+            fichaActual = g;
+            registrarVisto(g);
+
+            const url = getCoverUrl(g.archivo, g.repo, g.carpeta);
+            const alt = getCoverUrlAlt(g.archivo, g.repo, g.carpeta);
+            const img = document.getElementById('ficha-img');
+            img.src = url; img.dataset.alt = alt; img.dataset.probado = '';
+            img.onerror = function() { imgFallback(this); };
+            document.getElementById('ficha-titulo').textContent = g.title;
+
+            const chips = [`<span class="ficha-chip">${repoAConsola(g.repo).toUpperCase()}</span>`];
+            if (g.tipo === 'promocion') chips.push('<span class="ficha-chip promo">PROMO</span>');
+            if (g.esTop) chips.push('<span class="ficha-chip top">TOP</span>');
+            if (g.tipo === 'emulador') chips.push('<span class="ficha-chip emu">EMULADOR</span>');
+            if (g.tipo === 'retrocompatibilidad') chips.push('<span class="ficha-chip retro">RETRO</span>');
+            chips.push(`<span class="ficha-chip">${g.categoria}</span>`);
+            document.getElementById('ficha-meta').innerHTML = chips.join('');
+
+            document.getElementById('ficha-sinopsis').textContent = generarSinopsisLocal(g.title, g.categoria, repoAConsola(g.repo));
+            document.getElementById('ficha-precio').textContent = `PRECIO: ${precioLabel(g)}`;
+
+            const btnAdd = document.getElementById('ficha-btn-add');
+            const enCarrito = carrito.some(c => c.repo === g.repo && c.archivo === g.archivo && c.carpeta === g.carpeta);
+            btnAdd.textContent = enCarrito ? '✓ EN PEDIDO' : '+ AGREGAR AL PEDIDO';
+            btnAdd.classList.toggle('en-carrito', enCarrito);
+            btnAdd.onclick = () => {
+                agregarAlCarrito(g.repo, encodeURIComponent(g.archivo), encodeURIComponent(g.carpeta));
+                btnAdd.textContent = '✓ EN PEDIDO';
+                btnAdd.classList.add('en-carrito');
+            };
+
+            const btnFav = document.getElementById('ficha-btn-fav');
+            const esFav = favoritos.some(f => f.repo === g.repo && f.archivo === g.archivo && f.carpeta === g.carpeta);
+            btnFav.classList.toggle('active', esFav);
+            btnFav.textContent = esFav ? '❤️ EN FAVORITOS' : '❤️ FAVORITO';
+            btnFav.onclick = () => {
+                toggleFavorito(g.repo, encodeURIComponent(g.archivo), encodeURIComponent(g.carpeta));
+                const nuevoEsFav = favoritos.some(f => f.repo === g.repo && f.archivo === g.archivo && f.carpeta === g.carpeta);
+                btnFav.classList.toggle('active', nuevoEsFav);
+                btnFav.textContent = nuevoEsFav ? '❤️ EN FAVORITOS' : '❤️ FAVORITO';
+            };
+
+            const video = VIDEOS_FIJOS.find(v => v.repo === g.repo && v.contiene.some(c => normTxt(g.title).includes(c)));
+            const btnVideo = document.getElementById('ficha-btn-video');
+            if (video) { btnVideo.style.display = 'flex'; btnVideo.href = video.url; }
+            else btnVideo.style.display = 'none';
+
+            renderSimilares(g);
+            document.getElementById('ficha-overlay').classList.add('open');
+        }
+        window.abrirFicha = abrirFicha;
+
+        function renderSimilares(g) {
+            const datos = datosDeConsola(repoAConsola(g.repo));
+            const similares = datos.filter(x => x.categoria === g.categoria && x.archivo !== g.archivo).slice(0, 8);
+            const cont = document.getElementById('ficha-similares');
+            const wrap = document.getElementById('ficha-similares-wrap');
+            if (!similares.length) { wrap.style.display = 'none'; return; }
+            wrap.style.display = 'block';
+            cont.innerHTML = similares.map(s => {
+                const url = getCoverUrl(s.archivo, s.repo, s.carpeta);
+                const alt = getCoverUrlAlt(s.archivo, s.repo, s.carpeta);
+                return `
+                    <button class="similar-card" onclick="abrirFicha('${s.repo}', '${encodeURIComponent(s.archivo)}', '${encodeURIComponent(s.carpeta)}')">
+                        <div class="img-wrap">
+                            <img src="${url}" data-alt="${alt}" alt="${s.title}" loading="lazy" onerror="imgFallback(this)">
+                            <div class="img-shield"></div>
+                        </div>
+                        <span>${s.title}</span>
+                    </button>`;
+            }).join('');
+        }
+
+        function cerrarFicha() {
+            document.getElementById('ficha-overlay').classList.remove('open');
+            fichaActual = null;
+        }
+        window.cerrarFicha = cerrarFicha;
+
+        function abrirZoomFicha() {
+            if (!fichaActual) return;
+            document.getElementById('zoom-img').src = getCoverUrl(fichaActual.archivo, fichaActual.repo, fichaActual.carpeta);
+            document.getElementById('zoom-modal').classList.add('open');
+        }
+        function cerrarZoom() { document.getElementById('zoom-modal').classList.remove('open'); }
+        window.abrirZoomFicha = abrirZoomFicha;
+        window.cerrarZoom = cerrarZoom;
+
+        function registrarVisto(g) {
+            const consola = repoAConsola(g.repo);
+            vistos = vistos.filter(v => !(v.repo === g.repo && v.archivo === g.archivo && v.carpeta === g.carpeta));
+            vistos.unshift({ repo: g.repo, archivo: g.archivo, carpeta: g.carpeta, consola });
+            vistos = vistos.slice(0, 20);
+            try { localStorage.setItem('vistos_v1', JSON.stringify(vistos)); } catch(e) {}
+        }
+        function cargarVistos() { try { vistos = JSON.parse(localStorage.getItem('vistos_v1') || '[]'); } catch(e) { vistos = []; } }
+
+        // ===== COMPARTIR =====
+        function compartirJuego() {
+            if (!fichaActual) return;
+            const texto = `Mirá "${fichaActual.title}" en Juegos Digitales`;
+            const url = location.href;
+            if (navigator.share) navigator.share({ title: fichaActual.title, text: texto, url }).catch(() => {});
+            else navigator.clipboard.writeText(`${texto} → ${url}`).then(() => alert('Link copiado ✅')).catch(() => {});
+        }
+        function compartirCatalogo() {
+            const texto = 'Catálogo de Juegos Digitales – Arcade Retro';
+            if (navigator.share) navigator.share({ title: 'Juegos Digitales', text: texto, url: location.href }).catch(() => {});
+            else navigator.clipboard.writeText(`${texto} → ${location.href}`).then(() => alert('Link copiado ✅')).catch(() => {});
+        }
+        window.compartirJuego = compartirJuego;
+        window.compartirCatalogo = compartirCatalogo;
+
+        // ===== PEDIDO / WHATSAPP =====
+        function abrirPedido(consola) {
+            const sel = document.getElementById('pedido-plataforma');
+            if (consola && sel) sel.value = consola;
+            document.getElementById('pedido-error').textContent = '';
+            document.getElementById('pedido-overlay').classList.add('open');
+        }
+        function cerrarPedido() { document.getElementById('pedido-overlay').classList.remove('open'); }
+        function enviarPedido() {
+            const plataforma = document.getElementById('pedido-plataforma').value;
+            const texto = document.getElementById('pedido-texto').value.trim();
+            const err = document.getElementById('pedido-error');
+            if (!plataforma) { err.textContent = 'Elegí una plataforma.'; return; }
+            if (texto.length < 3) { err.textContent = 'Contanos qué juego buscás.'; return; }
+            const msg = `📩 *PEDIDO ESPECIAL*\n\n*Plataforma:* ${plataforma}\n*Juego:* ${texto}`;
+            window.open(`https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)}`, '_blank');
+            cerrarPedido();
+        }
+        window.abrirPedido = abrirPedido;
+        window.cerrarPedido = cerrarPedido;
+        window.enviarPedido = enviarPedido;
+
+        function pagarPorWhatsApp() {
+            const r = calcularPedido();
+            if (r.errores.length) { alert('Revisá el pedido: ' + r.errores.join(', ')); return; }
+            if (carrito.length === 0) return;
+            let msg = `🛒 *MI PEDIDO – Juegos Digitales*\n\n`;
+            carrito.forEach(c => { msg += `• ${c.title} (${repoAConsola(c.repo).toUpperCase()})\n`; });
+            msg += `\n*Desglose:*\n${r.lineas.map(l => '· ' + l).join('\n')}`;
+            msg += `\n\n*TOTAL: $${fmt(r.total)}*`;
+            window.open(`https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+        window.pagarPorWhatsApp = pagarPorWhatsApp;
+
+        // ===== MODO TV =====
+        let tvTimer = null, tvIndex = 0, tvLista = [];
+        function abrirModoTV() {
+            const todos = [
+                ...datosPS2.map(g => ({ ...g, _consola: 'PS2' })),
+                ...datosPS3.map(g => ({ ...g, _consola: 'PS3' })),
+                ...datosXbox.map(g => ({ ...g, _consola: 'XBOX' })),
+                ...datosWii.map(g => ({ ...g, _consola: 'WII' })),
+                ...datosPS4.map(g => ({ ...g, _consola: 'PS4' }))
+            ];
+            tvLista = TV_MODO_QUE_MOSTRAR === 'top_y_novedades'
+                ? todos.filter(g => g.esTop || g.tipo === 'novedad').slice(0, 30)
+                : todos.slice(0, 30);
+            if (tvLista.length === 0) return;
+            tvIndex = 0;
+            const modal = document.getElementById('tv-mode');
+            modal.classList.add('open');
+            if (TV_EFECTOS_CRT) modal.classList.add('crt');
+            renderTV();
+            tvTimer = setInterval(() => { tvIndex = (tvIndex + 1) % tvLista.length; renderTV(); }, TV_SEGUNDOS_POR_JUEGO * 1000);
+        }
+        function renderTV() {
+            const g = tvLista[tvIndex];
+            if (!g) return;
+            const url = getCoverUrl(g.archivo, g.repo, g.carpeta);
+            const alt = getCoverUrlAlt(g.archivo, g.repo, g.carpeta);
+            document.getElementById('tv-content').innerHTML = `
+                <div class="tv-cover">
+                    <img src="${url}" data-alt="${alt}" alt="${g.title}" onerror="imgFallback(this)">
+                    <div class="img-shield"></div>
+                </div>
+                <div class="tv-info">
+                    <div class="tv-console">${g._consola}</div>
+                    <div class="tv-title">${g.title}</div>
+                    <div class="tv-category">${g.categoria}</div>
+                    <div class="tv-price">${precioLabel(g)}</div>
+                </div>`;
+            document.getElementById('tv-dots').innerHTML = tvLista.map((_, i) => `<div class="tv-dot ${i === tvIndex ? 'active' : ''}"></div>`).join('');
+            const prog = document.getElementById('tv-progress');
+            prog.style.transition = 'none';
+            prog.style.width = '0%';
+            requestAnimationFrame(() => {
+                prog.style.transition = `width ${TV_SEGUNDOS_POR_JUEGO}s linear`;
+                prog.style.width = '100%';
+            });
+        }
+        function salirModoTV() {
+            clearInterval(tvTimer);
+            const modal = document.getElementById('tv-mode');
+            modal.classList.remove('open');
+            modal.classList.remove('crt');
+            document.getElementById('tv-progress').style.width = '0%';
+        }
+        window.salirModoTV = salirModoTV;
+
+        // ===== BUSCADOR GLOBAL =====
+        function initBuscadorGlobal() {
+            const input = document.getElementById('global-search');
+            const results = document.getElementById('global-search-results');
+            if (!input || !results) return;
+            let t = null;
+            input.addEventListener('input', () => {
+                clearTimeout(t);
+                t = setTimeout(() => {
+                    const q = normTxt(input.value);
+                    if (q.length < 2) { results.classList.remove('open'); return; }
+                    const todos = [
+                        ...datosPS2.map(g => ({ ...g, _consola: 'PS2' })),
+                        ...datosPS3.map(g => ({ ...g, _consola: 'PS3' })),
+                        ...datosXbox.map(g => ({ ...g, _consola: 'XBOX' })),
+                        ...datosWii.map(g => ({ ...g, _consola: 'WII' })),
+                        ...datosPS4.map(g => ({ ...g, _consola: 'PS4' }))
+                    ];
+                    const matches = todos.filter(g => normTxt(g.title).includes(q)).slice(0, 8);
+                    if (matches.length === 0) {
+                        results.innerHTML = '<div class="global-no-results">Sin resultados.</div>';
+                    } else {
+                        results.innerHTML = matches.map(g => {
+                            const url = getCoverUrl(g.archivo, g.repo, g.carpeta);
+                            const alt = getCoverUrlAlt(g.archivo, g.repo, g.carpeta);
+                            return `
+                                <div class="global-result-item" onclick="abrirFicha('${g.repo}', '${encodeURIComponent(g.archivo)}', '${encodeURIComponent(g.carpeta)}'); document.getElementById('global-search-results').classList.remove('open')">
+                                    <div class="img-wrap">
+                                        <img src="${url}" data-alt="${alt}" alt="${g.title}" onerror="imgFallback(this)">
+                                    </div>
+                                    <div class="global-result-info">
+                                        <div class="global-result-title">${g.title}</div>
+                                        <div class="global-result-console">${g._consola}</div>
+                                    </div>
+                                </div>`;
+                        }).join('');
+                    }
+                    results.classList.add('open');
+                }, 180);
+            });
+            document.addEventListener('click', e => { if (!e.target.closest('.global-search-wrap')) results.classList.remove('open'); });
+        }
+
+        // ===== TEMA + SONIDO =====
+        function initTemaYSonido() {
+            const temaGuardado = localStorage.getItem('tema');
+            if (temaGuardado === 'light') document.body.classList.add('light-mode');
+            const btnTema = document.getElementById('theme-toggle');
+            if (btnTema) {
+                btnTema.textContent = document.body.classList.contains('light-mode') ? '☀️' : '🌙';
+                btnTema.onclick = () => {
+                    document.body.classList.toggle('light-mode');
+                    const esLight = document.body.classList.contains('light-mode');
+                    btnTema.textContent = esLight ? '☀️' : '🌙';
+                    localStorage.setItem('tema', esLight ? 'light' : 'dark');
+                };
+            }
+            const btnSound = document.getElementById('sound-toggle');
+            if (btnSound) {
+                btnSound.classList.toggle('muted', !sonidoActivo);
+                btnSound.textContent = sonidoActivo ? '🔊' : '🔇';
+                btnSound.onclick = () => {
+                    sonidoActivo = !sonidoActivo;
+                    localStorage.setItem('sonido_activo', sonidoActivo ? 'on' : 'off');
+                    btnSound.classList.toggle('muted', !sonidoActivo);
+                    btnSound.textContent = sonidoActivo ? '🔊' : '🔇';
+                    if (sonidoActivo) reproducirSonido();
+                };
+            }
+        }
+
+        // ===== BOOT =====
+        function boot() {
+            cargarCarrito();
+            cargarFavoritos();
+            cargarVistos();
+            initTemaYSonido();
+            initBuscadorGlobal();
+            actualizarCarritoUI();
+            actualizarFavUI();
+
+            document.getElementById('tv-toggle').onclick = abrirModoTV;
+            document.getElementById('fav-toggle').onclick = abrirFavoritos;
+            document.getElementById('cart-fab').onclick = abrirCarrito;
+            document.getElementById('pay-btn').onclick = pagarPorWhatsApp;
+            document.getElementById('btn-clear-cart').onclick = vaciarCarrito;
+
+            cargarIconos();
+            cargarTodo();
+        }
+
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+        else boot();
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+# ARCADE NEWS — instalación
+
+Este paquete integra un acceso desde el catálogo y crea una página independiente de noticias.
+
+## Archivos
+
+- `index.html`: catálogo original con el botón **ARCADE NEWS** agregado al encabezado.
+- `noticias.html`: página independiente con el diseño arcade.
+- `noticias.json`: archivo inicial que la página consulta para mostrar las noticias.
+- `tools/update_news.py`: recopilador RSS, filtro temático y traductor automático al español.
+- `.github/workflows/actualizar-noticias.yml`: ejecución automática cada 3 horas (y ejecución manual).
+
+## Cómo subirlo a GitHub Pages
+
+1. Hacé una copia de seguridad de tu `index.html` actual.
+2. En la raíz del repositorio de GitHub Pages, reemplazá el `index.html` por el de este paquete.
+3. Subí `noticias.html` y `noticias.json` a esa misma raíz.
+4. Subí la carpeta `tools` completa.
+5. Subí la carpeta `.github/workflows` completa, conservando esa estructura.
+6. En GitHub, entrá a **Settings → Actions → General** y verificá que las acciones estén permitidas para el repositorio y que el workflow pueda ejecutarse.
+7. Abrí **Actions**, elegí **Actualizar ARCADE NEWS** y pulsá **Run workflow** para la primera actualización. Después se ejecutará automáticamente cada 3 horas.
+
+La página principal y `noticias.html` deben quedar en la misma carpeta (raíz del sitio), para que los enlaces funcionen.
+
+## Fuentes RSS configuradas
+
+- Time Extension: https://www.timeextension.com/feeds/news
+- GBAtemp: https://rss-index.gbatemp.net/official.rss
+- Indie Retro News: https://www.indieretronews.com/feeds/posts/default
+- RetroRGB: https://retrorgb.com/feed
+
+El recopilador filtra publicaciones con términos relacionados con retro, consolas, hack, homebrew, emulación, firmware, ROM hacks, modificaciones y preservación. No copia artículos completos: conserva el título, un resumen breve, la imagen si el feed la proporciona, el nombre de la fuente y el enlace a la publicación original.
+
+## Traducción y actualización
+
+El script intenta traducir titulares y resúmenes al español mediante el endpoint público de Google Translate. Es un servicio externo no oficial y puede limitar solicitudes o cambiar; si falla, la noticia conserva el texto original. La automatización de GitHub Actions necesita estar habilitada para el repositorio. Si Actions no está disponible o está bloqueado, la web seguirá abriendo, pero las noticias no se actualizarán solas.
+
+## Importante
+
+- La primera carga de `noticias.html` puede mostrar el boletín vacío hasta ejecutar el workflow por primera vez.
+- El horario está configurado cada 3 horas en UTC.
+- Las fuentes y sus contenidos pertenecen a sus respectivos editores. Cada tarjeta enlaza a la publicación original.
