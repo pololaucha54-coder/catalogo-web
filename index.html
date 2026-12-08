@@ -691,6 +691,7 @@
             <div class="tabs-container">
                 <button class="tab-btn active" data-tab="todos" onclick="cambiarTab('ps3','todos')">💿 CATÁLOGO</button>
                 <button class="tab-btn" data-tab="novedades" onclick="cambiarTab('ps3','novedades')">🔥 NOVEDADES</button>
+                <button class="tab-btn" data-tab="proximos-ports" onclick="cambiarTab('ps3','proximos-ports')">🚀 PRÓXIMOS PORTS</button>
                 <button class="tab-btn promo-tab" data-tab="promociones" onclick="cambiarTab('ps3','promociones')">🎁 PROMOS</button>
             </div>
             <div class="filtros-ps3" id="filtros-ps3">
@@ -1287,9 +1288,11 @@
         window.imgFallback = imgFallback;
 
         function detectarTipo(carpeta, repo) {
-            const partes = carpeta.toLowerCase().split('/').filter(Boolean);
+            const partes = carpeta.toLowerCase().split('/').filter(Boolean)
+                .map(p => p.normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''));
             const esPS2 = (repo === REPO_PS2);
             for (const p of partes) {
+                if (p === 'proximos ports' || p === 'proximos-port' || p === 'proximos-ports' || p === 'proximos_ports') return repo === REPO_PS3_1 || repo === REPO_PS3_2 ? 'proximo-port' : 'catalogo';
                 if (p === 'retrocompatibilidad' || p === 'retro' || p === 'retrocompatible') return 'retrocompatibilidad';
                 if (p === 'novedad' || p === 'novedades' || p === 'new' || p === 'nuevo' || p === 'nuevos' || p === 'recientes') return 'novedad';
                 if (p === 'promocion' || p === 'promociones' || p === 'promos' || p === 'promo' || p === 'ofertas' || p === 'oferta') return 'promocion';
@@ -1476,12 +1479,18 @@
             const datos = datosDeConsola(consola);
             let f = datos.filter(g => g.title.toLowerCase().includes(est.busqueda.toLowerCase()));
             if (est.tab === 'novedades') f = f.filter(g => g.tipo === 'novedad');
+            else if (est.tab === 'proximos-ports') f = f.filter(g => g.tipo === 'proximo-port');
             else if (est.tab === 'promociones') f = f.filter(g => g.tipo === 'promocion');
             else if (est.tab === 'emuladores') f = f.filter(g => g.tipo === 'emulador');
             else if (est.tab === 'retrocompatibilidad') f = f.filter(g => g.tipo === 'retrocompatibilidad');
             else f = f.filter(g => g.tipo === 'catalogo');
             if (est.tab === 'todos' && est.cat !== 'Todos') f = f.filter(g => g.categoria === est.cat);
-            if (f.length === 0) { grid.innerHTML = mensajeVacio(grid.id); return; }
+            if (f.length === 0) {
+                grid.innerHTML = est.tab === 'proximos-ports'
+                    ? '<div class="loading">Todavía no hay ports cargados. Los próximos ports aparecerán aquí cuando agregues sus carátulas a la carpeta <strong>Próximos Ports</strong> de uno de los repositorios de PS3.</div>'
+                    : mensajeVacio(grid.id);
+                return;
+            }
             grid.innerHTML = f.map((g, i) => generarTarjeta(g).replace('<div class="card"', `<div class="card" style="animation-delay:${Math.min(i * 30, 600)}ms"`)).join('');
         }
 
