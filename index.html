@@ -1292,7 +1292,7 @@
                 .map(p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
             const esPS2 = (repo === REPO_PS2);
             for (const p of partes) {
-                if (p === 'proximos ports' || p === 'proximos-port' || p === 'proximos-ports' || p === 'proximos_ports') return repo === REPO_PS3_1 || repo === REPO_PS3_2 ? 'proximo-port' : 'catalogo';
+                if (p === 'proximos ports' || p === 'proximos port' || p === 'proximos-port' || p === 'proximos-ports' || p === 'proximos_ports') return repo === REPO_PS3_1 || repo === REPO_PS3_2 ? 'proximo-port' : 'catalogo';
                 if (p === 'retrocompatibilidad' || p === 'retro' || p === 'retrocompatible') return 'retrocompatibilidad';
                 if (p === 'novedad' || p === 'novedades' || p === 'new' || p === 'nuevo' || p === 'nuevos' || p === 'recientes') return 'novedad';
                 if (p === 'promocion' || p === 'promociones' || p === 'promos' || p === 'promo' || p === 'ofertas' || p === 'oferta') return 'promocion';
@@ -1479,7 +1479,7 @@
             const datos = datosDeConsola(consola);
             let f = datos.filter(g => g.title.toLowerCase().includes(est.busqueda.toLowerCase()));
             if (est.tab === 'novedades') f = f.filter(g => g.tipo === 'novedad');
-            else if (est.tab === 'proximos-ports') f = f.filter(g => g.tipo === 'proximo-port');
+            else if (est.tab === 'proximos-ports') f = f.filter(g => g.repo === REPO_PS3_2 && g.tipo === 'proximo-port');
             else if (est.tab === 'promociones') f = f.filter(g => g.tipo === 'promocion');
             else if (est.tab === 'emuladores') f = f.filter(g => g.tipo === 'emulador');
             else if (est.tab === 'retrocompatibilidad') f = f.filter(g => g.tipo === 'retrocompatibilidad');
@@ -1487,7 +1487,7 @@
             if (est.tab === 'todos' && est.cat !== 'Todos') f = f.filter(g => g.categoria === est.cat);
             if (f.length === 0) {
                 grid.innerHTML = est.tab === 'proximos-ports'
-                    ? '<div class="loading">Todavía no hay ports cargados. Los próximos ports aparecerán aquí cuando agregues sus carátulas a la carpeta <strong>Próximos Ports</strong> de uno de los repositorios de PS3.</div>'
+                    ? '<div class="loading">Todavía no hay ports cargados. Las carátulas se cargan directamente desde <strong>covers-ps3 / próximos Port</strong>.</div>'
                     : mensajeVacio(grid.id);
                 return;
             }
