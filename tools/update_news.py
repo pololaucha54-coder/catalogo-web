@@ -84,23 +84,57 @@ def parse_date(value):
             return ""
 
 def translate(text):
-    """Traduce al español; devuelve None si no se pudo traducir."""
+    """Traduce al español con Apertium y usa MyMemory como respaldo."""
     text = clean(text)
     if not text:
         return ""
+    # Apertium ofrece traducción pública inglés -> español sin clave.
     try:
         params = urllib.parse.urlencode({
-            "client": "gtx", "sl": "auto", "tl": "es", "dt": "t", "q": text[:1800]
+            "langpair": "eng|spa",
+            "q": text[:1800],
         })
         req = urllib.request.Request(
-            "https://translate.googleapis.com/translate_a/single?" + params,
-            headers={"User-Agent": USER_AGENT}
+            "https://apertium.org/apy/translate?" + params,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
         )
-        with urllib.request.urlopen(req, timeout=15) as response:
+        with urllib.request.urlopen(req, timeout=20) as response:
             data = json.loads(response.read().decode("utf-8"))
-        translated = "".join(part[0] for part in data[0] if part and part[0])
-        return translated.strip() or None
-    except Exception:
+        translated = data.get("responseData", {}).get("translatedText", "")
+        if data.get("responseStatus") == 200 and translated.strip():
+            return clean(translated)
+    except Exception as exc:
+        print("Apertium no disponible:", str(exc)[:180])
+
+    # Respaldo: MyMemory limita cada consulta a unos 500 bytes.
+    try:
+        chunks = []
+        remaining = text
+        while remaining:
+            piece = remaining[:450]
+            if len(remaining) > 450:
+                cut = piece.rfind(" ")
+                if cut > 250:
+                    piece = piece[:cut]
+            params = urllib.parse.urlencode({
+                "q": piece,
+                "langpair": "en|es",
+            })
+            req = urllib.request.Request(
+                "https://api.mymemory.translated.net/get?" + params,
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
+            )
+            with urllib.request.urlopen(req, timeout=20) as response:
+                data = json.loads(response.read().decode("utf-8"))
+            translated = data.get("responseData", {}).get("translatedText", "")
+            if data.get("responseStatus") != 200 or not translated.strip():
+                return None
+            chunks.append(clean(translated))
+            remaining = remaining[len(piece):].lstrip()
+            time.sleep(0.4)
+        return " ".join(chunks).strip() or None
+    except Exception as exc:
+        print("MyMemory no disponible:", str(exc)[:180])
         return None
 
 def fetch_feed(feed):
