@@ -1145,7 +1145,7 @@
             const mem = indiceCache[repo];
             if (!forceRefresh && mem && (Date.now() - mem.ts) < TTL_INDICE_MS) return { paths: mem.paths, rama: mem.rama, fuente: 'memoria' };
 
-            const lsKey = `indice_${repo}`, lsTimeKey = `indice_time_${repo}`;
+            const lsKey = `indice_v2_${repo}`, lsTimeKey = `indice_time_v2_${repo}`;
             if (!forceRefresh) {
                 try {
                     const cached = JSON.parse(localStorage.getItem(lsKey) || 'null');
@@ -1319,8 +1319,8 @@
         }
 
         async function cargarTodo(forceRefresh = false) {
-            const cacheKey = 'juegos_digitales_cache_v57';
-            const cacheTimeKey = 'juegos_digitales_time_v57';
+            const cacheKey = 'juegos_digitales_cache_v58';
+            const cacheTimeKey = 'juegos_digitales_time_v58';
             if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
 
             let cacheViejo = null;
