@@ -918,7 +918,7 @@
         // ===== CONFIG =====
         const USER_GITHUB = "pololaucha54-coder";
         const REPO_PS2 = "covers-ps2";
-        const REPO_PS3_1 = "cover-ps3";
+        const REPO_PS3_1 = "covers-ps3";
         const REPO_PS3_2 = "covers-ps3";
         const REPO_XBOX = "covers-xbox";
         const REPO_WII = "covers-Wii";
@@ -1315,8 +1315,8 @@
         }
 
         async function cargarTodo(forceRefresh = false) {
-            const cacheKey = 'juegos_digitales_cache_v54';
-            const cacheTimeKey = 'juegos_digitales_time_v54';
+            const cacheKey = 'juegos_digitales_cache_v55';
+            const cacheTimeKey = 'juegos_digitales_time_v55';
             if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
 
             let cacheViejo = null;
@@ -1438,7 +1438,9 @@
             const cats = categoriasDe(consola);
             const conteo = {};
             cats.forEach(c => conteo[c] = 0);
-            datos.forEach(g => {
+            // Las categorías cuentan únicamente juegos del catálogo general,
+            // igual que renderConsola cuando la pestaña activa es "todos".
+            datos.filter(g => g.tipo === 'catalogo').forEach(g => {
                 const c = g.categoria || obtenerCategoria(g.title);
                 if (conteo[c] !== undefined) conteo[c]++;
                 conteo['Todos']++;
