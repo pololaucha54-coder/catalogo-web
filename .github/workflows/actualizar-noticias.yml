@@ -1,6 +1,10 @@
 name: Actualizar ARCADE NEWS
 
 on:
+  push:
+    paths:
+      - ".github/workflows/actualizar-noticias.yml"
+      - "tools/update_news.py"
   schedule:
     - cron: "0 */3 * * *"
   workflow_dispatch:
