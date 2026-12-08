@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Genera noticias.json a partir de feeds RSS/Atom públicos."""
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from html import unescape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / "noticias.json"
+MAX_PER_FEED = 18
+MAX_TOTAL = 70
+USER_AGENT = "ArcadeNewsBot/1.0 (+GitHub Actions)"
+
+FEEDS = [
+    {
+        "name": "Time Extension",
+        "url": "https://www.timeextension.com/feeds/news",
+        "category": "RETRO / HOMEBREW",
+    },
+    {
+        "name": "GBAtemp",
+        "url": "https://rss-index.gbatemp.net/official.rss",
+        "category": "HACK & HOMEBREW",
+    },
+    {
+        "name": "Indie Retro News",
+        "url": "https://www.indieretronews.com/feeds/posts/default",
+        "category": "RETRO / INDIE",
+    },
+    {
+        "name": "RetroRGB",
+        "url": "https://retrorgb.com/feed",
+        "category": "HARDWARE / MODDING",
+    },
+]
+
+# Filtro temático: se descartan noticias generales sin relación con el proyecto.
+KEYWORDS = re.compile(
+    r"\b(retro|classic|homebrew|hack|hacking|modding|modded|modification|"
+    r"firmware|custom firmware|cfw|jailbreak|exploit|emulat|rom hack|"
+    r"romhack|translation patch|fan translation|preserv|playstation|"
+    r"\bps[12345]\b|xbox|nintendo|sega|game boy|gameboy|gba|nds|"
+    r"switch|wii|dreamcast|saturn|mega drive|genesis|super nintendo|"
+    r"\bsnes\b|\bnes\b|arcade|amiga|commodore|atari|homebrew game|"
+    r"recompil|decompil|bios|fpga|flashcart|flash cart|loader|"
+    r"payload|brew|console mod|modchip|retroarch|pcsx2|rpcs3|"
+    r"duckstation|dolphin emulator|vita|ps vita|3ds|wii u)\b",
+    re.IGNORECASE,
+)
+
+def clean(value):
+    if not value:
+        return ""
+    value = re.sub(r"<[^>]+>", " ", value)
+    value = unescape(value)
+    return re.sub(r"\s+", " ", value).strip()
+
+def child_text(node, names):
+    for name in names:
+        found = node.find(name)
+        if found is not None and found.text:
+            return found.text.strip()
+    return ""
+
+def parse_date(value):
+    if not value:
+        return ""
+    try:
+        from email.utils import parsedate_to_datetime
+        dt = parsedate_to_datetime(value)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc).isoformat()
+    except Exception:
+        try:
+            return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc).isoformat()
+        except Exception:
+            return ""
+
+def translate(text):
+    """Traducción automática best-effort; se conserva el original si falla."""
+    text = clean(text)
+    if not text:
+        return ""
+    try:
+        params = urllib.parse.urlencode({
+            "client": "gtx", "sl": "auto", "tl": "es", "dt": "t", "q": text[:1800]
+        })
+        req = urllib.request.Request(
+            "https://translate.googleapis.com/translate_a/single?" + params,
+            headers={"User-Agent": USER_AGENT}
+        )
+        with urllib.request.urlopen(req, timeout=15) as response:
+            data = json.loads(response.read().decode("utf-8"))
+        translated = "".join(part[0] for part in data[0] if part and part[0])
+        return translated.strip() or text
+    except Exception:
+        return text
+
+def fetch_feed(feed):
+    req = urllib.request.Request(feed["url"], headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=25) as response:
+        raw = response.read()
+    root = ET.fromstring(raw)
+    items = root.findall(".//item")
+    if not items:
+        # Atom feeds
+        items = root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    parsed = []
+    for item in items[:MAX_PER_FEED]:
+        title = clean(child_text(item, ["title", "{http://www.w3.org/2005/Atom}title"]))
+        link = child_text(item, ["link"])
+        if not link:
+            atom_link = item.find("{http://www.w3.org/2005/Atom}link")
+            if atom_link is not None:
+                link = atom_link.attrib.get("href", "")
+        desc = child_text(item, [
+            "description", "{http://www.w3.org/2005/Atom}summary",
+            "{http://www.w3.org/2005/Atom}content"
+        ])
+        desc = clean(desc)[:900]
+        published = child_text(item, ["pubDate", "published", "updated",
+                                      "{http://www.w3.org/2005/Atom}published",
+                                      "{http://www.w3.org/2005/Atom}updated"])
+        image = ""
+        enclosure = item.find("enclosure")
+        if enclosure is not None and enclosure.attrib.get("type", "").startswith("image/"):
+            image = enclosure.attrib.get("url", "")
+        if not image:
+            for tag in ["{http://search.yahoo.com/mrss/}thumbnail",
+                        "{http://search.yahoo.com/mrss/}content"]:
+                el = item.find(tag)
+                if el is not None and el.attrib.get("url"):
+                    image = el.attrib["url"]
+                    break
+        if not image:
+            content = item.find("{http://purl.org/rss/1.0/modules/content/}encoded")
+            if content is not None and content.text:
+                match = re.search(r"<img[^>]+src=[\"']([^\"']+)", content.text, re.I)
+                if match:
+                    image = match.group(1)
+        if not title or not link:
+            continue
+        if not KEYWORDS.search(title + " " + desc):
+            continue
+        parsed.append({
+            "title_original": title,
+            "description_original": desc,
+            "url": link,
+            "date": parse_date(published),
+            "image": image,
+            "source": feed["name"],
+            "category": feed["category"],
+        })
+    return parsed
+
+def main():
+    all_items = []
+    errors = []
+    for feed in FEEDS:
+        try:
+            all_items.extend(fetch_feed(feed))
+            print("OK:", feed["name"])
+        except Exception as exc:
+            errors.append(f'{feed["name"]}: {exc}')
+            print("ERROR:", feed["name"], exc)
+
+    # Deduplicar por URL y ordenar por fecha.
+    unique = {}
+    for item in all_items:
+        unique[item["url"]] = item
+    items = sorted(unique.values(), key=lambda x: x["date"], reverse=True)[:MAX_TOTAL]
+
+    for item in items:
+        item["title"] = translate(item["title_original"])
+        item["description"] = translate(item["description_original"][:650])
+        # Pequeña pausa para no bombardear el servicio de traducción.
+        time.sleep(0.15)
+
+    payload = {
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "language": "es",
+        "count": len(items),
+        "sources_checked": len(FEEDS),
+        "errors": errors,
+        "news": items,
+    }
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Generadas {len(items)} noticias en {OUTPUT}")
+
+if __name__ == "__main__":
+    main()
