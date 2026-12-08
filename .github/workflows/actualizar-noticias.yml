@@ -1,0 +1,33 @@
+name: Actualizar ARCADE NEWS
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recopilar, filtrar y traducir noticias
+        run: python tools/update_news.py
+      - name: Publicar el archivo de noticias actualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticias.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar noticias de ARCADE NEWS"
+            git push
+          else
+            echo "No hay cambios para publicar."
+          fi
