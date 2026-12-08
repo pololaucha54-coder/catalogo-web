@@ -1106,8 +1106,9 @@
         function esGTA(titulo) { const t = normTxt(titulo); return PALABRAS_GTA.some(p => t.includes(p)); }
 
         const CATS_PS2 = ['Todos', 'GTA', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
+        const CATS_PS3 = ['Todos', 'Assassins Creed', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
         const CATS_GENERAL = ['Todos', 'Mario Bros', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
-        function categoriasDe(consola) { return consola === 'ps2' ? CATS_PS2 : CATS_GENERAL; }
+        function categoriasDe(consola) { return consola === 'ps2' ? CATS_PS2 : consola === 'ps3' ? CATS_PS3 : CATS_GENERAL; }
 
         // ===== AUDIO =====
         function crearContextoAudio() { try { return new (window.AudioContext || window.webkitAudioContext)(); } catch(e) { return null; } }
@@ -1258,6 +1259,7 @@
         function obtenerCategoria(titulo) {
             const t = titulo.toLowerCase();
             if (esGTA(titulo)) return 'GTA';
+            if (t.includes('assassin') && t.includes('creed')) return 'Assassins Creed';
             if (t.includes('mario')) return 'Mario Bros';
             if (t.includes('dragon ball') || t.includes('dragonball') || t.includes('dbz') || t.includes('piccolo') || t.includes('budokai')) return 'Dragon Ball';
             if (t.includes('resident evil') || t.includes('residen evil')) return 'Resident Evil';
@@ -1317,8 +1319,8 @@
         }
 
         async function cargarTodo(forceRefresh = false) {
-            const cacheKey = 'juegos_digitales_cache_v56';
-            const cacheTimeKey = 'juegos_digitales_time_v56';
+            const cacheKey = 'juegos_digitales_cache_v57';
+            const cacheTimeKey = 'juegos_digitales_time_v57';
             if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
 
             let cacheViejo = null;
