@@ -1263,8 +1263,10 @@
             if (t.includes('resident evil') || t.includes('residen evil')) return 'Resident Evil';
             if (t.includes('sonic') && !t.includes('hypersonic') && !t.includes('hsx')) return 'Sonic';
             if (t.includes('fifa') || t.includes('pes') || t.includes('efootball') || t.includes('wining') || t.includes('winning eleven') || t.includes('virtua pro')) return 'Fútbol';
+            // Carreras de autos, motos, rally, motocross y conducción.
+            const palabrasCarreras = ['nfs', 'need for speed', 'burnout', 'gran turismo', 'racing', 'race driver', 'forza', 'rally', 'wrc', 'dirt', 'grid', 'motogp', 'mxgp', 'motor storm', 'motorstorm', 'modnation', 'motocross', 'motorcycle', 'motorbike', 'superbike', 'tourist trophy', 'nascar', 'formula 1', 'f1', 'driver', 'drift', 'test drive', 'midnight club', 'project cars', 'assetto corsa', 'split second', 'sega rally', 'colin mcrae', 'cars'];
+            if (palabrasCarreras.some(p => t.includes(p))) return 'Carreras';
             if (PALABRAS_ACCION.some(p => t.includes(p))) return 'Acción';
-            if (t.includes('nfs') || t.includes('need for speed') || t.includes('burnout') || t.includes('gran turismo') || t.includes('racing') || t.includes('forza') || t.includes('rally') || t.includes('dirt') || t.includes('grid') || t.includes('motogp')) return 'Carreras';
             if (t.includes('ben 10') || t.includes('bob esponja') || t.includes('shrek') || t.includes('cars') || t.includes('lego') || t.includes('toy story') || t.includes('minecraft') || t.includes('disney') || t.includes('kirby') || t.includes('rayman') || t.includes('just dance') || t.includes('wii play') || t.includes('wii sports')) return 'Infantiles';
             return 'Otros';
         }
@@ -1315,8 +1317,8 @@
         }
 
         async function cargarTodo(forceRefresh = false) {
-            const cacheKey = 'juegos_digitales_cache_v55';
-            const cacheTimeKey = 'juegos_digitales_time_v55';
+            const cacheKey = 'juegos_digitales_cache_v56';
+            const cacheTimeKey = 'juegos_digitales_time_v56';
             if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
 
             let cacheViejo = null;
