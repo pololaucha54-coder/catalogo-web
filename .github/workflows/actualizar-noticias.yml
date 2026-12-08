@@ -1,4 +1,5 @@
 name: Actualizar ARCADE NEWS
+# La traducción usa Apertium con respaldo MyMemory.
 
 on:
   push:
