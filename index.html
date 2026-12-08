@@ -1289,7 +1289,7 @@
 
         function detectarTipo(carpeta, repo) {
             const partes = carpeta.toLowerCase().split('/').filter(Boolean)
-                .map(p => p.normalize('NFD').replace(/[\\u0300-\\u036f]/g, ''));
+                .map(p => p.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
             const esPS2 = (repo === REPO_PS2);
             for (const p of partes) {
                 if (p === 'proximos ports' || p === 'proximos-port' || p === 'proximos-ports' || p === 'proximos_ports') return repo === REPO_PS3_1 || repo === REPO_PS3_2 ? 'proximo-port' : 'catalogo';
