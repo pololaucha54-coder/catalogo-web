@@ -49,7 +49,17 @@
     .desc{font-size:15px;line-height:1.5;color:#b5c2e3;flex:1}
     .source{color:var(--muted);font-size:12px}
     .read{display:block;text-align:center;text-decoration:none;background:var(--pink);color:#10051a;padding:10px;border-radius:6px;font:700 11px 'Orbitron',sans-serif;letter-spacing:.5px}
-    .read:hover{filter:brightness(1.15)}
+        .read:hover{filter:brightness(1.15)}
+    .article-view{background:var(--card);border:1px solid var(--cyan);border-radius:12px;overflow:hidden;box-shadow:0 0 22px #00f0ff18}
+    .article-view[hidden]{display:none}
+    .article-cover{width:100%;max-height:440px;object-fit:cover;display:block;background:#101936}
+    .article-content{padding:clamp(18px,4vw,36px)}
+    .article-back{display:inline-block;margin-bottom:22px;border:1px solid var(--cyan);border-radius:6px;padding:10px 14px;background:transparent;color:var(--cyan);font:700 11px 'Orbitron',sans-serif;cursor:pointer}
+    .article-title{font:700 clamp(20px,4vw,32px)/1.4 'Orbitron',sans-serif;color:var(--cyan);margin:14px 0}
+    .article-description{font-size:18px;line-height:1.75;color:#d4def5;white-space:pre-line}
+    .article-source{margin-top:22px;color:var(--muted);font-size:13px}
+    .article-original{display:inline-block;margin-top:18px;color:var(--pink);font-weight:700;text-decoration:none}
+    .article-original:hover{text-decoration:underline}
     .empty{grid-column:1/-1;text-align:center;padding:35px 18px;background:var(--card);border:1px dashed var(--cyan);border-radius:10px;color:var(--muted);line-height:1.6}
     .empty strong{display:block;color:var(--yellow);font:700 13px 'Orbitron',sans-serif;margin-bottom:10px}
     footer{text-align:center;border-top:1px solid var(--border);margin-top:35px;padding:20px 10px;color:var(--muted);font-size:12px;line-height:1.7}
@@ -79,7 +89,8 @@
     <button class="refresh" id="refresh">↻ ACTUALIZAR</button>
   </div>
   <nav class="filters" id="filters" aria-label="Filtrar noticias"></nav>
-  <div class="status"><span id="count">Cargando noticias...</span><span id="updated"></span></div>
+  <div class="status" id="news-status"><span id="count">Cargando noticias...</span><span id="updated"></span></div>
+  <section class="article-view" id="article-view" hidden aria-live="polite"></section>
   <main class="grid" id="news-grid" aria-live="polite">
     <div class="empty"><strong>INICIANDO SISTEMA...</strong>Buscando transmisiones del mundo retro.</div>
   </main>
@@ -139,18 +150,62 @@
         ? `<img src="${esc(item.image)}" alt="" loading="lazy" onerror="this.parentElement.innerHTML='🎮'">`
         : '🎮';
       const url = /^https?:\/\//i.test(item.url || '') ? item.url : '#';
+      const itemIndex = allNews.indexOf(item);
       return `<article class="card">
         <div class="thumb">${image}</div>
         <div class="info">
           <div class="meta"><span class="category">${esc(item.category || 'VIDEOJUEGOS')}</span><span class="date">${esc(dateLabel(item.date))}</span></div>
           <h2>${esc(item.title || item.title_original || 'Noticia')}</h2>
-          <p class="desc">${esc(item.description || 'Abrí la publicación original para conocer todos los detalles.')}</p>
+          <p class="desc">${esc(item.description || 'Consultá el resumen de esta publicación.')}</p>
           <div class="source">FUENTE: ${esc(item.source || 'Publicación original')}</div>
-          <a class="read" href="${esc(url)}" target="_blank" rel="noopener noreferrer">LEER EN LA FUENTE ORIGINAL ↗</a>
+          <button class="read" type="button" data-news-index="${itemIndex}">LEER NOTICIA</button>
         </div>
       </article>`;
     }).join('');
   }
+
+  function openArticle(index) {
+    const item = allNews[index];
+    if (!item) return;
+    const articleView = document.getElementById('article-view');
+    const image = item.image && /^https?:\/\//i.test(item.image)
+      ? `<img class="article-cover" src="${esc(item.image)}" alt="" onerror="this.style.display='none'">`
+      : '';
+    const original = /^https?:\/\//i.test(item.url || '')
+      ? `<a class="article-original" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">Consultar publicación original ↗</a>`
+      : '';
+    articleView.innerHTML = `
+      ${image}
+      <div class="article-content">
+        <button class="article-back" type="button" id="back-to-news">← VOLVER A LAS NOTICIAS</button>
+        <div class="meta"><span class="category">${esc(item.category || 'VIDEOJUEGOS')}</span><span class="date">${esc(dateLabel(item.date))}</span></div>
+        <h2 class="article-title">${esc(item.title || item.title_original || 'Noticia')}</h2>
+        <p class="article-description">${esc(item.description || 'No hay un resumen disponible para esta publicación.')}</p>
+        <div class="article-source">FUENTE: ${esc(item.source || 'Publicación original')}</div>
+        ${original}
+      </div>`;
+    document.querySelector('.toolbar').hidden = true;
+    document.getElementById('filters').hidden = true;
+    document.getElementById('news-status').hidden = true;
+    grid.hidden = true;
+    articleView.hidden = false;
+    document.getElementById('back-to-news').addEventListener('click', closeArticle);
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  function closeArticle() {
+    document.getElementById('article-view').hidden = true;
+    document.querySelector('.toolbar').hidden = false;
+    document.getElementById('filters').hidden = false;
+    document.getElementById('news-status').hidden = false;
+    grid.hidden = false;
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  grid.addEventListener('click', event => {
+    const button = event.target.closest('[data-news-index]');
+    if (button) openArticle(Number(button.dataset.newsIndex));
+  });
 
   async function loadNews() {
     const button = document.getElementById('refresh');
