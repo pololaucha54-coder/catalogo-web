@@ -2,6 +2,7 @@
 """Genera noticias.json a partir de feeds RSS/Atom públicos."""
 import json
 import re
+from html.parser import HTMLParser
 import time
 import urllib.parse
 import urllib.request
@@ -159,6 +160,60 @@ def fetch_feed(feed):
         })
     return parsed
 
+class RetroVaultParser(HTMLParser):
+    """Extrae enlaces de artículos de la página pública de noticias."""
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.current = None
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            attrs = dict(attrs)
+            href = attrs.get("href", "")
+            if re.match(r"^/news/[a-z0-9-]+", href, re.I):
+                self.current = {"url": urllib.parse.urljoin("https://retrovault.ch", href), "text": ""}
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["text"] += " " + data
+    def handle_endtag(self, tag):
+        if tag == "a" and self.current is not None:
+            title = clean(self.current["text"])
+            if title and len(title) > 12:
+                self.current["title"] = title
+                self.links.append(self.current)
+            self.current = None
+
+def fetch_retrovault():
+    """Lee la lista pública de noticias de RetroVault; no descarga ni replica artículos."""
+    url = "https://retrovault.ch/news?lang=en"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=25) as response:
+        html = response.read().decode("utf-8", errors="replace")
+    parser = RetroVaultParser()
+    parser.feed(html)
+    parsed = []
+    seen = set()
+    for entry in parser.links:
+        link = entry["url"].split("?")[0]
+        title = entry["title"]
+        if link in seen or not KEYWORDS.search(title):
+            continue
+        seen.add(link)
+        parsed.append({
+            "title_original": title,
+            "description_original": "",
+            "url": link,
+            "date": "",
+            "image": "",
+            "source": "RetroVault",
+            "category": "RETRO / ACTUALIDAD",
+        })
+        if len(parsed) >= MAX_PER_FEED:
+            break
+    if not parsed:
+        raise RuntimeError("No se encontraron artículos; la estructura de la página puede haber cambiado.")
+    return parsed
+
 def main():
     all_items = []
     errors = []
@@ -169,6 +224,14 @@ def main():
         except Exception as exc:
             errors.append(f'{feed["name"]}: {exc}')
             print("ERROR:", feed["name"], exc)
+
+    try:
+        retro_items = fetch_retrovault()
+        all_items.extend(retro_items)
+        print("OK: RetroVault")
+    except Exception as exc:
+        errors.append(f"RetroVault: {exc}")
+        print("ERROR: RetroVault", exc)
 
     # Deduplicar por URL y ordenar por fecha.
     unique = {}
@@ -197,7 +260,7 @@ def main():
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "language": "es",
         "count": len(items),
-        "sources_checked": len(FEEDS),
+        "sources_checked": len(FEEDS) + 1,
         "errors": errors,
         "news": items,
     }
