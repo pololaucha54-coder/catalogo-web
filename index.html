@@ -1283,14 +1283,21 @@
             if (repo === REPO_PS4) return ramaPS4;
             return ramaPS2;
         }
+        // Optimiza las carátulas al entregarlas: WebP, tamaño adecuado y caché prolongada.
+        // Los archivos originales permanecen intactos en GitHub.
+        function optimizarImagen(origen, ancho = 640) {
+            return `https://wsrv.nl/?url=${encodeURIComponent(origen)}&w=${ancho}&q=74&output=webp&maxage=1y`;
+        }
         function getCoverUrl(archivo, repo, carpeta = "") {
             const ruta = carpeta ? `${carpeta}/${archivo}` : archivo;
-            return `https://raw.githubusercontent.com/${USER_GITHUB}/${repo}/${ramaDe(repo)}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+            const origen = `https://raw.githubusercontent.com/${USER_GITHUB}/${repo}/${ramaDe(repo)}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+            return optimizarImagen(origen, 640);
         }
         function getCoverUrlAlt(archivo, repo, carpeta = "") {
             const ruta = carpeta ? `${carpeta}/${archivo}` : archivo;
             const ver = ramaDe(repo) === 'HEAD' ? '' : '@' + ramaDe(repo);
-            return `https://cdn.jsdelivr.net/gh/${USER_GITHUB}/${repo}${ver}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+            const origen = `https://cdn.jsdelivr.net/gh/${USER_GITHUB}/${repo}${ver}/${ruta.split('/').map(encodeURIComponent).join('/')}`;
+            return optimizarImagen(origen, 640);
         }
         function imgFallback(img) {
             if (img.dataset.alt && !img.dataset.probado) { img.dataset.probado = '1'; img.src = img.dataset.alt; return; }
