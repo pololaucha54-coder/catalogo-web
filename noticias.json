@@ -1,10 +1,109 @@
 {
-  "updated_at": "2026-12-09T16:01:42.654001+00:00",
+  "updated_at": "2026-12-10T07:14:55.199753+00:00",
   "language": "es",
-  "count": 57,
+  "count": 58,
   "sources_checked": 5,
   "errors": [],
   "news": [
+    {
+      "title_original": "Laser Bear Industries Teases NES Video Mod",
+      "description_original": "NES/FC fans are spoiled for choice when it comes to video output mods. Between Kevtris’s (unfortunately discontinued) Hi-Def NES, Tim Worthington’s NESRGB, Krikzz’s RGB Blaster, and c0pperdragon’s PPUdigitizer, there are a ton of options for folks who simply won’t settle for RF or composite video output. Another challenger has entered the ring though, this time […]",
+      "url": "https://retrorgb.com/laser-bear-industries-teases-nes-video-mod.html",
+      "date": "2026-12-10T03:39:51+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "Industrias de Oso del láser *Teases *NES Vídeo *Mod",
+      "description": "*NES/*FC Los seguidores están estropeados para elección cuándo viene a salida de vídeo *mods. Entre *Kevtris es (desafortunadamente interrumpido) Hola-*Def *NES, Tim *Worthington *NESRGB, *Krikzz *RGB *Blaster, y *c0pperdragon *PPUdigitizer, hay una tonelada de opciones para *folks quién sencillamente no resolverá para *RF o *composite salida de vídeo. Otro *challenger ha introducido la red aun así, este tiempo […]"
+    },
+    {
+      "title_original": "Nintendo Switch 1 & 2 update 23.6.0 has been released",
+      "description_original": "Nintendo Switch 1 & 2 update 23.6.0 is now live. As you might imagine, Nintendo has released their typical vague notes as enumerated below. As a reminder, the FS exploit that has opened up the floodgate of homebrew on Switch 2 is only available on FW at or below 23.0.1. As such, if you wish to stay on exploitable firmware, you are advised to stay offline. Reportedly SmileBasic4 is still working on newer FW, but with patched FS, any possible homebrew would be bound in userland with limited...",
+      "url": "https://gbatemp.net/news/nintendo-switch-1-2-update-23-6-0-has-been-released.687425/",
+      "date": "2026-12-10T01:47:28+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687425.jpg?v=1796867548",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "Cambio de Nintendo 1 & 2 actualización 23.6.0 ha sido liberado",
+      "description": "Cambio de Nintendo 1 & 2 actualización 23.6.0 es ahora vivo. Como podrías imaginar, Nintendo ha liberado sus notas imprecisas típicas como enumeró abajo. Como recordatorio, el *FS proeza aquello ha abierto arriba del *floodgate de *homebrew encima Cambio 2 es sólo disponible en *FW en o abajo 23.0.1. Como tal, si deseas quedarte en *exploitable *firmware, estás asesorado para quedarse off-line. Según se dice *SmileBasic4 sigue funcionando en más nuevo *FW, pero con parchó *FS, cualquier posible *homebrew sería atado en *userland con limitó..."
+    },
+    {
+      "title_original": "3DO Game Terminus Released Physically And Digitally",
+      "description_original": "Retro Love Letter—which we’ve covered in the past for their 3DO Tempest port—has just put their new 3DO FPS “Terminus” up for sale as a digital download and a physical disc. A retro FPS in the same vein as Doom, Duke Nukem, or Marathon, “Terminus” puts players in the shoes of a space pirate investigating […]",
+      "url": "https://retrorgb.com/3do-game-terminus-released-physically-and-digitally.html",
+      "date": "2026-12-09T23:43:25+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "3 Juego *Terminus Liberado Físicamente Y Digitalmente",
+      "description": "*Retro Letra de amor—qué hemos cubierto antiguamente para su 3 *Tempest el puerto—acaba de poner su nuevo 3 *FPS “*Terminus” arriba para venta como descarga digital y un disco físico. Un *retro *FPS en la misma #veta como Hado, Duque *Nukem, o Maratón, “*Terminus” pone jugadores en los zapatos de un espaciales piratas investigando […]"
+    },
+    {
+      "title_original": "Sony reaffirms PlayStation's digital future with December 2027 deadline for PS5 disc orders",
+      "description_original": "We heard back in June that Sony were moving to an all-digital ecosystem for their PlayStation consoles. What was announced at the time was the end of physical disc production from January 2028, giving the platform a little over a year of new physical releases. Today we've had some additional clarification on exactly how this will be happening, Originally reported by Game File, Sony have been in touch with game publishers to set out a timeline for these final releases. Those wanting a new...",
+      "url": "https://gbatemp.net/news/sony-reaffirms-playstations-digital-future-with-december-2027-deadline-for-ps5-disc-orders.687417/",
+      "date": "2026-12-09T21:10:23+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687417.jpg?v=1796850624",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*Sony Reafirma *PlayStation futuro digital con diciembre 2027 fecha límite para *PS5 órdenes de disco",
+      "description": "Oímos atrás en junio que *Sony movía a un todo-ecosistema digital para su *PlayStation consolas. Qué estuvo anunciado en el tiempo era el fin de producción de disco físico de enero 2028, dando la #programa un poco sobre un año de emisiones físicas nuevas. Hoy hemos tenido alguna aclaración adicional encima exactamente cómo esto será pasar, Originalmente informado por Lima de Juego, *Sony ha sido en tacto con editores de juego para poner fuera de un *timeline para estas emisiones finales. Aquellos queriendo un nuevos..."
+    },
+    {
+      "title_original": "Bosconian500 - Namco's 1981 multi-directional arcade shooter unofficially arrives on the Amiga via AI/ELMGames",
+      "description_original": "ELMGames has released an unofficial native conversion of Namco’s 1981 multi-directional space shooter, Bosconian, for the Commodore Amiga. Rather than building an imitation from scratch, the developer used AI-assisted tools to translate the original arcade machine's three Z80 CPUs and custom score coprocessor directly into Motorola 68000 code. The result is Bosconian500, a hopefully accurate port",
+      "url": "https://www.indieretronews.com/feeds/6217246675591995406/comments/default",
+      "date": "2026-12-09T20:48:15.829000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-APHzTQZiliC4HkjEHUyTbvT4tGsjyTlD9tAbaDGMR9WI2p_-cRCVmmn7tFVXSLPARPW32gMUxu-Q-hb-OconFM2L1soWpjbFngp2-KtkOpPu72Ur1IJAjEbcwGs24QpDhtHnkkZ-jw80EsLIS4Z76J0csZvf028OxQjBDlbFreL-VS0maOYys5wpCjs/s72-w640-h480-c/BOS.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*Bosconian500 - *Namco 1981 *multi-arcada direccional *shooter *unofficially llega en el *Amiga vía *AI/*ELMGames",
+      "description": "*ELMGames Ha liberado una conversión nativa oficiosa de *Namco 1981 *multi-direccional espacial *shooter, *Bosconian, para el *Commodore *Amiga. Más que construir una imitación de arañazo, el desarrollador utilizó *AI-asistió herramientas para traducir la máquina de arcada original tres *Z80 *CPUs y coprocesador de marcador hecho de encargo directamente a *Motorola 68000 código. El resultado es *Bosconian500, un *hopefully puerto cuidadoso"
+    },
+    {
+      "title_original": "This version of Bomb Jack for the C64 via the Arlasoft Charity Bundle is well worth checking out",
+      "description_original": "I can still remember in the late 80's on my Amstrad CPC 464 playing the brilliant Arcade port ' Bomb Jack '. It is a game that required you the player to high jump and float about getting rid of all the bombs on the screen before they are used to blow up historic places of interest, which is made more difficult by the enemies on screen. It was such an awesome game that sadly many felt the C64",
+      "url": "https://www.indieretronews.com/feeds/1680817170516015650/comments/default",
+      "date": "2026-12-09T20:28:59.247000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEW82xVYngPL2mKm6Yq9Rsz9glwoC70KJTQmNR0hriMSccFNT84ObcORVsifQZI4tfj1i0KuKqzQRC9tug97uF0tgPazd1pQk-FAomNaonBxovNHaqdNpzRQM5AbDXREQWcimXxlLTTOrKPANnH2aWsWN6eGrX-tHjgG7of1K7ISocqEHUbLtqBbZDA3A/s72-w640-h456-c/bo.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Esta versión de Bomba Jack para el *C64 vía el *Arlasoft Fardo de Caridad es bien valor comprobando fuera",
+      "description": "Todavía puedo recordar en el tardío 80 es en mi *Amstrad *CPC 464 tocando el puerto de Arcada brillante ' Bomba Jack '. Es un juego que te requeriste el jugador a flotador y salto altos aproximadamente cogiendo librados de todas las bombas en la pantalla antes de que suelen golpe arriba de sitios históricos de interés, el cual está hecho más difícil por los enemigos encima pantalla. Era tal un *awesome juego que tristemente muchos sentían el *C64"
+    },
+    {
+      "title_original": "Rare's Tim Stamper Hosts Full Playthrough of Cancelled N64 Game Twelve Tales: Conker 64",
+      "description_original": "Hold on to your nuts. Rare co-founder Tim Stamper has uploaded the second episode of his new YouTube show In Tim's World. First revealed back in November , the show sees the British developer \"open the vault\" on his storied career, sharing a treasure trove of hidden gems including documents, demos, anecdotes, and other gems that have been stowed away over the past 30+ years. You can watch the premiere stream below. No doubt it will be made VOD afterwards. The new episode features a full playthrough of the unfinished N64 release Twelve Tales: Conker 64 . Originally announced at E3 1997 (under the working title Conker's Quest ), it is believed that Nintendo eventually hit the brakes on the title after considering its cutesy and colourful action too similar to another Rare N64 smash, Banjo-Kazooie . Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/rares-tim-stamper-hosts-full-playthrough-of-cancelled-n64-game-twelve-tales-conker-64",
+      "date": "2026-12-09T19:15:00+00:00",
+      "image": "https://images.timeextension.com/c306ce90cbd26/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Raro Tim *Stamper los anfitriones Llenos *Playthrough de Anulados *N64 Juego Doce Cuentos: *Conker 64",
+      "description": "Agarrarse a vuestras tuercas. Raro *co-fundador Tim *Stamper ha cargado el segundo episodio de su espectáculo de YouTube/Youtube nuevo En el mundo de Tim. Primero revelado atrás en noviembre , el espectáculo ve el desarrollador británico \"abre la bóveda\" en su *storied carrera, compartiendo un tesoro *trove de las gemas escondidas que incluyen documentos, *demos, anécdotas, y otras gemas que ha sido *stowed fuera sobre el pasado 30+ años. Puedes mirar el *premiere corriente abajo. Sin duda será hecho *VOD después. El episodio nuevo consta un lleno *playthrough del inacabado *N64 emisión Doce Cuentos: *Conker 64 . Originalmente anunciado en *E3 1997 (bajo el título laborable *Conker Búsqueda ), está creído"
+    },
+    {
+      "title_original": "Bitmap Books to Release Lavish Tome on Classic RPG Series Quest for Glory in February",
+      "description_original": "That's not how you use a lockpick... Bitmap Books, purveyors of fine, knee-numbing novels, has announced a new title focusing on Sierra On-Line's classic RPG series, Quest for Glory . The fittingly titled Questing for Glory: The Definitive History of the Quest for Glory Series will be published in February 2027. Written by Jason Mical, this mammoth, 536-page hardback documents the history of the pioneering high fantasy franchise - from its early inception at studio Sierra On-Line, through its seminal 1989 release Quest for Glory: So You Want to Be a Hero? and no less than four sequels, including emergency side-title Quest for Glory III: Wages of War (1992), and series finale Quest for Glory V: Dragon Fire (1998) Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/bitmap-books-to-release-lavish-tome-on-classic-rpg-series-quest-for-glory-in-february",
+      "date": "2026-12-09T17:00:00+00:00",
+      "image": "https://images.timeextension.com/759984240df15/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "*Bitmap Libros para Liberar *Lavish *Tome en Clásicos *RPG Búsqueda de Serie para Gloria en febrero",
+      "description": "Aquello no es qué utilizas un *lockpick... *Bitmap Libros, *purveyors de finos, rodilla-*numbing novelas, ha anunciado un título nuevo que enfoca encima Sierra On-line clásico *RPG serie, Búsqueda para Gloria . El *fittingly tituló *Questing para Gloria: La Historia Definitiva de la Búsqueda para Serie de Gloria será publicada en febrero 2027. Escrito por Jason *Mical, este mamut, 536-página *hardback documentos la historia de la franquicia de fantasía alta pionera - de su temprano *inception en estudio Sierra On-line, a través de su seminal 1989 Búsqueda de emisión para Gloria: Así que Quieres Ser un Héroe ? Y no menos de cuatro secuelas, incluyendo lado de emergencia-Búsqueda de título para Gloria III: Sueldos"
+    },
+    {
+      "title_original": "Hands On: sd2snes+ Link - an Utterly Essential Upgrade for Your Original SNES Hardware",
+      "description_original": "Online play, cloud saves, RetroAchievements, online ROM patching, and more. While there are a dizzying number of ways to play retro games these days – including modern hardware, emulation and FPGA clones – I can't help but find myself drawn back to my original system every once in a while for a truly authentic experience. The issue with this approach, of course, is that by picking the pure option, you deny yourself access to some of the more welcome creature comforts that have appeared over the decades – such as save states, RetroAchievements , online play, cloud saves and more. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/features/hands-on-sd2snesplus-link-an-utterly-essential-upgrade-for-your-original-snes-hardware",
+      "date": "2026-12-09T16:00:00+00:00",
+      "image": "https://images.timeextension.com/bd9bc749ef0d5/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Manos Encima: *sd2snes+ Enlace - un Absolutamente Esencial *Upgrade para Vuestro Original *SNES Hardware",
+      "description": "Juego on-line, la nube salva, *RetroAchievements, ROM on-line que parcha, y más. Mientras hay un *dizzying número de maneras de tocar *retro juegos estos hardware moderno que incluye días, emulación y *FPGA clones – I no puede ayudar pero me encontrar dibujado atrás a mi sistema original cada de vez en cuando para una experiencia verdaderamente auténtica. El asunto con esta aproximación, naturalmente, es que por elegir la opción pura, te niegas accede a algunos de la criatura más bienvenida consuela aquello ha parecido a lo largo de las décadas – como salvar estados, *RetroAchievements , juego on-line, la nube salva y más. Leído la prenda llena en timeextension.com"
+    },
     {
       "title_original": "Here's Your First Look Inside CeX's New Retro Store",
       "description_original": "Update: Opens today in Birmingham. If you've been reading this site for a while, you'll no doubt be aware that I have a particular fondness for Computer Exchange, otherwise known as CeX. This isn't based on the modern-day iteration of the store, I should note, but the original '90s and 2000s format, which was focused almost entirely on video games and even extended to Japanese and North American imports. I got my Japanese Dreamcast from CeX close to launch, as well as systems like the Neo Geo Pocket Color and Bandai WonderSwan. Read the full article on timeextension.com",
@@ -13,7 +112,7 @@
       "image": "https://images.timeextension.com/e107a00dfbe9a/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Aquí es Vuestro Primer Interior de Cariz *CeX Nuevo *Retro Tienda",
+      "title": "Aquí es Vuestro Primer Cariz Dentro de *CeX Nuevo *Retro Tienda",
       "description": "Actualización: Abre hoy en *Birmingham. Si has sido leyendo este sitio para un rato, sin duda serás consciente que tengo un particular *fondness para Cambio de Ordenador, *otherwise sabido como *CeX. Esto no es basado en la iteracióndedía moderno de la tienda, tendría que notar, pero el original '90*s y @2000s formato, el cual estuvo enfocado casi enteramente en videojuegos e incluso extendidos a importaciones japonesas y norteamericanas. Cogía mi japonés *Dreamcast de *CeX cercano de lanzar, así como sistemas como el *Neo *Geo Color de Bolsillo y *Bandai *WonderSwan. Leído la prenda llena en timeextension.com"
     },
     {
@@ -226,17 +325,6 @@
       "description": "Qué títulos quieres ver celebrado en 2027? *Sega Actualmente está corriendo una urna para decidir cuál de sus títulos para traer atrás al *spotlight como parte de su nuevo *Sega Universo *retro iniciativa. Anunciado más temprano este año en abril con el *tagline \"Ningún Viejo, Oro de Estancia\" , *Sega el universo es un proyecto que objetivos a *revisit amados *Sega títulos, \"*leveraging les a formas nuevas de diversión allende el reino de *gaming\" — concretamente, a través de la creación de nuevo *merch y la organización de lazo especial-en casos, constando entrevistas con sus creadores originales (aunque el sitio web parece para sugerir votando es una manera buena de asomar *Sega, \"Los juegos"
     },
     {
-      "title_original": "'I Don't Recall Seeing Any Other Famicom RPGs That Used This Method' - Ultima IV NES Dev Spills the Secrets of the Legendary Port",
-      "description_original": "The game once heralded by EGM staff as \"the best RPG the NES ever saw\". In a recent interview with Time Extension, Reiko Horimoto, the artist behind Ultima IV 's NES port, shared some details about working on the legendary RPG series . This includes the fascinating story of how the developer Infinity landed the project in the first place, and some interesting recollections about her own detail-obsessed approach to the game's artwork and animations. Released a few years after Ultima IV: Quest of the Avatar 's original 1985 release, Ultima: Quest of the Avatar was the second Ultima game to land on Nintendo consoles, following the Pony Canyon- and FCI-published ports of Ultima III: Exodus for the Nintendo Famicom/Nintendo Entertainment System. It was also the first Ultima game to feature Infinity as a developer. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/i-dont-recall-seeing-any-other-famicom-rpgs-that-used-this-method-ultima-iv-nes-dev-spills-the-secrets-of-the-legendary-port",
-      "date": "2026-12-07T17:00:00+00:00",
-      "image": "https://images.timeextension.com/8974a2c9ccce1/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "'No Retiro Viendo Cualquier Otro *Famicom *RPGs Aquello Utilizó Este Método' - *Ultima IV *NES *Dev Derrames los Secretos del Puerto Legendario",
-      "description": "El juego una vez *heralded por *EGM personal como \"el más *RPG el *NES nunca vio\". En una entrevista reciente con Prórroga de Tiempo, *Reiko *Horimoto, el artista detrás de *Ultima IV *NES puerto, compartido algunos detalles sobre laborables en el legendarios *RPG serie . Esto incluye el *fascinating historia de cómo la Infinidad de desarrollador aterrizó el proyecto en primer lugar, y algunos interesando *recollections sobre su detalle propio-aproximación obsesionada a las ilustraciones y las animaciones del juego. Liberado unos cuantos años después de *Ultima IV: Búsqueda del Avatar original 1985 emisión, *Ultima: la búsqueda del Avatar era el segundo *Ultima juego para aterrizar encima consolas de Nintendo, siguiendo el Poney *Canyon- un"
-    },
-    {
       "title_original": "Earth 64 turns any place on Earth into a Super Mario 64 ROM hack",
       "description_original": "Earth 64 turns any spot on the planet into a playable Super Mario 64 level. Search for a spot and it generates an N64 ROM with Mario playable in that area. With auto-generated buildings, 140 hand-made 3D models of famous landmarks and even real cars to drive around in. Areas of 150 to 600 m are said to work best and up to about ~300m everything is at real scale, with Mario standing 1.6m tall - so anything bigger is scaled down to fit. Developer Mochi64 says on X that bigger maps are being...",
       "url": "https://gbatemp.net/news/earth-64-turns-any-place-on-earth-into-a-super-mario-64-rom-hack.687346/",
@@ -268,28 +356,6 @@
       "category": "HARDWARE / MODIFICACIONES",
       "title": "*Mega *EverDrive *Pro *Firmware *v26.1206",
       "description": "*Krikzz Ha sido liberando algún *firmware actualizaciones para el *Mega *EverDrive *Pro: Un Carro de ROM que te dejas para tocar Génesis/*Mega Paseo, Sistema Maestro, *Sega CD e incluso 32*x (con el 32*x hardware) juegos en hardware original. La adición principal es apoyo lleno para el (notorio) juego *Paprium, dejándolo para obrar sencillamente por caer […]"
-    },
-    {
-      "title_original": "Archivist Preserves Namco's Super Cute, Japan-Only Mobile Game Mappy World",
-      "description_original": "ACAM. Mobile game preservationist \"Yuviapp\" is at it again, scoring another long-abandoned Japanese \"keitei\" title and archiving it for posterity. This time, it's Namco's arcade platformer, Mappy World , starring the studio's titular police protagonist. Originally released for mobile platforms in 2011, Mappy World is a remastered and updated edition of Namco's 1983 arcade smash, Mappy . Much like the original game, players control the rodent lawman as he attempts to recover stolen goods from a gang of cats (\"Mweykys\") led by the nefarious Goro (or \"Nyamko\"). Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/archivist-preserves-namcos-super-cute-japan-only-mobile-game-mappy-world",
-      "date": "2026-12-07T16:00:00+00:00",
-      "image": "https://images.timeextension.com/97d02a40494bc/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Archivist #Coto *Namco *Super Lindos, Japón-Juego Móvil Único *Mappy Mundo",
-      "description": "*ACAM. Juego móvil *preservationist \"*Yuviapp\" es en él otra vez, puntuando otro largo-abandonado japonés \"*keitei\" título y *archiving él para posteridad. Este tiempo, es *Namco arcada *platformer, *Mappy Mundo , protagonizando el estudio *titular protagonista de policía. Originalmente liberado para #programa móviles en 2011, *Mappy el mundo es un *remastered y edición actualizada de *Namco 1983 choque de arcada, *Mappy . Mucho como el juego original, los jugadores controlan el roedor *lawman como intenta para recuperar bienes robados de una banda de gatos (\"*Mweykys\") dirigió por el *nefarious *Goro (o \"*Nyamko\"). Leído la prenda llena en timeextension.com"
-    },
-    {
-      "title_original": "Hiroshi Is a Sublime and Mindful Music Maker for New Nintendo 3DS",
-      "description_original": "\"Free for everyone soon. That's a promise.\". Japanese audiophile developer The Kyoto Connection has released a new music-making package for the New Nintendo 3DS. Hiroshi offers a variety of tools allowing users to compose and mix their own ambient scoring, with the software itself punctuated with themes of serenity and the encompassing power of sound. The powerful, tuneful tool boasts a sequencer, four synthesisers, five instruments, a drum machine, and a mixer, all housed in a compact, easy-to-use app. Notes are drawn via the stylus and touchscreen, and Hiroshi's four playheads then compose the tune at their own tempo, ensuring that the music plays differently with each loop. Tuning is handled by the app automatically, so you'd have to work pretty hard to make any of your compositions sound off-key or out of time. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/hiroshi-is-a-sublime-and-mindful-music-maker-for-new-nintendo-3ds",
-      "date": "2026-12-07T15:00:00+00:00",
-      "image": "https://images.timeextension.com/a278deaaee435/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Hiroshi Es un Sublime y *Mindful Fabricante de Música para Nintendo Nuevo 3*DS",
-      "description": "\"Libre para todo el mundo pronto. Aquello es una promesa .\". Japonés *audiophile desarrollador El *Kyoto la conexión ha liberado una música nueva-haciendo envase para el Nintendo Nuevo 3*DS. *Hiroshi Ofertas una variedad de las herramientas que dejan usuarios para componer y mezclar su propio ambiental puntuando, con el software él *punctuated con temas de serenidad y el poder de abarcar de sonido. El poderoso, *tuneful la herramienta presume un secuenciador, cuatro *synthesisers, cinco instrumentos, una máquina de bidón, y un *mixer, todo albergado en un compacto, fácil-a-aplicación de uso. Las notas están dibujadas vía el *stylus y *touchscreen, y *Hiroshi cuatro *playheads entonces componer la tonada en su tempo propio, asegurando que el *musi"
     },
     {
       "title_original": "Switch 2 games are now running on the original Switch",
@@ -435,17 +501,6 @@
       "description": "El *ArcStation emulador de paseo óptico para el original *PlayStation sólo cogía otro *firmware revisión con algunas características nuevas. El más *noticeable es la interfaz de usuario nueva, con características como unos favoritos y *recents carta, así como apoyo para el *PlayStation Ratón y *GunCon. Puedes ahora vistas de juego del cambio con *L1/*R1 y *L2/*R2 lata […]"
     },
     {
-      "title_original": "GEOBLASTER - A rather cool Geometry Wars clone for the Amiga via AI/Boingballs",
-      "description_original": "A Geometry Wars clone called GeoBlaster has appeared via AI and Boingballs. Taking clear inspiration from modern twin-stick classics, the game drops you into a reactive, physically deforming neon grid where the floor literally ripples and bends under the weight of your firepower. You will dodge relentless enemy formations, fight your way out of gravitational vortices, scoop up cores, and trigger",
-      "url": "https://www.indieretronews.com/feeds/1995844066891743658/comments/default",
-      "date": "2026-12-03T19:58:30.217000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbS_c976_gOWGy8RMDaqUbOdDv7lEiWY60v2CJ9lBUMzKQxgUO0BtFxkyiZjoB_l0JiWvUrkvqmvFl_pOH6XkVNUMhaIasw0cJuEHfhaMPXWN6agqGeSlRvWpx0RPWJhHm1NEEr1sK1BbRjNg0nqw_U_CoIXJDhyV3UWgijPZDDfgJzQ13Tw2YtoOKDHI/s72-w640-h214-c/GEO.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "*GEOBLASTER - Una Geometría bastante fresca clon de Guerras para el *Amiga vía *AI/*Boingballs",
-      "description": "Unas Guerras de Geometría clonan llamadas *GeoBlaster ha parecido vía *AI y *Boingballs. Tomando inspiración clara de gemelo moderno-enganchar *classics, las gotas de juego tú a un reactivo, físicamente deformando verja de neón donde el piso literalmente *ripples y curvas bajo el peso de vuestra potencia de fuego. Tú *dodge formaciones de enemigo implacable, pelea vuestra manera fuera de vórtices gravitacionales, exclusiva arriba de núcleos, y gatillo"
-    },
-    {
       "title_original": "Grammy award-winning 8-Bit Big Band removes Nintendo videos from YouTube",
       "description_original": "The 8-Bit Big Band, the Grammy award-winning jazz orchestra who arrange popular video game tracks in a live jazz band fashion have removed their Nintendo remixes from their YouTube channel as well as from some streaming services too. Approximately 37 songs were pulled including both of the band's Grammy winners, Kirby Super Star's \"Meta Knight's Revenge\" and \"Super Mario Praise Break\". In a notice on its website, band lead Charlie Rosen explained why: You may have noticed that certain...",
       "url": "https://gbatemp.net/news/grammy-award-winning-8-bit-big-band-removes-nintendo-videos-from-youtube.687210/",
@@ -457,17 +512,6 @@
       "description": "El 8-Mordió Banda Grande, el *Grammy orquesta de jazz galardonado quiénes arreglan pistas de videojuego popular en una moda de banda de jazz viva han sacado su Nintendo *remixes de su canal de YouTube/Youtube así como de algún *streaming servicios también. Aproximadamente 37 canciones estuvieron estiradas incluyendo tanto de la banda *Grammy ganadores, *Kirby *Super Estrella \"*Meta la venganza del caballero\" y \"*Super Pausa de Elogio del Mario\". En un aviso en su sitio web, ventaja de banda Charlie *Rosen explicado por qué: puedes haber notado que seguro..."
     },
     {
-      "title_original": "Virtua Racing 32x Ported To Saturn",
-      "description_original": "Developer Ardiloso has just released a port of the 32x’s Virtua Racing Deluxe to the Sega Saturn that runs at the same 30fps of the arcade original and fills the screen at 320×240 resolution. There’s even analog controller support and some other updates that are listed below. The Sega Guys did a video breaking it […]",
-      "url": "https://retrorgb.com/virtua-racing-32x-ported-to-saturn.html",
-      "date": "2026-12-03T17:10:07+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*Virtua Corriendo 32*x *Ported A Saturno",
-      "description": "Desarrollador *Ardiloso ha sólo liberó un puerto del 32*x *Virtua Corriendo *Deluxe al *Sega Saturno que carreras en el mismo 30*fps del original de arcada y llena la pantalla en 320×240 resolución. Allí ha incluso apoyo de controlador analógico y algunos otras actualizaciones que está listado abajo. El *Sega los tipos hicieron un vídeo que lo rompe […]"
-    },
-    {
       "title_original": "Nintendo is reportedly pushing publishers towards game-key cards",
       "description_original": "Nintendo is reportedly pushing third-party publishers to release their Nintendo Switch 2 games as game-key cards instead of full cartridges according to publisher Lost in Cult. The claim, made on X comes days after Nintendo confirmed that its own Kirby and the World Beyond will ship as a game-key card. [...] the case remains they are *absolutely* pushing us more and more towards Game-Key Card options, they're getting quite forceful about it [...] Costs are going up, imo like every other...",
       "url": "https://gbatemp.net/news/nintendo-is-reportedly-pushing-publishers-towards-game-key-cards.687209/",
@@ -477,17 +521,6 @@
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Nintendo según se dice está pulsando editores hacia juego-cartas claves",
       "description": "Nintendo según se dice está pulsando tercer-editores de fiesta para liberar su Cambio de Nintendo 2 juegos como juego-cartas claves en vez de cartuchos llenos según el editor Perdido en Culto. La reclamación, hizo encima X viene días después de que Nintendo confirmó que su propio *Kirby y el Mundial Más allá embarcará como juego-carta clave. [...] Los restos de caso absolutamente están* pulsándonos * más y más hacia Juego-opciones de Carta Clave, están cogiendo bastante enérgicos aproximadamente él [...] Los costes están remontando, *imo como cada otro..."
-    },
-    {
-      "title_original": "OSSC Composite & S-Video Native Support",
-      "description_original": "Developer manfredi90 just released another alternate/2nd firmware for the original OSSC called “OSSC CVBS”, this time adding native support for composite and S-Video via the RCA and VGA inputs. You can use this to scale both signals all the way up to 1080p, or combine it with a cheap VGA/SCART or YPbPr DAC to essentially […]",
-      "url": "https://retrorgb.com/ossc-composite-s-video-native-support.html",
-      "date": "2026-12-02T17:15:10+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*OSSC *Composite & *S-Vídeo Apoyo Nativo",
-      "description": "Desarrollador *manfredi90 sólo liberó otro alterna/2.º *firmware para el original *OSSC llamado “*OSSC *CVBS”, este tiempo que añade apoyo nativo para *composite y *S-Vídeo vía el *RCA y *VGA entradas. Puedes utilizar esto a escala ambos señala completamente hasta 1080*p, o combinar él con un barato *VGA/*SCART o *YPbPr *DAC a esencialmente […]"
     },
     {
       "title_original": "Kirby and the World Beyond launches 4th March alongside Kirby-themed Joy-Cons",
@@ -523,113 +556,91 @@
       "description": "*Kurumuz Ha liberado *kaiHEN 20261128.1, y lo hace más fácil que nunca a *mod Cambio 2 juegos, sólo un día después del anterior *kaiHEN la actualización añadió apoyo de biblioteca compartida. *Mod Las limas sencillamente cogen caídas al *SD carta y es entonces cargado automáticamente cada vez unos inicios de juego - la misma manera *LayeredFS obras con *Atmosphère en el Cambio 1. Obra para Cambio 1 juegos tocaron en un Cambio 2 también, y el diseño de carpeta empareja *Atmosphère es, así que existiendo *mods puede ser *reused por emotivo les al..."
     },
     {
-      "title_original": "How to update your Switch 2 to 23.0.1 offline using a modded Switch 1",
-      "description_original": "A new tool by @JmpCallPoo can update any Switch 2 on an older firmware without the console ever going online to version 23.0.1 - the version kaiHEN requires. A modded Switch 1 simply shares the update through Nintendo's own \"Match version with local users\" feature, so nothing is modified on the Switch 2 and it can even enable exFAT support too. This method is particularly useful as no known game cart carries version 23.0.1 and going online risks landing on 23.5.0, which patched the...",
-      "url": "https://gbatemp.net/news/how-to-update-your-switch-2-to-23-0-1-offline-using-a-modded-switch-1.687043/",
-      "date": "2026-11-29T14:01:55+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687043.jpg?v=1795950053",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Cómo para actualizar vuestro Cambio 2 a 23.0.1 off-line utilizando un *modded Cambio 1",
-      "description": "Una herramienta nueva por @*JmpCallPoo puede actualizar cualquier Cambio 2 en un más viejo *firmware sin la consola nunca yendo on-line a versión 23.0.1 - la versión *kaiHEN requiere. Un *modded Cambio 1 sencillamente comparte la actualización a través de la \"versión de Partido propio de Nintendo con característica de\" usuarios locales, así que nada está modificado en el Cambio 2 e incluso puede habilitar *exFAT apoyo también. Este método es particularmente útil como ningún carro de juego sabido lleva versión 23.0.1 y yendo los riesgos on-line que aterrizan encima 23.5.0, el cual parchó el..."
-    },
-    {
-      "title_original": "Xbox GDK has reportedly leaked, could help GTA VI PC port efforts",
-      "description_original": "The Xbox half of Microsoft's Xbox Game Development Kit (GDK) has reportedly leaked online and according to a post on Reddit, it has already reached some of the groups working on the unofficial PC ports of Grand Theft Auto VI. The GDK is the toolkit every Xbox Series game is built with. The PC half was already public but the Xbox console parts were previously only provided to licensed studios under NDA. The leaked portion contains technical details of the Xbox optimized version of DirectX...",
-      "url": "https://gbatemp.net/news/xbox-gdk-has-reportedly-leaked-could-help-gta-vi-pc-port-efforts.687041/",
-      "date": "2026-11-29T10:00:36+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687041.jpg?v=1795946437",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*Xbox *GDK Según se dice ha filtrado, podría ayudar *GTA VI PC esfuerzos portuarios",
-      "description": "El *Xbox mitad de Microsoft *Xbox Caja de Desarrollo del Juego (*GDK) según se dice ha filtrado on-line y según un poste en *Reddit, ha ya logró algunos de los grupos que obran en los puertos de PC oficiosos de Coche de Robo Magnífico VI. El *GDK es el *toolkit cada *Xbox juego de Serie está construido con. La mitad de PC era ya pública pero el *Xbox partes de consola eran anteriormente sólo proporcionados a autorizó estudios bajo *NDA. La porción filtrada contiene detalles técnicos del *Xbox versión optimizada de *DirectX..."
-    },
-    {
-      "title_original": "Tutoriel Hades 1.2.1 tutorial: play Game Boy Advance games on PC, Mac and Linux Install the Hades 1.2.1 GBA emulator, load the BIOS and a ROM, and use the 1.2 additions: cheats and the xBRZ filter. RetroVault Team 09/12/2026 30 0",
+      "title_original": "Tutoriel Hades 1.2.1 tutorial: play Game Boy Advance games on PC, Mac and Linux Install the Hades 1.2.1 GBA emulator, load the BIOS and a ROM, and use the 1.2 additions: cheats and the xBRZ filter. RetroVault Team 09/12/2026 43 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-hades-121-jouer-jeux-game-boy-advance-pc-mac-linux-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel *Hades 1.2.1 preceptoral: juegos de Avance de Game Boy de juego encima PC, *Mac y Linux Instala el *Hades 1.2.1 *GBA emulador, carga el *BIOS y una ROM, y utilizar las 1.2 adiciones: trampas y el *xBRZ filtro. *RetroVault Equipo 09/12/2026 30 0",
+      "title": "*Tutoriel *Hades 1.2.1 preceptoral: juegos de Avance de Game Boy de juego encima PC, *Mac y Linux Instala el *Hades 1.2.1 *GBA emulador, carga el *BIOS y una ROM, y utilizar las 1.2 adiciones: trampas y el *xBRZ filtro. *RetroVault Equipo 09/12/2026 43 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, ar… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 09/12/2026 32 0",
+      "title_original": "Retrogaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, ar… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 09/12/2026 42 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/banjo-kazooie-4-quest-for-kurkoins-rom-hack-n64-23-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, *ar… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 09/12/2026 32 0",
+      "title": "*Retrogaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, *ar… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 09/12/2026 42 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro The Analogue Pocket finally supports the DAC: analog video for CRTs a… Analogue has updated the Pocket to use the DAC, back in stock at $89.99. Cables are expected in ear… 09/12/2026 30 0",
+      "title_original": "Hardware Retro The Analogue Pocket finally supports the DAC: analog video for CRTs a… Analogue has updated the Pocket to use the DAC, back in stock at $89.99. Cables are expected in ear… 09/12/2026 46 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/analogue-pocket-dac-support-sortie-analogique-crt-pvm-89-dollars-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro El Bolsillo de Equivalente finalmente apoya el *DAC: vídeo analógico para *CRTs un… Equivalente ha actualizado el Bolsillo para utilizar el *DAC, atrás en stock en $89.99. Los cables están esperados en oreja… 09/12/2026 30 0",
+      "title": "Hardware *Retro El Bolsillo de Equivalente finalmente apoya el *DAC: vídeo analógico para *CRTs un… Equivalente ha actualizado el Bolsillo para utilizar el *DAC, atrás en stock en $89.99. Los cables están esperados en oreja… 09/12/2026 46 0",
       "description": ""
     },
     {
-      "title_original": "Hack & Homebrew PS5 firmware 14.40 is out, the fourth security patch in six weeks Sony released version 26.08-14.40.00 on December 3. The public jailbreak is still limited to firmwa… 07/12/2026 70 0",
+      "title_original": "Hack & Homebrew PS5 firmware 14.40 is out, the fourth security patch in six weeks Sony released version 26.08-14.40.00 on December 3. The public jailbreak is still limited to firmwa… 07/12/2026 83 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ps5-firmware-1440-correctifs-securite-quatrieme-mise-a-jour-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Tajo & *Homebrew *PS5 *firmware 14.40 es fuera, el cuarto parche de seguridad en seis semanas *Sony versión liberada 26.08-14.40.00 encima diciembre 3. El público *jailbreak es todavía limitado a *firmwa… 07/12/2026 70 0",
+      "title": "Tajo & *Homebrew *PS5 *firmware 14.40 es fuera, el cuarto parche de seguridad en seis semanas *Sony versión liberada 26.08-14.40.00 encima diciembre 3. El público *jailbreak es todavía limitado a *firmwa… 07/12/2026 83 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew NESDev Compo 2026: the NES game contest is open until March 1, 2027, … 64 KB of ROM at most, real hardware as the target and possibly a cartridge at the end: the 2026 edi… 07/12/2026 60 0",
+      "title_original": "Homebrew NESDev Compo 2026: the NES game contest is open until March 1, 2027, … 64 KB of ROM at most, real hardware as the target and possibly a cartridge at the end: the 2026 edi… 07/12/2026 69 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/nesdev-compo-2026-concours-jeux-nes-homebrew-ouvert-mars-2027",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew *NESDev *Compo 2026: el *NES concurso de juego es abierto hasta que Marcha 1, 2027, … 64 *KB de ROM como máximo, hardware real como el objetivo y posiblemente un cartucho al final: el 2026 *edi… 07/12/2026 60 0",
+      "title": "*Homebrew *NESDev *Compo 2026: el *NES concurso de juego es abierto hasta que Marcha 1, 2027, … 64 *KB de ROM como máximo, hardware real como el objetivo y posiblemente un cartucho al final: el 2026 *edi… 07/12/2026 69 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew Age of Empires II finally runs on Dreamcast, recompiled from the PS2 … An experimental beta rebuilds the PS2 game for Sega's console. You need to supply your own European… 07/12/2026 60 0",
+      "title_original": "Homebrew Age of Empires II finally runs on Dreamcast, recompiled from the PS2 … An experimental beta rebuilds the PS2 game for Sega's console. You need to supply your own European… 07/12/2026 69 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/age-of-empires-2-dreamcast-recompilation-ps2-beta-011-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew Edad de Imperios II finalmente carreras en *Dreamcast, *recompiled del *PS2 … Una beta experimental reconstruye el *PS2 juego para *Sega consola. Necesitas suministrar vuestro europeo propio… 07/12/2026 60 0",
+      "title": "*Homebrew Edad de Imperios II finalmente carreras en *Dreamcast, *recompiled del *PS2 … Una beta experimental reconstruye el *PS2 juego para *Sega consola. Necesitas suministrar vuestro europeo propio… 07/12/2026 69 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming 8-Bit Advent: an advent calendar with a new retro game to play in you… Twenty-four doors, twenty-four small Christmas games styled after 8-bit machines, free, with no sig… 07/12/2026 45 0",
+      "title_original": "Retrogaming 8-Bit Advent: an advent calendar with a new retro game to play in you… Twenty-four doors, twenty-four small Christmas games styled after 8-bit machines, free, with no sig… 07/12/2026 53 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/8-bit-advent-calendrier-avent-jeux-retro-navigateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming 8-Mordió Advenimiento: un calendario de advenimiento con un nuevo *retro juego para tocar en ti… Veinticuatro puertas, veinticuatro Navidad pequeña juegos *styled después de que 8-mordió máquinas, gratis, sin *sig… 07/12/2026 45 0",
+      "title": "*Retrogaming 8-Mordió Advenimiento: un calendario de advenimiento con un nuevo *retro juego para tocar en ti… Veinticuatro puertas, veinticuatro Navidad pequeña juegos *styled después de que 8-mordió máquinas, gratis, sin *sig… 07/12/2026 53 0",
       "description": ""
     },
     {
-      "title_original": "Hack & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 07/12/2026 3,539 0",
+      "title_original": "Hack & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 07/12/2026 3,551 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ps5-relapse-jailbreak-guide-debutant-firmware-700-1360-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Tajo & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 07/12/2026 3,539 0",
+      "title": "Tajo & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 07/12/2026 3,551 0",
       "description": ""
     }
   ]
