@@ -1529,6 +1529,13 @@
         }
 
         function precioLabel(g) {
+            // Promoción especial visible para estas tres aplicaciones/juegos de Xbox 360.
+            const tituloPromoXbox = normTxt(g.title);
+            if (/xuper ?tv 360/.test(tituloPromoXbox) ||
+                /youtube 360/.test(tituloPromoXbox) ||
+                /harissa ?ds 360/.test(tituloPromoXbox)) {
+                return '$5.000 · $3.000 c/u si llevás 2 o más';
+            }
             if (g.tipo === 'promocion') {
                 const p = grupoPromo(g);
                 if (p) return p.etiqueta || 'PROMO';
