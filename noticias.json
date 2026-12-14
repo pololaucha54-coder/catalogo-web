@@ -1,12 +1,21 @@
 {
-  "updated_at": "2026-12-13T20:34:43.526978+00:00",
+  "updated_at": "2026-12-14T09:16:01.799057+00:00",
   "language": "es",
-  "count": 48,
+  "count": 55,
   "sources_checked": 5,
-  "errors": [
-    "RetroRGB: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "news": [
+    {
+      "title_original": "Voultar Releases SNES Diagnostic ROM",
+      "description_original": "The SNES/Super Famicom has been available for nearly forty years and it is not uncommon to find units with failing components. These failing components can cause issues that stymie even the most experienced modders, let alone the layman who might be having issues with their childhood system or the enthusiast looking to pick up some […]",
+      "url": "https://retrorgb.com/voultar-releases-snes-diagnostic-rom.html",
+      "date": "2026-12-14T00:35:17+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*Voultar Emisiones *SNES ROM de Diagnóstico",
+      "description": "El *SNES/*Super *Famicom ha sido disponible para casi cuarenta años y él no es *uncommon para encontrar unidades con fallar componentes. Estos fallando los componentes pueden causar asuntos que *stymie incluso el más experimentados *modders, dejados sólo el *layman quién podría ser habiendo asuntos con su sistema de niñez o el entusiasta que mira para elegir arriba algunos […]"
+    },
     {
       "title_original": "Hands On: The Street Fighter II: My Play Watch Isn't a Complete Waste of Time, but Keep Your Expectations in Check",
       "description_original": "It's clobberin' time. I've got a long history with gaming watches. I fondly recall wearing my beloved Zeon-made Nintendo Tetris watch years ago and feeling like an absolute boss for ostentatiously smuggling a video game into school. Around the same time, cheap LCD gaming timepieces flooded the market, covering sports, racing, and other video game IP. What they lacked in complexity, they made up for in novelty, at least by early 1990s standards. Fast forward to 2026, and I'm perversely pleased to note that the general public's appetite for watches that also double as video games seems to remain moderately intact, and the Zuiki-backed My Play Watch range is addressing this oh-so-slight demand. Read the full article on timeextension.com",
@@ -16,7 +25,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "Manos Encima: El Luchador de Calle II: Mi Reloj de Juego no Es unos Residuos Completos de Tiempo, pero Mantener Vuestras Expectativas en Control",
-      "description": "Es *clobberin' tiempo. Tengo una historia larga con *gaming relojes. Cariñosamente retiro llevar mi amado *Zeon-Nintendo hecho *Tetris años de reloj hace y sintiendo como un jefe absoluto para *ostentatiously contrabando un videojuego a escolar. Alrededor del mismo tiempo, barato LCD *gaming *timepieces inundó la lonja, cubriendo deportes, corriendo, y otra IP de videojuego. Qué carecieron de en complejidad, hicieron arriba para en novedad, al menos por temprano @1990s niveles. Delantero rápido a 2026, y soy *perversely complacido para notar que el apetito del público general para relojes que también plegar tan los videojuegos parece para quedar moderadamente intacto, y el *Zuiki-reculó Mi Juego *W"
+      "description": "Es *clobberin' tiempo. Tengo una historia larga con *gaming relojes. Cariñosamente retiro llevar mi amado *Zeon-Nintendo hecho *Tetris años de reloj hace y sintiendo como un jefe absoluto para *ostentatiously contrabando un videojuego a escolar. Alrededor del mismo tiempo, barato LCD *gaming *timepieces inundó la lonja, cubriendo deportes, corriendo, y otra IP de videojuego. Qué carecieron de en complejidad, hicieron arriba para en novedad, al menos por temprano @1990s niveles. Delantero rápido a 2026, y soy *perversely complació para notar que el apetito del público general para relojes que también plegar tan los videojuegos parece para quedar moderadamente intacto, y el *Zuiki-reculó Mi Juego *W"
     },
     {
       "title_original": "'Xelan Force Advanced Edition', Pixel's Tribute to '90s Arcade Shoot 'Em Ups, Gets a Switch Release Date",
@@ -27,7 +36,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "'*Xelan Fuerza Edición Adelantada', Píxel' Tributo a '90*s Brote de Arcada '*Em *Ups, Coge una Cita de Emisión del Cambio",
-      "description": "Llega en Japón el próximo abril! Seguidores de *retro-brote inspirado '*em *ups, toma nota! Píxel, el desarrollador indie detrás de juegos como *Bounty Hermanas y *Horgihugh , ha finalmente anunció una cita de emisión japonesa para la versión de Cambio del Nintendo de *Xelan Fuerza: Edición Adelantada : April 8.º 2027. *Pitched Como \"Qué Si\", imaginando qué Píxel *Famicom-inspirado *shmup *Xelan la fuerza podría haber parecido si había sido *ported a las arcadas, *Xelan Fuerza: Edición Adelantada (o *Xelan Fuerza: *AE, para corto) era originalmente *teased atrás en 2025 , y era inicialmente planeado para una 2026 emisión. Leído la prenda llena en timeextension.com"
+      "description": "Llega en Japón el próximo abril! Seguidores de *retro-brote inspirado '*em *ups, toma nota! Píxel, el desarrollador indie detrás de juegos gusta *Bounty Hermanas y *Horgihugh , ha finalmente anunció una cita de emisión japonesa para la versión de Cambio del Nintendo de *Xelan Fuerza: Edición Adelantada : April 8.º 2027. *Pitched Como \"Qué Si\", imaginando qué Píxel *Famicom-inspirado *shmup *Xelan la fuerza podría haber parecido si había sido *ported a las arcadas, *Xelan Fuerza: Edición Adelantada (o *Xelan Fuerza: *AE, para corto) era originalmente *teased atrás en 2025 , y era inicialmente planeado para una 2026 emisión. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
@@ -49,7 +58,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "Bestia alterada - Una conversión nueva de *Sega 1988 moneda-*op para el *Commodore *Amiga vía *AI/*GuruVision",
-      "description": "*GuruVision Ha rodado fuera de una actualización masiva para su tierra-arriba de *Commodore *Amiga *AI conversión de *Sega 1988 moneda-*op Bestia clásica , Alterada. Más que basar el proyecto en el *lacklustre 1989 puerto de casa, esta versión está construida directamente del original *Sega Sistema 16*B armario de arcada—y extraordinariamente, corre en un estándar *Amiga 500 con justo 1 MB de RAM. La arcada de empujones de hito más tardía"
+      "description": "*GuruVision Ha rodado fuera de una actualización masiva para su tierra-arriba *Commodore *Amiga *AI conversión de *Sega 1988 moneda-*op Bestia clásica , Alterada. Más que basar el proyecto en el *lacklustre 1989 puerto de casa, esta versión está construida directamente del original *Sega Sistema 16*B armario de arcada—y extraordinariamente, corre en un estándar *Amiga 500 con justo 1 MB de RAM. La arcada de empujones de hito más tardía"
     },
     {
       "title_original": "Legz Akimbo: 1983 NES Release Front Line Waddles into the Console Archives",
@@ -60,7 +69,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "*Legz *Akimbo: 1983 *NES Línea de Frente de la Emisión *Waddles a los Archivos de Consola",
-      "description": "Encima 1,300 oficialmente autorizado *NES los juegos existen. Después de que unas cuantas semanas de emisiones interesantes en la Arcada y línea de Archivo de la Consola, el hámster vuelve hasta abajo del Barril de Sistema de Diversión de Nintendo, estirando fuera de *Taito carrera rudimentaria '*n' pistola *actioner Línea de Frente . Originalmente liberado a la moneda-*op lonja en 1982, Línea de Frente es un *forerunner a *classics como *Capcom Comando (1985) y Pistola.Humo (1985), y *SNK *Ikari Guerreros (1986), constando un soldado solitario que apechuga con un ejército entero en un verticalmente (y ocasionalmente horizontalmente) desplazamiento *warzone. A diferencia de los juegos que seguiría en sus pistas de tanque, Línea de Frente es simplista *en"
+      "description": "Encima 1,300 oficialmente autorizado *NES los juegos existen. Después de que unas cuantas semanas de emisiones interesantes en la Arcada y línea de Archivo de la Consola, el hámster vuelve hasta abajo del Barril de Sistema de Diversión de Nintendo, estirando fuera *Taito carrera rudimentaria '*n' pistola *actioner Línea de Frente . Originalmente liberado a la moneda-*op lonja en 1982, Línea de Frente es un *forerunner a *classics como *Capcom Comando (1985) y Pistola.Humo (1985), y *SNK *Ikari Guerreros (1986), constando un soldado solitario que apechuga con un ejército entero en un verticalmente (y ocasionalmente horizontalmente) desplazamiento *warzone. A diferencia de los juegos que seguiría en sus pistas de tanque, Línea de Frente es simplista *en"
     },
     {
       "title_original": "PSP emulator PPSSPP hits v2.0, adds firmware install and XMB",
@@ -70,8 +79,8 @@
       "image": "https://gbatemp.net/data/news/lead/687537.jpg?v=1797158029",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Emulador de PSP *PPSSPP golpes *v2.0, añade *firmware instalar y *XMB",
-      "description": "*PPSSPP, el emulador de PSP quecorrelargo por desarrollador *Henrik *Rydgård, ahora ha logrado versión 2.0. Es la emisión más grande en un tiempo largo y añade muchas características nuevas como apropiados *firmware apoyo en vez de confiar en su código propio; la capacidad de chutar a la consola propio *XMB carta, juego *UMD discos de vídeo, la carrera emuló *PS1 juegos la manera un PSP real hace y más. Las notas de emisión listan los cambios importantes: *Firmware la instalación es ahora apoyada y puedes correr el *XMB, incluyendo *UMD vídeo..."
+      "title": "Emulador de PSP *PPSSPP golpes *v2.0, añade *firmware instala y *XMB",
+      "description": "*PPSSPP, el emulador de PSP quecorrelargo por desarrollador *Henrik *Rydgård, ahora ha logrado versión 2.0. Es la emisión más grande en un tiempo largo y añade muchas características nuevas como apropiados *firmware apoyo en vez de confiar en su código propio; la capacidad de chutar a la consola propio *XMB carta, juego *UMD discos de vídeo, la carrera emulada *PS1 juegos la manera un PSP real hace y más. Las notas de emisión listan los cambios importantes: *Firmware la instalación es ahora apoyada y puedes correr el *XMB, incluyendo *UMD vídeo..."
     },
     {
       "title_original": "Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}",
@@ -104,7 +113,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "220 - Un navegador bastante fresco homenaje basado al *Amiga *racer Jaguar *XJ220",
-      "description": "Si pierdes la era dorada de 16-mordió arcada *racers, un navegador nuevamente liberado el juego llamó 220 está a punto para tomarte bien atrás a 1992. Creado por *shotokan_111, el título sirve como *playable letra de amor a Diseño de Núcleo *Commodore *Amiga clásico, Jaguar *XJ220. Más que sencillamente *porting el código viejo, el desarrollador *crafted marca-coche nuevo *sprites, instrumentos de salpicadero, y panoramas escénicos que"
+      "description": "Si pierdes la era dorada de 16-mordió arcada *racers, un navegador nuevamente liberado el juego llamó 220 está a punto para tomarte bien atrás a 1992. Creado por *shotokan_111, el título sirve como *playable letra de amor a Diseño de Núcleo *Commodore *Amiga clásico, Jaguar *XJ220. Más que sencillamente *porting el código viejo, el desarrollador *crafted marca-nuevo automovilístico *sprites, instrumentos de salpicadero, y panoramas escénicos que"
     },
     {
       "title_original": "Yoomp!GX - This banging Atari 8-Bit homebrew is now on your Amstrad Plus and GX4000 via NBSystems",
@@ -126,7 +135,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Nuevo *Xbox 360 *hypervisor la proeza liberada con 100% fiabilidad",
-      "description": "Desarrollador *lander ha liberado un nuevo *hypervisor proeza para el *Xbox 360 aquello tendría que obrar 100% *reliably. Insulta un *stack *buffer desbordamiento en cómo la consola *hypervisor tonos de encriptación de los mangos para *IPTV (los servicios de televisión del internet como AT&T *U-verso que el 360 una vez apoyado). *Máté *Kukri Según se dice encontrado el mismo bug en alrededor del mismo tiempo, a través de qué *lander las llamadas \"completamente diferentes (más frescos) significa\". *Lander Encontró él durante un *hypervisor y *kernel *recompilation proyecta utilizar *OpenAI es..."
+      "description": "Desarrollador *lander ha liberado un nuevo *hypervisor proeza para el *Xbox 360 aquello tendría que obrar 100% *reliably. Insulta un *stack *buffer desbordamiento en cómo la consola *hypervisor tonos de encriptación de los mangos para *IPTV (los servicios de televisión del internet como AT&T *U-verso que el 360 una vez apoyado). *Máté *Kukri Según se dice encontrado el mismo bug en alrededor del mismo tiempo, a través de qué *lander las llamadas \"completamente diferentes (más frescos) significa\". *Lander Encontró él durante un *hypervisor y *kernel *recompilation el proyecto que utiliza *OpenAI es..."
     },
     {
       "title_original": "Raiden Fighters Remix Collection Headed to PC, with a Smoother Takeoff than Its Console Release",
@@ -137,7 +146,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "*Raiden Luchadores *Remix Colección PC Dirigido a, con un Despegue más Liso que Su Emisión de Consola",
-      "description": "Clásico *shmups diciembre de vapor del golpe 24. Como nosotros todos saben, la Navidad no empieza hasta que estamos #reunir alrededor del conjunto de televisión, tocando un trío de festivo japonés *shmup *remasters. *H2 Interactivo sabe este mejor que cualquiera, y así que ha anunciado que está trayendo *Raiden Luchadores *Remix Colección a PC, siguiendo su emisión anterior en *PlayStation y Cambio atrás en febrero. Más vale tarde que nunca, ah suposición. *Raiden Luchadores *Remix la colección contiene tres alto-energía y altamente *electrifying *blasters del legendario *shmup franquicia. *Raiden Luchadores (1996) , *Raiden Luchadores 2 (1997), y *Raiden Luchadores *Je *t (1998) es todo presentado en su *Worl"
+      "description": "Clásico *shmups diciembre de vapor del golpe 24. Como nosotros todos saben, la Navidad no empieza hasta que estamos #reunir alrededor del conjunto de televisión, tocando un trío de festivo japonés *shmup *remasters. *H2 Interactivo sabe este mejor que cualquiera, y así que ha anunciado que está trayendo *Raiden Luchadores *Remix Colección a PC, siguiendo su emisión anterior encima *PlayStation y Cambio atrás en febrero. Más vale tarde que nunca, ah suposición. *Raiden Luchadores *Remix la colección contiene tres alto-energía y altamente *electrifying *blasters del legendario *shmup franquicia. *Raiden Luchadores (1996) , *Raiden Luchadores 2 (1997), y *Raiden Luchadores *Je *t (1998) es todo presentado en su *Worl"
     },
     {
       "title_original": "Atmosphère 1.12.3 released with support for Switch firmware 23.6.0",
@@ -170,7 +179,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "Cava CAVADO - *Namco 1982 Arcada clásica viene al *Amstrad *CPC vía *AI/*DVG Juegos",
-      "description": "Es tiempo para un *Amstrad *CPC característica, tan *DVG los juegos ha traído *Namco icónicos 1982 arcada clásica CAVAR CAVADO al 8-mordió ordenador de casa. Construido directamente de la ROM de arcada original con la ayuda de *AI, estos objetivos de conversión para captar todo aquello hizo la moneda-*op original tan *addictive. Cavarás túneles debajo la tierra, hincha *Pookas y querespirafuego *Fygars hasta que revientan, aplasta *baddies"
+      "description": "Es tiempo para un *Amstrad *CPC característica, como *DVG los juegos ha traído *Namco icónicos 1982 arcada clásica CAVAR CAVADO al 8-mordió ordenador de casa. Construido directamente de la ROM de arcada original con la ayuda de *AI, estos objetivos de conversión para captar todo aquello hizo la moneda-*op original tan *addictive. Cavarás túneles debajo la tierra, hincha *Pookas y querespirafuego *Fygars hasta que revientan, aplasta *baddies"
     },
     {
       "title_original": "Reticulating Splines - A free, standalone recompiled fan remake of SimCity 2000!",
@@ -214,7 +223,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "Juego aleatorio sábado: *Psycho Sueño (*SNES / *Retro-Mordió Reestrenar)",
-      "description": "Los sueños dulces están hechos de este. *Psycho El sueño es uno de aquellos títulos que fue bajo el radar de muchos Occidentales *SNES dueños atrás en el día, pero era *tantalisingly cerrar a coger un inglés *localisation. Sabido como *サイコドリーム / *Saiko *Doriimu en su Japón nativo, el juego estuvo planificado para ser liberado por *Telenet Productos de Renovación subsidiarios norteamericanos bajo la Sonda de Sueño del título – lo incluso cogió listado en el 1994 catálogo de Poder de Nintendo de *upcoming juegos, el cual lo sugirió había sido publicado el año anterior (*spoiler alerta: hubo no). Leído la prenda llena en timeextension.com"
+      "description": "Los sueños dulces están hechos de este. *Psycho El sueño es uno de aquellos títulos que fue bajo el radar de muchos Occidentales *SNES dueños atrás en el día, pero era *tantalisingly cierra a coger un inglés *localisation. Sabido como *サイコドリーム / *Saiko *Doriimu en su Japón nativo, el juego estuvo planificado para ser liberado por *Telenet Productos de Renovación subsidiarios norteamericanos bajo la Sonda de Sueño del título – lo incluso cogió listado en el 1994 catálogo de Poder de Nintendo de *upcoming juegos, el cual lo sugirió había sido publicado el año anterior (*spoiler alerta: hubo no). Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Solar Rescue - A new space shooter for the Amiga dev'd with SEUCK from 1997",
@@ -226,6 +235,17 @@
       "category": "RETRO / INDEPENDIENTES",
       "title": "Rescate solar - Un espacio nuevo *shooter para el *Amiga *dev'*d con *SEUCK de 1997",
       "description": "Bienvenido a Rescate Solar 2026, una versión recientemente actualizada de *Kalsolar clásico 1997 *Commodore *Amiga título. Originalmente construyó utilizar el brote icónico de Software de Palacio-'*Em-Arriba Caja de Construcción (*SEUCK), esta edición nueva pulsa el motor de envejecer a sus límites para empaquetar en tanto *gameplay variedad como posible. El desarrollador ha *tweaked la emisión original con gráfico actualizado, audio renovado, y enemigo nuevo"
+    },
+    {
+      "title_original": "RetroTink Update Adds Preliminary Pocket DAC Support",
+      "description_original": "Mike Chi has just released a new firmware update for the RetroTink 4K and 4KCE that improves support for the Analogue Pocket‘s new DAC output modes. Analogue didn’t intended for DAC mode to be used with anything other than its own official DAC, so there are some caveats that users should keep in mind when […]",
+      "url": "https://retrorgb.com/retrotink-update-adds-preliminary-pocket-dac-support.html",
+      "date": "2026-12-11T18:57:45+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*RetroTink La actualización Añade Bolsillo Preliminar *DAC Apoyo",
+      "description": "Mike *Chi ha sólo liberó un nuevo *firmware actualización para el *RetroTink 4*K y 4*KCE aquello mejora apoyo para el Bolsillo de Equivalente‘*s nuevo *DAC modos de salida. El equivalente no pretendido para *DAC modo para ser utilizado con cualquier cosa otro que su propio oficial *DAC, tan hay algunos *caveats que los usuarios tendrían que mantener en importar cuándo […]"
     },
     {
       "title_original": "Review: 8BitMods BitLink DC Transforms Your Battered Dreamcast Pad into a Wireless Next-Gen Wonder",
@@ -382,6 +402,17 @@
       "description": "Seguidores de mazmorra clásica *crawlers poder así actualización noticiosa, como Axel de Fábrica Elegante ha anunciado Mitos de Mazmorra: El *Sewers de *Stonehaven, un en-desarrollo, primero-mazmorra de persona *crawler creado para el *Commodore *Amiga y PC. Los canales de juego el alcohol de temprano-@1990s *Westwood *classics mientras talla fuera de su identidad distinta propia. En vez de gestor una fiesta tradicional de aventureros, tú"
     },
     {
+      "title_original": "Laser Bear Industries Teases NES Video Mod",
+      "description_original": "NES/FC fans are spoiled for choice when it comes to video output mods. Between Kevtris’s (unfortunately discontinued) Hi-Def NES, Tim Worthington’s NESRGB, Krikzz’s RGB Blaster, and c0pperdragon’s PPUdigitizer, there are a ton of options for folks who simply won’t settle for RF or composite video output. Another challenger has entered the ring though, this time […]",
+      "url": "https://retrorgb.com/laser-bear-industries-teases-nes-video-mod.html",
+      "date": "2026-12-10T03:39:51+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "Industrias de Oso del láser *Teases *NES Vídeo *Mod",
+      "description": "*NES/*FC Los seguidores están estropeados para elección cuándo viene a salida de vídeo *mods. Entre *Kevtris es (desafortunadamente interrumpido) Hola-*Def *NES, Tim *Worthington *NESRGB, *Krikzz *RGB *Blaster, y *c0pperdragon *PPUdigitizer, hay una tonelada de opciones para *folks quién sencillamente no resolverá para *RF o *composite salida de vídeo. Otro *challenger ha introducido la red aun así, este tiempo […]"
+    },
+    {
       "title_original": "Nintendo Switch 1 & 2 update 23.6.0 has been released",
       "description_original": "Nintendo Switch 1 & 2 update 23.6.0 is now live. As you might imagine, Nintendo has released their typical vague notes as enumerated below. As a reminder, the FS exploit that has opened up the floodgate of homebrew on Switch 2 is only available on FW at or below 23.0.1. As such, if you wish to stay on exploitable firmware, you are advised to stay offline. Reportedly SmileBasic4 is still working on newer FW, but with patched FS, any possible homebrew would be bound in userland with limited...",
       "url": "https://gbatemp.net/news/nintendo-switch-1-2-update-23-6-0-has-been-released.687425/",
@@ -391,6 +422,17 @@
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Cambio de Nintendo 1 & 2 actualización 23.6.0 ha sido liberado",
       "description": "Cambio de Nintendo 1 & 2 actualización 23.6.0 es ahora vivo. Como podrías imaginar, Nintendo ha liberado sus notas imprecisas típicas como enumeró abajo. Como recordatorio, el *FS proeza aquello ha abierto arriba del *floodgate de *homebrew encima Cambio 2 es sólo disponible en *FW en o abajo 23.0.1. Como tal, si deseas quedarte en *exploitable *firmware, estás asesorado para quedarse off-line. Según se dice *SmileBasic4 sigue funcionando en más nuevo *FW, pero con parchó *FS, cualquier posible *homebrew sería atado en *userland con limitó..."
+    },
+    {
+      "title_original": "3DO Game Terminus Released Physically And Digitally",
+      "description_original": "Retro Love Letter—which we’ve covered in the past for their 3DO Tempest port—has just put their new 3DO FPS “Terminus” up for sale as a digital download and a physical disc. A retro FPS in the same vein as Doom, Duke Nukem, or Marathon, “Terminus” puts players in the shoes of a space pirate investigating […]",
+      "url": "https://retrorgb.com/3do-game-terminus-released-physically-and-digitally.html",
+      "date": "2026-12-09T23:43:25+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "3 Juego *Terminus Liberado Físicamente Y Digitalmente",
+      "description": "*Retro Letra de amor—qué hemos cubierto antiguamente para su 3 *Tempest el puerto—acaba de poner su nuevo 3 *FPS “*Terminus” arriba para venta como descarga digital y un disco físico. Un *retro *FPS en la misma #veta como Hado, Duque *Nukem, o Maratón, “*Terminus” pone jugadores en los zapatos de un espaciales piratas investigando […]"
     },
     {
       "title_original": "Sony reaffirms PlayStation's digital future with December 2027 deadline for PS5 disc orders",
@@ -426,6 +468,17 @@
       "description": "Todavía puedo recordar en el tardío 80 es en mi *Amstrad *CPC 464 tocando el puerto de Arcada brillante ' Bomba Jack '. Es un juego que te requeriste el jugador a flotador y salto altos aproximadamente cogiendo librados de todas las bombas en la pantalla antes de que suelen golpe arriba de sitios históricos de interés, el cual está hecho más difícil por los enemigos encima pantalla. Era tal un *awesome juego que tristemente muchos sentían el *C64"
     },
     {
+      "title_original": "Voultar’s Edge Enhancer Back In Stock",
+      "description_original": "Voultar has just re-listed stock of his Super Nintendo 2-Chip “edge enhancer” bypass. You’ll need to choose which motherboard revision you have during checkout, so definitely take the top off your SNES first and read the label on the motherboard before buying. Also, you have the option of buying a capacitor kit as well and […]",
+      "url": "https://retrorgb.com/voultars-edge-enhancer-back-in-stock.html",
+      "date": "2026-12-09T14:12:38+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*Voultar Borde *Enhancer Atrás En stock",
+      "description": "*Voultar Ha sólo *re-stock listado de su *Super Nintendo bordede2 “Chips *enhancer” *bypass. Necesitarás escoger qué *motherboard revisión tienes durante *checkout, tan sin duda tomar la copa de vuestro *SNES primero y leer la #sello en el *motherboard antes de comprar. También, tienes la opción de comprar un *capacitor caja también y […]"
+    },
+    {
       "title_original": "Pokémon Pokopia update v3.0.0 feels suspiciously like a challenge",
       "description_original": "Just days after Switch 2 games started running on the original Switch, with Pokémon Pokopia among the first three tested, Nintendo has released version 3.0.0 of Pokémon Pokopia for Switch 2. More Pokémon can now appear in towns, they added new graphics quality and lighting range options, the photo album goes from 80 to 200 photos and each user can now have three Cloud Islands and more has been added. That's a lot more for the Switch 1 to handle ... :P Here's a summary: Photos can be...",
       "url": "https://gbatemp.net/news/pokemon-pokopia-update-v3-0-0-feels-suspiciously-like-a-challenge.687403/",
@@ -448,91 +501,113 @@
       "description": "*SEGA Ha abierto una urna pública para decidir cuál de sus juegos clásicos coge el *SEGA tratamiento de Universo el año que viene. La urna decidirá el próximo 10 títulos para unir la iniciativa en 2027 y corre de 8.º diciembre hasta que 5.º enero. La idea de \"*SEGA el universo\" es para tomar el más viejo *SEGA franquicias a \"formas nuevas de diversión allende el reino de *gaming\", el cual así que lejos ha dirigido a *merchandise y en-casos de juego dentro de otros títulos, como el 30.º aniversario del julio *Sakura caso de Guerras. El voto..."
     },
     {
-      "title_original": "Tutoriel Hades 1.2.1 tutorial: play Game Boy Advance games on PC, Mac and Linux Install the Hades 1.2.1 GBA emulator, load the BIOS and a ROM, and use the 1.2 additions: cheats and the xBRZ filter. RetroVault Team 09/12/2026 94 0",
+      "title_original": "Analogue DAC Support For Pocket, New Stock Coming",
+      "description_original": "Much to the shock of absolutely everyone, Analogue has just released a firmware update for their Pocket handheld that enables support for their analog video-outputting DAC. FIVE YEARS LATE. You can get the firmware right now and pre-orders for the next batch of DAC and cables go on sale Wednesday December 9th. The price is […]",
+      "url": "https://retrorgb.com/analogue-dac-support-for-pocket-new-stock-coming.html",
+      "date": "2026-12-07T16:47:14+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "Equivalente *DAC Apoyo Para Bolsillo, Nuevo Accionario Viniendo",
+      "description": "Mucho al shock de absolutamente todo el mundo, el equivalente ha sólo liberó un *firmware actualización para su Bolsillo de mano aquello habilita apoyo para su vídeo analógico-*outputting *DAC. Cinco AÑOS TARDE. Puedes coger el *firmware ahora mismo y *pre-órdenes para el lote próximo de *DAC y los cables salen a la venta diciembre de miércoles 9.º. El precio es […]"
+    },
+    {
+      "title_original": "Mega EverDrive Pro Firmware v26.1206",
+      "description_original": "Krikzz has been releasing some firmware updates for the Mega EverDrive Pro: A ROM Cart that allows you to play Genesis/Mega Drive, Master System, Sega CD and even 32x (with the 32x hardware) games on original hardware. The main addition is full support for the (notorious) game Paprium, allowing it to work simply by dropping […]",
+      "url": "https://retrorgb.com/mega-everdrive-pro-firmware-v26-1206.html",
+      "date": "2026-12-07T16:31:29+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*Mega *EverDrive *Pro *Firmware *v26.1206",
+      "description": "*Krikzz Ha sido liberando algún *firmware actualizaciones para el *Mega *EverDrive *Pro: Un Carro de ROM que te dejas para tocar Génesis/*Mega Paseo, Sistema Maestro, *Sega CD e incluso 32*x (con el 32*x hardware) juegos en hardware original. La adición principal es apoyo lleno para el (notorio) juego *Paprium, dejándolo para obrar sencillamente por caer […]"
+    },
+    {
+      "title_original": "Tutoriel Hades 1.2.1 tutorial: play Game Boy Advance games on PC, Mac and Linux Install the Hades 1.2.1 GBA emulator, load the BIOS and a ROM, and use the 1.2 additions: cheats and the xBRZ filter. RetroVault Team 09/12/2026 99 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-hades-121-jouer-jeux-game-boy-advance-pc-mac-linux-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel *Hades 1.2.1 preceptoral: juegos de Avance de Game Boy de juego encima PC, *Mac y Linux Instala el *Hades 1.2.1 *GBA emulador, carga el *BIOS y una ROM, y utilizar las 1.2 adiciones: trampas y el *xBRZ filtro. *RetroVault Equipo 09/12/2026 94 0",
+      "title": "*Tutoriel *Hades 1.2.1 preceptoral: juegos de Avance de Game Boy de juego encima PC, *Mac y Linux Instala el *Hades 1.2.1 *GBA emulador, carga el *BIOS y una ROM, y utilizar las 1.2 adiciones: trampas y el *xBRZ filtro. *RetroVault Equipo 09/12/2026 99 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, ar… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 09/12/2026 177 0",
+      "title_original": "Retrogaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, ar… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 09/12/2026 182 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/banjo-kazooie-4-quest-for-kurkoins-rom-hack-n64-23-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, *ar… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 09/12/2026 177 0",
+      "title": "*Retrogaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, *ar… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 09/12/2026 182 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro The Analogue Pocket finally supports the DAC: analog video for CRTs a… Analogue has updated the Pocket to use the DAC, back in stock at $89.99. Cables are expected in ear… 09/12/2026 101 0",
+      "title_original": "Hardware Retro The Analogue Pocket finally supports the DAC: analog video for CRTs a… Analogue has updated the Pocket to use the DAC, back in stock at $89.99. Cables are expected in ear… 09/12/2026 103 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/analogue-pocket-dac-support-sortie-analogique-crt-pvm-89-dollars-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro El Bolsillo de Equivalente finalmente apoya el *DAC: vídeo analógico para *CRTs un… Equivalente ha actualizado el Bolsillo para utilizar el *DAC, atrás en stock en $89.99. Los cables están esperados en oreja… 09/12/2026 101 0",
+      "title": "Hardware *Retro El Bolsillo de Equivalente finalmente apoya el *DAC: vídeo analógico para *CRTs un… Equivalente ha actualizado el Bolsillo para utilizar el *DAC, atrás en stock en $89.99. Los cables están esperados en oreja… 09/12/2026 103 0",
       "description": ""
     },
     {
-      "title_original": "Hack & Homebrew PS5 firmware 14.40 is out, the fourth security patch in six weeks Sony released version 26.08-14.40.00 on December 3. The public jailbreak is still limited to firmwa… 07/12/2026 130 0",
+      "title_original": "Hack & Homebrew PS5 firmware 14.40 is out, the fourth security patch in six weeks Sony released version 26.08-14.40.00 on December 3. The public jailbreak is still limited to firmwa… 07/12/2026 133 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ps5-firmware-1440-correctifs-securite-quatrieme-mise-a-jour-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Tajo & *Homebrew *PS5 *firmware 14.40 es fuera, el cuarto parche de seguridad en seis semanas *Sony versión liberada 26.08-14.40.00 encima diciembre 3. El público *jailbreak es todavía limitado a *firmwa… 07/12/2026 130 0",
+      "title": "Tajo & *Homebrew *PS5 *firmware 14.40 es fuera, el cuarto parche de seguridad en seis semanas *Sony versión liberada 26.08-14.40.00 encima diciembre 3. El público *jailbreak es todavía limitado a *firmwa… 07/12/2026 133 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew NESDev Compo 2026: the NES game contest is open until March 1, 2027, … 64 KB of ROM at most, real hardware as the target and possibly a cartridge at the end: the 2026 edi… 07/12/2026 98 0",
+      "title_original": "Homebrew NESDev Compo 2026: the NES game contest is open until March 1, 2027, … 64 KB of ROM at most, real hardware as the target and possibly a cartridge at the end: the 2026 edi… 07/12/2026 100 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/nesdev-compo-2026-concours-jeux-nes-homebrew-ouvert-mars-2027",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew *NESDev *Compo 2026: el *NES concurso de juego es abierto hasta que Marcha 1, 2027, … 64 *KB de ROM como máximo, hardware real como el objetivo y posiblemente un cartucho al final: el 2026 *edi… 07/12/2026 98 0",
+      "title": "*Homebrew *NESDev *Compo 2026: el *NES concurso de juego es abierto hasta que Marcha 1, 2027, … 64 *KB de ROM como máximo, hardware real como el objetivo y posiblemente un cartucho al final: el 2026 *edi… 07/12/2026 100 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew Age of Empires II finally runs on Dreamcast, recompiled from the PS2 … An experimental beta rebuilds the PS2 game for Sega's console. You need to supply your own European… 07/12/2026 109 0",
+      "title_original": "Homebrew Age of Empires II finally runs on Dreamcast, recompiled from the PS2 … An experimental beta rebuilds the PS2 game for Sega's console. You need to supply your own European… 07/12/2026 112 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/age-of-empires-2-dreamcast-recompilation-ps2-beta-011-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew Edad de Imperios II finalmente carreras en *Dreamcast, *recompiled del *PS2 … Una beta experimental reconstruye el *PS2 juego para *Sega consola. Necesitas suministrar vuestro europeo propio… 07/12/2026 109 0",
+      "title": "*Homebrew Edad de Imperios II finalmente carreras en *Dreamcast, *recompiled del *PS2 … Una beta experimental reconstruye el *PS2 juego para *Sega consola. Necesitas suministrar vuestro europeo propio… 07/12/2026 112 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming 8-Bit Advent: an advent calendar with a new retro game to play in you… Twenty-four doors, twenty-four small Christmas games styled after 8-bit machines, free, with no sig… 07/12/2026 88 0",
+      "title_original": "Retrogaming 8-Bit Advent: an advent calendar with a new retro game to play in you… Twenty-four doors, twenty-four small Christmas games styled after 8-bit machines, free, with no sig… 07/12/2026 93 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/8-bit-advent-calendrier-avent-jeux-retro-navigateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming 8-Mordió Advenimiento: un calendario de advenimiento con un nuevo *retro juego para tocar en ti… Veinticuatro puertas, veinticuatro Navidad pequeña juegos *styled después de que 8-mordió máquinas, gratis, sin *sig… 07/12/2026 88 0",
+      "title": "*Retrogaming 8-Mordió Advenimiento: un calendario de advenimiento con un nuevo *retro juego para tocar en ti… Veinticuatro puertas, veinticuatro Navidad pequeña juegos *styled después de que 8-mordió máquinas, gratis, sin *sig… 07/12/2026 93 0",
       "description": ""
     },
     {
-      "title_original": "Hack & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 07/12/2026 3,626 0",
+      "title_original": "Hack & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 07/12/2026 3,644 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ps5-relapse-jailbreak-guide-debutant-firmware-700-1360-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Tajo & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 07/12/2026 3,626 0",
+      "title": "Tajo & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 07/12/2026 3,644 0",
       "description": ""
     }
   ]
