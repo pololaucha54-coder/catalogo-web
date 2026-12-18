@@ -1106,7 +1106,7 @@
         const PALABRAS_GTA = ['gta', 'grand theft auto', 'san andreas', 'vice city', 'chinatown wars', 'liberty city stories', 'vice city stories'];
         function esGTA(titulo) { const t = normTxt(titulo); return PALABRAS_GTA.some(p => t.includes(p)); }
 
-        const CATS_PS2 = ['Todos', 'GTA', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
+        const CATS_PS2 = ['Todos', 'GTA', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Baile', 'Otros'];
         const CATS_PS3 = ['Todos', 'Assassins Creed', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
         const CATS_GENERAL = ['Todos', 'Mario Bros', 'Dragon Ball', 'Sonic', 'Resident Evil', 'Fútbol', 'Carreras', 'Acción', 'Infantiles', 'Otros'];
         function categoriasDe(consola) { return consola === 'ps2' ? CATS_PS2 : consola === 'ps3' ? CATS_PS3 : CATS_GENERAL; }
@@ -1146,7 +1146,7 @@
             const mem = indiceCache[repo];
             if (!forceRefresh && mem && (Date.now() - mem.ts) < TTL_INDICE_MS) return { paths: mem.paths, rama: mem.rama, fuente: 'memoria' };
 
-            const lsKey = `indice_v2_${repo}`, lsTimeKey = `indice_time_v2_${repo}`;
+            const lsKey = `indice_v3_${repo}`, lsTimeKey = `indice_time_v3_${repo}`;
             if (!forceRefresh) {
                 try {
                     const cached = JSON.parse(localStorage.getItem(lsKey) || 'null');
@@ -1266,6 +1266,8 @@
             if (t.includes('resident evil') || t.includes('residen evil')) return 'Resident Evil';
             if (t.includes('sonic') && !t.includes('hypersonic') && !t.includes('hsx')) return 'Sonic';
             if (t.includes('fifa') || t.includes('pes') || t.includes('efootball') || t.includes('wining') || t.includes('winning eleven') || t.includes('virtua pro')) return 'Fútbol';
+            // Juegos musicales y de baile de PS2.
+            if (t.includes('dance dance revolution') || t.includes('ddrmax') || t.includes('dancing stage') || t.includes('pop star academy')) return 'Baile';
             // Carreras de autos, motos, rally, motocross y conducción.
             const palabrasCarreras = ['nfs', 'need for speed', 'burnout', 'gran turismo', 'racing', 'race driver', 'forza', 'rally', 'wrc', 'dirt', 'grid', 'motogp', 'mxgp', 'motor storm', 'motorstorm', 'modnation', 'motocross', 'motorcycle', 'motorbike', 'superbike', 'tourist trophy', 'nascar', 'formula 1', 'f1', 'driver', 'drift', 'test drive', 'midnight club', 'project cars', 'assetto corsa', 'split second', 'sega rally', 'colin mcrae', 'cars'];
             if (palabrasCarreras.some(p => t.includes(p))) return 'Carreras';
@@ -1327,8 +1329,8 @@
         }
 
         async function cargarTodo(forceRefresh = false) {
-            const cacheKey = 'juegos_digitales_cache_v58';
-            const cacheTimeKey = 'juegos_digitales_time_v58';
+            const cacheKey = 'juegos_digitales_cache_v59';
+            const cacheTimeKey = 'juegos_digitales_time_v59';
             if (!forceRefresh && ultimoFallo && (Date.now() - ultimoFallo) < 120000) { inicializarInterfaces(); return; }
 
             let cacheViejo = null;
