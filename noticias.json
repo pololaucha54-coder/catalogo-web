@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-17T19:30:02.793624+00:00",
+  "updated_at": "2026-12-18T00:00:57.736660+00:00",
   "language": "es",
-  "count": 30,
+  "count": 54,
   "sources_checked": 5,
-  "errors": [
-    "24 noticia(s) omitida(s) porque no se pudieron traducir al español."
-  ],
+  "errors": [],
   "news": [
     {
       "title_original": "'Stranger Than Heaven' gets prologue demo on consoles",
@@ -15,8 +13,8 @@
       "image": "https://gbatemp.net/data/news/lead/687683.jpg?v=1797522811",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "«Stranger Than Heaven» recibe una demo del prólogo en consolas",
-      "description": "Sega y RGG Studio han lanzado la demo del prólogo de su próximo juego, Stranger Than Heaven. Con motivo del lanzamiento, se emitió un tráiler: Explora Kokura en 1915, la primera ciudad y época que el protagonista, Makoto Daito, encuentra en Japón, prueba el sistema de combate que te permite controlar libremente los lados izquierdo y derecho de tu cuerpo y experimenta elementos de progresión como potenciar a Daito y forjar armas. La demo del prólogo ya está disponible en XBOX. Series X|S y PlayStation 5. Progreso realizado..."
+      "title": "«Stranger Than Heaven» tiene una demo del prólogo en consolas",
+      "description": "Sega y RGG Studio han lanzado la demo del prólogo de su próximo juego, Stranger Than Heaven. Con motivo del lanzamiento, se emitió un tráiler: Explora la Kokura de 1915, la primera ciudad y época que el protagonista, Makoto Daito, encuentra en Japón, prueba el sistema de combate que te permite controlar libremente los lados izquierdo y derecho de tu cuerpo y experimenta elementos de progresión como potenciar a Daito y forjar armas. La demo del prólogo ya está disponible en XBOX. Series X|S y PlayStation 5. Progreso realizado..."
     },
     {
       "title_original": "'Hyper Valley' Is a New Caravan-Like Shmup for the Sega Master System, Inspired By Hudson Soft's 'Final Soldier'",
@@ -26,8 +24,8 @@
       "image": "https://images.timeextension.com/fa4ae95226e13/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "«Hyper Valley» es un nuevo «shmup» parecido a «Caravan» para la Sega Master System, inspirado en «Final Soldier» de Hudson Soft",
-      "description": "¡Ya disponible en itch.io! ¡Tenemos buenas noticias para los fans de Sega Master System! Bad Computer, el desarrollador responsable de homebrews para Master System como Razing Core , Frontier Force y Blast Arena , está dando pistas sobre otro «shoot 'em up» para el clásico sistema de 8 bits de Sega, que podría incluso estar listo para Navidad, si todo va según lo previsto. Hyper Valley, como se llama el juego, es un nuevo y colorido «shoot 'em up» vertical de tipo caravana que se ha creado utilizando una versión revisada del motor de «shoot 'em ups» que se había utilizado anteriormente para crear Razing Core (el anterior «shoot 'em up» de Bad Computer). Los jugadores eligen entre una sesión de 2 minutos o de 5 minutos, antes de ser lanzados a un único nivel de ciencia ficción"
+      "title": "«Hyper Valley» es un nuevo «shmup» tipo «Caravan» para la Sega Master System, inspirado en «Final Soldier» de Hudson Soft",
+      "description": "¡Ya disponible en itch.io! ¡Tenemos buenas noticias para los fans de la Sega Master System! Bad Computer, el desarrollador responsable de juegos «homebrew» para Master System como Razing Core , Frontier Force y Blast Arena, está dando pistas sobre otro «shoot 'em up» para el clásico sistema de 8 bits de Sega, que podría estar listo incluso para Navidad, si todo va según lo previsto. Hyper Valley , como se llama el juego, es un nuevo y colorido «shoot 'em up» vertical de tipo caravana que se ha creado utilizando una versión revisada del motor de «shoot 'em up» que se había utilizado anteriormente para crear Razing Core (el anterior «shoot 'em up» de Bad Computer). Los jugadores eligen entre una sesión de 2 minutos o de 5 minutos, antes de ser lanzados a un único escenario de ciencia ficción."
     },
     {
       "title_original": "Nintendo eShop to get new rules to combat low-effort shovelware",
@@ -37,8 +35,8 @@
       "image": "https://gbatemp.net/data/news/lead/687680.jpg?v=1797521614",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "La Nintendo eShop va a aplicar nuevas normas para combatir el «shovelware» de baja calidad",
-      "description": "Según se informa, Nintendo ha actualizado sus directrices para desarrolladores de su eShop con nuevas normas destinadas a combatir el «shovelware» de baja calidad. Los cambios se han descubierto gracias a una captura de pantalla compartida por el fundador de GameDiscoverCo, Simon Carless, en LinkedIn y, según la filtración, las nuevas directrices se aplicarán a partir del 6 de enero de 2027. No se permitirán en la eShop los títulos que cumplan los siguientes criterios: - Juegos que incluyan una repetición sustancial de recursos o Inconsistencia debido a la falta de control de calidad -..."
+      "title": "La Nintendo eShop va a tener nuevas normas para combatir el «shovelware» de baja calidad",
+      "description": "Según se informa, Nintendo ha actualizado sus directrices para desarrolladores de su eShop con nuevas normas destinadas a combatir el «shovelware» de baja calidad. Los cambios se han descubierto gracias a una captura de pantalla compartida por Simon Carless, fundador de GameDiscoverCo, en LinkedIn y, según la filtración, las nuevas directrices se aplicarán a partir del 6 de enero de 2027. No se permitirán en la eShop los títulos que cumplan los siguientes criterios: - Juegos que incluyan una repetición sustancial de recursos o Inconsistencia debido a la falta de control de calidad -..."
     },
     {
       "title_original": "Lemmings Enhanced (Amiga/CD32/CDTV) & Lemmings Let's Groove - An Amiga double bonanza!",
@@ -59,8 +57,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho8B7MlWTYLn_bA8cofYaKCQic4xjEslrjXezF0swzbpMhJq6r_8SIWzG2V_kj11vaY2ePrWsnsiZxHpNsnDvOBkZVXnRffndkYUArqQSun5Dz-nUww6i6KWIkk5IGsV3eS3dEvELLDiHoDmIvXwpyAim_wSYWgXF31ydtYDxKRJab2YAX7IlxrrfGCQ0/s72-w640-h480-c/MIKIE.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Mikie 512 - Complete Arcade Edition para Commodore Amiga, de AI/Peppe74",
-      "description": "¡Ya está aquí Mikie 512 – Complete Arcade Edition! Una nueva conversión «homebrew» para el Commodore Amiga desarrollada por Peppe74. Diseñada para funcionar sin problemas en un Amiga 500 o 1000 estándar con solo 512 K de RAM y un chipset OCS, esta versión captura toda la caótica acción del patio de recreo de 1984 del juego recreativo original. Los aficionados a los videojuegos retro que recuerden este clásico pueden volver a correr por los pasillos de las aulas, esquivar"
+      "title": "Mikie 512 - Complete Arcade Edition para Commodore Amiga de AI/Peppe74",
+      "description": "¡Ya está aquí Mikie 512 – Complete Arcade Edition! Una nueva conversión «homebrew» para el Commodore Amiga desarrollada por Peppe74. Diseñada para funcionar sin problemas en un Amiga 500 o 1000 estándar con solo 512 K de RAM y un chipset OCS, esta versión captura toda la caótica acción del patio escolar de 1984 de la máquina recreativa original. Los aficionados a los videojuegos retro que recuerden este clásico pueden volver a correr por los pasillos de las aulas, esquivar"
     },
     {
       "title_original": "Third 'Sunsoft Is Back!' Famicom Collection Announced, Inc. The Terminator Game That Never Was",
@@ -71,7 +69,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "Tercera colección «¡Sunsoft ha vuelto!»Anunciada la colección Famicom, que incluye el juego de Terminator que nunca llegó a existir",
-      "description": "El precursor de Blaster Master y mucho más. Sunsoft ha anunciado una nueva entrega de su serie «Retro Game Collection»: ¡Sunsoft está de vuelta! Este tercer lanzamiento de la serie de videojuegos retro incluye tres títulos de la era Famicom de 8 bits de Nintendo, todos ellos con una estética de ciencia ficción futurista (y apocalíptica). El primero es Chou Wakusei Senki Metafight (también conocido como Metafight), que se lanzó originalmente en 1988 y es el precursor del clásico juego para NES, Blaster Master . Ambientado en el año 2052, los jugadores controlan al héroe Kane Garnet mientras se abre paso luchando por el planeta Sophia III en una acción con perspectiva cenital y desplazamiento lateral. Pilotando el devastador «Metal Attacker»"
+      "description": "Precursor de Blaster Master y mucho más. Sunsoft ha anunciado una nueva entrega de su serie «Retro Game Collection»: ¡Sunsoft está de vuelta! Este tercer lanzamiento de la serie de videojuegos retro incluye tres títulos de la era Famicom de 8 bits de Nintendo, todos ellos con una estética de ciencia ficción futurista (y apocalíptica). El primero es Chou Wakusei Senki Metafight (también conocido como Metafight), que se lanzó originalmente en 1988 y es el precursor del clásico juego para NES, Blaster Master . Ambientado en el año 2052, los jugadores controlan al héroe Kane Garnet mientras se abre paso luchando por el planeta Sophia III en una acción con perspectiva cenital y desplazamiento lateral. Pilotando el devastador «Metal Attacker»"
     },
     {
       "title_original": "Rome Rise and Fall - A new C64 strategy game set in Roman times by WindigoProductions",
@@ -82,7 +80,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "Rome Rise and Fall - Un nuevo juego de estrategia para C64 ambientado en la época romana, de WindigoProductions",
-      "description": "Rome Rise and Fall, un nuevo juego de estrategia de la época romana desarrollado por Windigo Productions, ha llegado al Commodore 64 y te ofrece la experiencia de conquistar la región mediterránea al frente de una legión romana. Lo que empieza como un modesto asentamiento a orillas del Tíber pronto se convierte en una lucha despiadada, en la que basta un movimiento descuidado para que las potencias rivales se lancen al ataque. El objetivo principal es bastante sencillo: conseguir que la"
+      "description": "Rome Rise and Fall, un nuevo juego de estrategia de la época romana de Windigo Productions, ha llegado al Commodore 64 y te ofrece la experiencia de conquistar la región mediterránea como una legión romana. Lo que empieza como un modesto asentamiento a orillas del Tíber pronto se convierte en una lucha despiadada, en la que basta un movimiento descuidado para que las potencias rivales se lancen al ataque. El objetivo principal es bastante sencillo: conseguir que la"
     },
     {
       "title_original": "Krondor AGA - A classic DOS RPG as an Amiga Enhanced Engine",
@@ -93,7 +91,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "Krondor AGA - Un RPG clásico de DOS con un motor mejorado para Amiga",
-      "description": "Krondor AGA/RTG 1.0.67, un motor nativo de Amiga de Amiga_Fibi, lleva el clásico RPG Betrayal at Krondor al sistema operativo Amiga sin depender de la emulación de DOS. Según el creador, la versión tiene como objetivo conseguir una frecuencia de fotogramas más fluida en configuraciones AGA y RTG, y permite cambiar durante el juego entre el aspecto original de 320 × 200 y una vista ampliada de 320 × 240 con 40 líneas verticales adicionales. El entorno mejora notablemente al"
+      "description": "Krondor AGA/RTG 1.0.67, un motor nativo de Amiga de Amiga_Fibi, lleva el clásico RPG Betrayal at Krondor al sistema operativo Amiga sin depender de la emulación de DOS. Según el creador, la versión tiene como objetivo conseguir una frecuencia de fotogramas más fluida en las configuraciones AGA y RTG, y permite cambiar durante la partida entre el aspecto original de 320 × 200 y una vista ampliada de 320 × 240 con 40 líneas verticales adicionales. El entorno gráfico mejora notablemente, ya que"
     },
     {
       "title_original": "The Playdate handheld gets a price cut",
@@ -114,8 +112,8 @@
       "image": "https://images.timeextension.com/879c2d499a5bb/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Falcom anuncia los remakes de los juegos de Legend of Heroes Trails in the Sky the 3rd y Trails from Zero",
-      "description": "Mirando al cielo para que me salve. Ayer fue un día de grandes noticias para Nihon Falcom. La veterana desarrolladora japonesa hizo varios anuncios relacionados con su longeva saga de RPG The Legend of Heroes (más conocida como la saga «Trails»). El estudio no solo desveló la nueva entrega The Legend of Heroes: Trails Beyond the Horizon II, sino que también anunció dos nuevas remakes que están actualmente en desarrollo. The Legend of Heroes: Trails In The Sky The 3rd se lanzó originalmente para PC, PS3 y PlayStation Portable en 2007, aunque la localización tardó nada menos que 10 años en completarse. Como tercer capítulo de la"
+      "title": "Falcom anuncia los remakes de los juegos de Legend of Heroes: Trails in the Sky the 3rd y Trails from Zero",
+      "description": "Mirando a los cielos para salvarme. Era un día noticioso grande para *Nihon *Falcom ayer; el desarrollador japonés veterano hizo varios anuncios pertenecientes a su quecorrenlargos *RPG serie La Leyenda de Héroes (más generalmente sabidos como la \"serie\" de Estelas). No sólo hizo el impulso de estudio el párpado encima todo-entrada nueva La Leyenda de Héroes: Estelas Allende el Horizonte II , pero también ofrecido arriba de anuncios de dos nuevos *remakes actualmente en las obras. La Leyenda de Héroes: Estelas En El Cielo El 3.º era originalmente liberado para PC, *PS3, y *PlayStation espalda Portátil en 2007, aunque el *localisation tomó un *bewildering 10 años para completar. Como el tercer capítulo en el"
     },
     {
       "title_original": "'AI Made Everything Feel Not Special Anymore' - Legendary SNES Hacker Vitor Vilela Laments the State of Homebrew Coding",
@@ -125,8 +123,8 @@
       "image": "https://images.timeextension.com/ee145e19718b1/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "«La IA ha hecho que nada parezca especial ya»: el legendario «hacker» de la SNES, Vitor Vilela, lamenta el estado de la programación «homebrew»",
-      "description": "«La gente verá tecnología programada en 2014 y dirá: \"Opus puede hacerlo hoy\"». El programador brasileño Vitor Vilela es famoso por su trabajo en la SNES, donde sus experimentos y exploraciones con el chip SA1 dieron lugar a una amplia gama de increíbles hacks de ROM que aceleran títulos destacados de la SNES, como Gradius III, Axelay y Super Castlevania IV. Vilela también ha mejorado otros títulos de SNES, como Race Drivin' y Super Mario World, este último con la aprobación con un increíble truco para la pantalla panorámica. Todo se hizo a mano, y Vilela escribió cada línea de código. Lee el artículo completo en timeextension.com"
+      "title": "'*AI Hecho Todo Siente No Especial *Anymore' - Legendario *SNES *Hacker *Vitor *Vilela *Laments el Estado de *Homebrew Codificación",
+      "description": "\"Las personas verán 2014-tecnología escrita y decir '*Opus lo puede hacer hoy'\". Brasileño *coder *Vitor *Vilela es famoso para su obra en el *SNES, donde sus experimentos y exploraciones con el *SA1 el chip produjo una gama ancha de ROM asombrosa corta aquello solicita notable *SNES títulos , incluyendo *Gradius III , *Axelay, y *Super *Castlevania IV . *Vilela Ha también realzó otro *SNES títulos, gusta Raza *Drivin' y *Super Mario Mundial – el último del cual estuvo bendecido con un asombroso *widescreen tajo . Esto era todo hecho a mano, con *Vilela escribiendo cada línea de código. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Mega Man: Dual Override Launches April 23, 2027 on PS5, Xbox Series, & Nintendo Switch 2",
@@ -136,8 +134,8 @@
       "image": "https://images.timeextension.com/4f996ba385cd6/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Mega Man: Dual Override se lanzará el 23 de abril de 2027 en PS5, Xbox Series y Nintendo Switch 2",
-      "description": "El lanzamiento físico para Switch será una tarjeta con clave de juego. Capcom ha anunciado que organizará un streaming especial de aniversario para celebrar los 39 años de su Superrobot Luchador, Mega Man. Se espera que el «streaming», que tendrá lugar (en las zonas horarias occidentales) el 16 de diciembre, incluya todos los últimos detalles sobre el próximo lanzamiento de la veterana franquicia: Mega Man: Dual Override. Mega Man: Dual Override, que se presentó por primera vez durante Los Game Awards de 2025, es el duodécimo título principal de la saga Mega Man y presenta a The Blue Bomber junto a su problemático rival Proto Man en una misión para, una vez más, derrotar al ejército robótico del malvado"
+      "title": "*Mega Hombre: Dual *Override abril de Lanchas 23, 2027 en *PS5, *Xbox Serie, & Cambio de Nintendo 2",
+      "description": "Cambio la emisión física será un Juego -Carta Clave. *Capcom Ha anunciado que será *hosting una corriente de aniversario especial que celebra 39 años de su *Super Luchando Robot, *Mega Hombre. La corriente, el cual tendrá lugar (en husos horarios occidentales) encima diciembre 16, está esperado para incluir todo de los detalles más tardíos con respecto a la emisión próxima en la franquicia quecorrelarga: *Mega Hombre: Dual *Override . *Mega Hombre: Dual *Override, el cual era primero revelado durante los 2025 Premios de Juego, es el 12.º *mainline entrada en el *Mega serie de Hombre y ve El equipo Bombardero Azul arriba con su turbulento rival *Proto Hombre en una misión a, una vez más, derrota el ejército robótico del macho"
     },
     {
       "title_original": "ArchGX Open-source firmware for the Hyperkin RetroN GX",
@@ -147,8 +145,8 @@
       "image": "",
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
-      "title": "ArchGX Firmware de código abierto para la Hyperkin RetroN GX",
-      "description": "ArchGX es un firmware homebrew de código abierto para PC Engine / TurboGrafx-16 de Hyperkin. Después de instalarlo, seguirás pudiendo usar las tarjetas HU originales de ambas consolas, así como cargar juegos desde una memoria USB. E incluso puedes ejecutar juegos de SuperGrafx, así como juegos de CD. Según el GitHub, conserva el propio […] de la consola."
+      "title": "*ArchGX Abierto-fuente *firmware para el *Hyperkin *RetroN *GX",
+      "description": "*ArchGX Es un código abierto, *homebrew *firmware para *Hyperkin Motor de PC / *TurboGrafx-16. Después de instalar, todavía puedes utilizar original *HU Cartas de ambas consolas, así como juegos de carga de un palo de USB. Y puedes incluso corrido *SuperGrafx juegos, así como juegos de CD. Según el *github, mantiene la consola propio […]"
     },
     {
       "title_original": "Lands of Lore AGA - Westwood's incredible PC Dungeon Crawler gets an Amiga release via AI/CFou!",
@@ -158,8 +156,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMqzdSIigeMqws2Ned99bnlYxZMQMCBLLJEiASDbmKMxUu2vJHtj0bKdD_mCw3n3Q7SqTwaLHXa1jaKxD5U44g2_BVAQ05EihE636RVX94bo5Qf4gXXXBIxsiB4zyZrrh2_EmzdM8Ga-IzFjw92rRGYRaT79nR2E1s2Mg90ax59IKVFbgMqfghtTqkPKU/s72-w640-h400-c/Lands%20of%20Lore.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Lands of Lore AGA: el increíble juego de mazmorras para PC de Westwood se lanza para Amiga gracias a AI/CFou.",
-      "description": "Paralelamente al trabajo manual de Vairn, en el que todavía se está trabajando, el veterano programador de Amiga CFou! —conocido por sus anteriores conversiones AGA de Eye of the Beholder I y II y Dune II— ha publicado por fin su conversión de Lands of Lore, aunque ha recurrido a la inteligencia artificial para poder alcanzar un objetivo que se marcó por primera vez en 2006. Tras encontrarse con un obstáculo insalvable debido a los complejos scripts EMC2 del juego,"
+      "title": "Tierras de Lore *AGA - *Westwood Mazmorra de PC increíble *Crawler coge un *Amiga emisión vía *AI/*CFou!",
+      "description": "En paralelo a *Vairn mano-esfuerzo rodado aquello es ser quieto obró encima, veterano *Amiga *coder *CFou!—Sabido para su anterior *AGA puertos de Ojo del *Beholder I & II y Duna II—ha finalmente liberó su puerto de Tierras de Lore, aunque ha girado a inteligencia artificial para ayudar cruzar la línea de llegada en un gol él primero puesto atrás en 2006. Después de pegar una #muro con el juego complejo *EMC2 guiones,"
     },
     {
       "title_original": "Fightbox R10 Rotary Arcade Stick",
@@ -169,8 +167,8 @@
       "image": "",
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
-      "title": "Joystick arcade giratorio Fightbox R10",
-      "description": "Fightbox acaba de lanzar dos nuevas versiones de su mando arcade USB R10, esta vez con una palanca giratoria de estilo LS-30. Estas te permiten girar el «arcade stick», además de cambiar su dirección, para juegos como Ikari Warriors, Heavy Barrel, Time Soldiers y muchos más. Puedes elegir entre dos modelos: una versión de 6 botones que también […]"
+      "title": "*Fightbox *R10 Palo de Arcada rotativa",
+      "description": "*Fightbox Ha sólo lanzó dos versiones nuevas de su *R10 controlador de arcada del USB, este tiempo con un *LS-30-moda palo rotativo. Estos te dejáis a *rotate el palo de arcada, mientras también cambiando es dirección , para juegos como *Ikari Guerreros, Barril Pesado, Soldados de Tiempo y más. Puedes escoger de dos modelos: Uno versiónde6 botones qué también […]"
     },
     {
       "title_original": "Review: Polymega Remix - Modular Emulation Goes PC & Portable, but Times Have Changed",
@@ -180,8 +178,8 @@
       "image": "https://images.timeextension.com/40d1084b5f2ef/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Análisis: Polymega Remix - La emulación modular llega al PC y a los dispositivos portátiles, pero los tiempos han cambiado",
-      "description": "Dale una nueva vuelta. Cuando analicé la Polymega original en 2020, fue una revelación personal para mí. Se trataba de un sistema que no solo me permitía digitalizar mi colección de juegos clásicos, sino que también los reunía en una elegante interfaz de usuario repleta de imágenes de las cajas, capturas de pantalla y mucho más. Después de años probando emulaciones a menudo desordenadas y poco precisas en PC, teléfonos inteligentes y consolas portátiles, Polymega me ofreció el tipo de experiencia de uso que se acercaba más a la de una consola doméstica prémium. Desde entonces, se ha convertido en uno de los dispositivos de «hardware» para videojuegos que más utilizo. Por desgracia, desde entonces, la suerte de la Polymega ha sido muy desigual. Los problemas de producción provocaron una caída drástica"
+      "title": "Reseña: *Polymega *Remix - la emulación Modular Va PC & Portátil, pero los tiempos Han Cambiado",
+      "description": "*Remix lo Arriba. Cuándo revisé el original *Polymega en 2020, era un personal *revelation para mí. Aquí era un sistema aquello no sólo dejado me *digitise mi colección de juegos clásicos pero también les trajo junto en un *slick interfaz de usuario empaquetada con arte de cajas, *screenshots, y más. Después de que años de *dabbling en a menudo *messy, *unfocused emulación encima PC, smartphone, y de mano, *Polymega me ofrecí la clase de utilizar experimentar cuál era más cercano a aquello de una consola de casa de la prima. Desde entonces, ha acaecido uno de mi la mayoría de-utilizó piezas de *gaming hardware. Desafortunadamente, el *Polymega las fortunas desde entonces han sido muy mixtas. Asuntos de producción significaron un *dramatical"
     },
     {
       "title_original": "New FM Towns Marty CD Optical Drive Emulator 'ARES' Is in the Works",
@@ -191,8 +189,8 @@
       "image": "https://images.timeextension.com/04bb004e61de0/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "El nuevo emulador de unidad óptica de CD para FM Towns Marty «ARES» está en desarrollo",
-      "description": "Fiesta Marty. Se está desarrollando un nuevo emulador de hardware que pretende replicar la ambiciosa consola FM Towns Marty de Fujitsu, exclusiva de Japón, o, para ser más precisos, la unidad óptica original de la consola. El emulador, llamado «ARES», es obra del equipo de desarrolladores aficionados «Caius Arcade Repairs & Engineering» y ya ha alcanzado la fase de prototipo. «\"ARES\" (como lo he llamado) sustituye a la unidad de CD-ROM original de la consola y reproduce las imágenes de tus discos desde una tarjeta SD», explicó el desarrollador en su blog. «Las unidades originales tienen ya más de 30 años, y sus láseres y mecanismos se están desgastando. ARES ofrece al Marty un reemplazo silencioso y fiable."
+      "title": "Nuevo *FM Ciudades *Marty CD Paseo Óptico Emulador 'ARES' Es en las Obras",
+      "description": "Fiesta *Marty. Una marca-emulador de hardware nuevo es en las obras que está mirando a *replicate Japón ambicioso de Fujitsu-consola única *FM Ciudades *Marty - o, para ser más concretos, el paseo óptico original de la consola. ARES \"titulado\", el emulador es la obra de *homebrew tripulación \"*Caius Ingeniería de & Reparaciones de la Arcada\", y ya ha logrado fase de prototipo. \"'ARES' (como llamé él) reemplaza la consola original paseodeCD #ROM y toca vuestras imágenes de disco de un *SD carta\", explicó el desarrollador en su blog. \"Los paseos originales son ahora más de 30 años, y sus láseres y la mecánica están llevando fuera. ARES da el *Marty una sustituciónsilenciosa, fiable"
     },
     {
       "title_original": "Atomic Bomberman Fan Rewrite AGA 020 for the Amiga",
@@ -202,8 +200,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLUVwUJFvRO90qkktNdbprlNhnAy2G6tnE-5_LsE105PRiiWqnmYimGgir8PjeurSXThvaCITWaJ4EYYCxY33DfTHJ9LORBEx1ELSuYOP-108PitPfaaVImQjtqpX4mbSf9_CLNH81bZmmS1U1WNOaQQN5VZhZINivnwBXbt8TMHeG3y_EjmPI85PwCdg/s72-w640-h480-c/atomic.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Atomic Bomberman Fan Rewrite AGA 020 para Amiga",
-      "description": "GoldenCode (conocido por sus antiguos compañeros de la universidad como «Inqui») ha finalizado el desarrollo del port para Commodore Amiga 68k de Atomic Bomberman Fan Rewrite. El proyecto se inició originalmente en 2011, después de que una nostálgica reunión universitaria pusiera de manifiesto lo descompuesto e inestable que había llegado a estar este clásico para PC de finales de los 90 en los modernos equipos con Windows. Frustrado por los constantes bloqueos y los problemas con las pantallas panorámicas, el desarrollador"
+      "title": "Atómico *Bomberman el seguidor Reescribe *AGA 020 para el *Amiga",
+      "description": "*GoldenCode (Sabido a colegas universitarios viejos como \"*Inqui\") ha finalizado el desarrollo del 68*k *Commodore *Amiga puerto del Atómico *Bomberman el seguidor Reescribe. El proyecto originalmente empezó atrás en 2011 después de un *nostalgic el reencuentro universitario reveló sólo cómo roto e inestable el tardío-90*s PC clásico había acaecido en máquinas de Ventanas modernas. Frustrado por accidentes constantes y *widescreen asuntos, el desarrollador"
     },
     {
       "title_original": "Titus' 1994 Game Boy Adventure Monster Max Getting New Physical Release from Limited Run Games",
@@ -213,8 +211,8 @@
       "image": "https://images.timeextension.com/e3bef993cdb3b/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Monster Max, el juego de aventuras de Titus para Game Boy de 1994, va a tener un nuevo lanzamiento en formato físico de la mano de Limited Run Games",
-      "description": "Era un cementerio... Smax... Dado que la Game Boy contaba con una impresionante biblioteca de más de 1000 juegos, es lógico que algunos títulos fantásticos pasaran desapercibidos. Afortunadamente, una y otra vez, la mano del destino/del comercio minorista se extiende para rescatar uno de estos juegos olvidados y ofrecerle una nueva vida décadas después de su lanzamiento original. Un ejemplo de ello es la aventura isométrica de Titus Monster Max, que se lanzó en la consola portátil de Nintendo, que vendió millones de unidades. en 1994. La aventura de hard rock fue desarrollada en nueve meses por un equipo de tres personas: Jon Ritman (programación), Bernie Drummond (gráficos) y David Wise (sonido), más conocidos por los clásicos"
+      "title": "Titus' 1994 Aventura de Game Boy Monstruo Max que Coge Emisión Física Nueva de Juegos de Carrera Limitada",
+      "description": "Era un *Graveyard... *Smax... Dado que el Game Boy tuvo un *staggering biblioteca de encima 1000 juegos, imagina que algunos los títulos sumos resbalaron a través de las grietas. Afortunadamente, una vez y otra vez, la mano de venta al detalle/de destino logra en para estirar fuera uno de estos juegos olvidados, ofreciéndolo un arrendamiento nuevo de décadas de vida encima de su lancha original. Caso en punto: Titus Monstruo de aventura isométrica Max , el cual lanzó encima Nintendo millones-vendiendo manera de mano atrás en 1994. El duro-*rockin' la aventura estuvo desarrollada en nueve meses por el equipodetres hombres de Jon *Ritman (codificación), *Bernie *Drummond (gráfico), y David Sensato (sonido), quiénes son más sabidos para el *classi"
     },
     {
       "title_original": "Namco's Arcade Classic Ridge Racer 2 Drifts Stylishly onto Consoles & PC Later This Week",
@@ -224,8 +222,8 @@
       "image": "https://images.timeextension.com/1e44b6456f35a/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "El clásico arcade de Namco, Ridge Racer 2, llega con estilo a las consolas y al PC a finales de esta semana",
-      "description": "«¡Lleva tus límites de conducción al límite!». Hamster ha anunciado el próximo juego arcade en 3D de Namco que se sumará a sus series Arcade Archives y Arcade Archives 2 de reediciones retro. En el pasado, hemos tenido Ridge Racer y Rave Racer, y ahora le toca oficialmente a Ridge Racer 2 sumarse a esta longeva serie. La secuela arcade está programada para llegar a Arcade Archives (Nintendo Switch, PS4) y Arcade Archives 2 (Nintendo Switch 2, PS5, Xbox Series X|S y Xbox para Windows) a finales de esta semana, el jueves 17 de diciembre. Lee el artículo completo en timeextension.com"
+      "title": "*Namco la arcada Clásica *Ridge *Racer 2 Drifts *Stylishly a PC & de Consolas Más tarde Esta Semana",
+      "description": "\"Empujón vuestros límites de conducción al borde!\". El hámster ha anunciado el próximo 3D arcada juego de *Namco que será unir sus Archivos de & Arcada de Archivos de Arcada 2 series de *retro reestrena. Antiguamente, hemos tenido *Ridge *Racer y *Rave *Racer , y ahora es oficialmente el turno de *Ridge *Racer 2 para unir la serie quecorrelarga, con el seguimiento de arcada planificó para pegar Archivos de Arcada (Cambio de Nintendo, *PS4) y Archivos de Arcada 2 (Cambio de Nintendo 2, *PS5, *Xbox Serie X|*S, y *Xbox para Ventanas) más tarde esta semana, el jueves, diciembre 17.º. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
@@ -235,8 +233,8 @@
       "image": "https://gbatemp.net/data/news/lead/687634.jpg?v=1797418080",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Metroid Dread tendrá un Nintendo Direct de 15 minutos el 7 de enero",
-      "description": "Nintendo ha anunciado un Nintendo Direct dedicado a Metroid Ravenous, el nuevo juego de Metroid exclusivo para Switch 2. El Direct se emitirá el 7 de enero a las 6:00 PT / 9:00 ET / 14:00 GMT y durará unos 15 minutos. Metroid Ravenous está siendo desarrollado por MercurySteam, los mismos desarrolladores que crearon Metroid Dread en 2021. Se anunció en septiembre y, hasta ahora, los detalles han sido bastante escasos, aunque el primer tráiler parecía mostrar a Samus con para absorber a sus enemigos de alguna manera, con el..."
+      "title": "*Metroid Voraz coge un Nintendode15 minutos Directo encima enero 7.º",
+      "description": "Nintendo ha anunciado un Nintendo Dirige dedicado a *Metroid Voraz, el nuevo *Metroid juego exclusivo de Cambiar 2. El Directo aireará encima enero 7.º en 6soy *PT / 9soy *ET / 2*pm *GMT y estará en cartelera alrededor 15 minutos. *Metroid Voraz está siendo desarrollado por *MercurySteam - igual *devs detrás del 2021 *Metroid Pavor. Estuvo anunciado atrás en el septiembre y detalles tan lejanos han sido bastante escasos, aunque el primer trailer pareció a espectáculo *Samus teniendo que absorber sus enemigos en alguna manera, con el..."
     },
     {
       "title_original": "Analogue Just Updated Its Super Nt And Mega Sg FPGA Consoles For The First Time In Over Three Years",
@@ -246,8 +244,8 @@
       "image": "https://images.timeextension.com/603b253c1c21f/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Analogue acaba de actualizar sus consolas FPGA Super NT y Mega SG por primera vez en más de tres años",
-      "description": "Preparativos para las versiones actualizadas de Super Nt+ y Mega Sg+. Analogue acaba de lanzar un nuevo firmware para sus consolas FPGA Super Nt y Mega Sg como preparación para la llegada de versiones actualizadas de ambas máquinas. En el caso de la Super Nt, la versión 5.5 del firmware es la primera actualización del clon de la SNES desde agosto de 2023 e incluye lo siguiente: Lee el artículo completo en timeextension.com"
+      "title": "El equivalente Sólo Actualizó Su *Super *Nt Y *Mega *Sg *FPGA Consolas Por primera vez En Encima Tres Años",
+      "description": "Preparando para el actualizado *Super *Nt+ y *Mega *Sg+. El equivalente acaba de pulsar fuera de nuevo *firmware para su *Super *Nt y *Mega *Sg *FPGA consolas en preparación para la llegada de actualizó variantes de ambas máquinas. En el caso del *Super *Nt, *firmware versión 5.5 es la primera actualización para el *SNES clon desde entonces agosto 2023, e incluye el siguiente: Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Lemmings Reloaded Plus - This enhanced version of a classic looks awesome for the C64 and you can play it NOW! [UPDATE]",
@@ -257,8 +255,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifg0gPX0YV-vOUQRoJQDOCP0tksT9Iyb6NWfZs4kjiWkiw0B-XinljwFJ3HUNjVpRYhxNxiXyBHjDi0NuyNg2e1vXscS8CJNhbCvrr41mUxo87Wl-XooQ_WsbP5iI5wsgwIFSPFX5ia6h4SmJ0VAJZN9IooVwN8bLQL-RModicT_hI9zh9UDhmGqYj1HY/s72-w640-h400-c/lemmings.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Lemmings Reloaded Plus - Esta versión mejorada de un clásico tiene un aspecto increíble en el C64 y ¡ya puedes jugar a ella! [ACTUALIZACIÓN]",
-      "description": "Pregúntale a cualquiera por Lemmings y sus primeros recuerdos probablemente serán de un grupo de Lemmings de pelo azul y verde a los que se podía hacer volar por los aires, destrozar y lanzar desde los puntos más altos antes siquiera de que tuvieran la esperanza de llegar a la salida. Entonces, ¿por qué este gran juego vuelve a aparecer en Indie Retro News? ¡Pues porque hoy tenemos una noticia fantástica! Porque Jörg Karwath y su equipo han lanzado por fin el"
+      "title": "*Lemmings *Reloaded Plus - Esto versión realzada de unos carices clásicos *awesome para el *C64 y lo puedes tocar AHORA! [Actualización]",
+      "description": "Pide cualquiera sobre *Lemmings, y sus primeras memorias, probablemente sería sobre un ramo de azul y verde *haired *Lemmings que podría ser soplado arriba, desgarró aparte y caído del más alto de puntos antes de que incluso esperan lograr aquella salida. Así que por qué es que el juego sumo que coge otro mencionar en Indie *Retro Noticioso? Bien, hay magnífico noticioso hoy! Tan *Jörg *Karwath y el equipo ha finalmente liberó el"
     },
     {
       "title_original": "Analogue Releases SNt and MSg Firmware Updates",
@@ -268,8 +266,8 @@
       "image": "",
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
-      "title": "Analogue lanza actualizaciones de firmware para SNt y MSg",
-      "description": "Uno de los aspectos curiosos del anuncio de las Super Nt y Mega Sg «Plus» fue que parecía que la plataforma de hardware subyacente no había experimentado ningún cambio radical, aparte de aspectos como la alimentación USB pasante y la compatibilidad con mandos inalámbricos. Para que quede claro, ¡no creo que eso sea algo malo! Ambas consolas recibieron muy buenas críticas […]"
+      "title": "El equivalente Libera *SNt y *MSg *Firmware Actualizaciones",
+      "description": "Uno de las partes curiosas del *Super *Nt y *Mega *Sg “anuncio” de Plus era que parecía como la #programa de hardware subyacente no había visto cualesquier cambios radicales—exteriores de cosas como *passthrough poder de USB y apoyo de controlador inalámbrico. Para ser claro, no creo que es una cosa mala! Ambos estas consolas eran muy bien revisados […]"
     },
     {
       "title_original": "Commodore Offers a Bounty to Users Who Find 'Critical Flaws' in the Callback 8020's Social Media Block",
@@ -279,8 +277,8 @@
       "image": "https://images.timeextension.com/9b500cdfc9c84/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Commodore ofrece una recompensa a los usuarios que encuentren «fallos críticos» en el bloqueo de redes sociales del Callback 8020",
-      "description": "(No la tableta de chocolate). Commodore está preparando actualmente el lanzamiento de su curioso y noble aparatito, el Commodore Callback 8020. Para los menos familiarizados, el Callback 8020 es un teléfono móvil «de tapa» de estilo clásico que cuenta con tecnología móvil moderna, pero que evita por completo el acceso a las redes sociales, ofreciendo así a sus propietarios una «desintoxicación digital». Desde la presentación del dispositivo este verano, Commodore ha comercializado el dispositivo retrofuturista con confianza, con la esperanza de convencer a los compradores de que volver a la época anterior a los smartphones les ofrecerá una vida más sencilla, económicamente eficiente, consciente y libre de «doomscrolling». De hecho, la empresa está tan convencida"
+      "title": "*Commodore Ofertas un *Bounty a Usuarios Quiénes Encuentran 'Defectos Críticos' en el *Callback 8020' Bloque de Medios de comunicación Sociales",
+      "description": "(No la barra de chocolate). *Commodore Es actualmente *prepping la lancha de su curioso y noble poco aparato, el *Commodore *Callback 8020 . Para aquellos menos inclinado, el *Callback 8020 es un teléfono celulardededo \"de\" moda clásica que características tecnología móvil moderna pero *eschews acceso a medios de comunicación sociales enteramente, eficazmente ofreciendo dueños un \"digitales *detox\". Desde el aparato es revelar este verano, *Commodore ha *marketed el *retrofuturistic aparato con desenfado, esperando convencer compradores que regresando al *pre-días de smartphone les ofrecerán un más *streamlined, económicamente eficaces, y *mindful, *doomscroll-vida libre. De hecho, la empresa es tan *con"
     },
     {
       "title_original": "OSSC: Time Base Correction Firmware",
@@ -290,51 +288,315 @@
       "image": "",
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
-      "title": "OSSC: Firmware de corrección de la base de tiempos",
-      "description": "El desarrollador Manfredi90 acaba de lanzar otro increíble segundo firmware para el OSSC original, que añade como opción la corrección de la base de tiempo (TBC) basada en líneas. Se requiere algún tipo de TBC para una correcta transferencia de cintas (como VHS), por lo que el objetivo de este firmware es convertir el OSSC en un digitalizador, así como en un TBC, para […]"
+      "title": "*OSSC: Corrección de Base del tiempo *Firmware",
+      "description": "Desarrollador *Manfredi90 ha sólo liberó otro *awesome 2.º *firmware para el original *OSSC, aquello añade línea-Corrección de Base de Tiempo basada (*TBC) como una opción. Alguna clase de *TBC está requerido para traslado de cinta apropiada (como *VHS), así que el gol de este *firmware es para girar el *OSSC a un *digitizer, así como un *TBC, a […]"
     },
     {
-      "title_original": "Retrogaming Ridge Racer 2 hits consoles and PC this week through Arcade Archives Namco’s 1994 arcade racer arrives on December 17 on PS4, PS5, Xbox and PC, and on December 18 on Sw… 16/12/2026 36 0",
+      "title_original": "MDFourier for DOS",
+      "description_original": "Artemio has just ported his MDFourier audio preservation project to both DOS and Windows. This will allow people to take exact measurements of original sound cards on retro PC’s and use that data to emulate the sound more accurately. The results can help tweak software emulation like DOSBox, hardware emulation like the MiSTer FPGA project […]",
+      "url": "https://retrorgb.com/mdfourier-for-dos.html",
+      "date": "2026-12-15T14:14:02+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*MDFourier Para *DOS",
+      "description": "Artemio ha sólo *ported su *MDFourier proyecto de preservación del audio a ambos *DOS y Ventanas. Esto dejará personas para tomar medidas exactas de cartas de sonido original en *retro PC es y uso que dato para emular el sonido más con exactitud. Los resultados pueden ayudar *tweak emulación de software como *DOSBox, emulación de hardware como el *MiSTer *FPGA proyecto […]"
+    },
+    {
+      "title_original": "Ounce2NX v0.1.5 gets Donkey Kong Bananza running on Switch 1",
+      "description_original": "Ounce2NX, the new homebrew tool from @traumzip that lets you run your Switch 2 game dumps on a modded Switch 1 has been updated to v0.1.5. This version brings in experimental support for Donkey Kong Bananza, which joins Pokopia, Mario Tennis Fever and Fast Fusion as the fourth game with a built-in performance profile. Bananza does require an overclock and requires a new RAM compression technique. New RAM compression setting: when memory runs short, memory the game isn't using gets packed...",
+      "url": "https://gbatemp.net/news/ounce2nx-v0-1-5-gets-donkey-kong-bananza-running-on-switch-1.687612/",
+      "date": "2026-12-15T12:22:16+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687612.jpg?v=1797337337",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*Ounce2NX *v0.1.5 coge Burro *Kong *Bananza corriendo encima Cambio 1",
+      "description": "*Ounce2NX, el nuevo *homebrew herramienta de @*traumzip aquello te dejas corrido vuestro Cambio 2 vertederos de juego en un *modded Cambio 1 ha sido actualizado a *v0.1.5. Esta versión trae en apoyo experimental para Burro *Kong *Bananza, el cual une *Pokopia, Fiebre de Tenis del Mario y Fusión Rápida como el cuarto juego con un construido-en perfil de actuación. *Bananza Requiere un *overclock y requiere una técnica de compresión de RAM nueva. Encuadre de compresión de RAM nuevo: cuándo la memoria corre corta, memoria el juego no está utilizando coge empaquetado..."
+    },
+    {
+      "title_original": "Marble Madness 2 - A cancelled arcade game from 1990 gets a AI/JOTD Amiga port {WIP}",
+      "description_original": "The cancelled 1990 arcade sequel Marble Madness 2 which was unavailable until two years ago when one of the 3 owners of a working cabinet gave permission to dump the roms, is heading to the Commodore Amiga, courtesy of JOTD. Although JOTD had wanted to tackle the project after finishing his Bad Dudes port, the complex Atari VAD display hardware originally proved too daunting. To overcome that",
+      "url": "https://www.indieretronews.com/feeds/8551018100150225209/comments/default",
+      "date": "2026-12-15T11:44:39.971000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtfx26QIVLlC-EhbwRcn2WfZxmgw2DqWyZ2fiOapq8pAhXnXZRlaNeQbWfPCixSKqok6QxTZFG6Eckt9uhCl85wAFMX1d7JTz15Wros6TNgwQNXyYyzPYQwMWI-3EWZPXt6r0YYVx53UwaM764BziGEdpfq4q2y79O_pXrvz6vs39M6twFVsNQ1AFxQeI/s72-w640-h484-c/marble.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Locura de mármol 2 - Un juego de arcada anulado de 1990 coge un *AI/*JOTD *Amiga portuario {*WIP}",
+      "description": "El anulado 1990 secuela de arcada Locura de Mármol 2 cuál era inutilizable hasta que hace dos años cuándo uno de los 3 dueños de un armario laborable dieron permiso para verter el *roms, está dirigiéndose a el *Commodore *Amiga, cortesía de *JOTD. A pesar de que *JOTD había querido abordar el proyecto después de acabar su Malo *Dudes puerto, el complejo *Atari *VAD hardware de exposición originalmente probado demasiado intimidante. Para vencer aquello"
+    },
+    {
+      "title_original": "Ultima Trilogy – Amiga AGA Enhanced Edition via AI/thall72",
+      "description_original": "Welcome to a new release by thall72 called the 'Ultima Trilogy – Amiga AGA Enhanced Edition'. This project brings the obscure 1990 Japanese FM Towns compilation to Commodore's AGA, fully translated into English for the first time. While Origin Systems originally brought Ultima III through VI to the platform back in the eighties and nineties, Ultima I: The First Age of Darkness and Ultima II: The",
+      "url": "https://www.indieretronews.com/feeds/1511424681364825744/comments/default",
+      "date": "2026-12-15T11:09:36.770000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_7GLKxRGON98cg55Za27hyC_DAV1IDdjWdXouN62lKA9dYuahrau3yLDUdC42nGFu70RoNuDkXY52pIkK-9hS9r9xjJTeQbDGupB-hfV_cVWfJFiMuGc6l19eIfgEvW8UDD9LKgxHFhMs0ciG7CJo81-LDt5OpIxJgdiVFbeXpQa2U5BdxFffyG41L3Q/s72-w640-h360-c/U1.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*Ultima Trilogía – *Amiga *AGA Edición Realzada vía *AI/*thall72",
+      "description": "Bienvenido a una emisión nueva por *thall72 llamado el '*Ultima Trilogía – *Amiga *AGA Edición Realzada'. Este proyecto trae el oscuro 1990 japonés *FM recopilación de Ciudades a *Commodore *AGA, plenamente traducido a inglés por primera vez. Mientras Sistemas de Origen originalmente traídos *Ultima III a través de VI a la #programa atrás en los años ochenta y *nineties, *Ultima I: La Primera Edad de Oscuridad y *Ultima II: El"
+    },
+    {
+      "title_original": "The latest release of Emerald 3DS might just be the best way to experience Hoenn",
+      "description_original": "Pokemon Emerald is a well-loved game by both the ROM hacking community and the more traditional crowd. It's been twisted every which way, with a good chunk of those variations being shared right on this home page. The types of projects I tend to cover are the more ambitious ones. Those that go out of their way to transform the game into something else entirely; what I rarely get a chance to do is look at the best way to play the basic Pokemon Emerald experience. Emerald 3DS is, as the name...",
+      "url": "https://gbatemp.net/news/the-latest-release-of-emerald-3ds-might-just-be-the-best-way-to-experience-hoenn.687596/",
+      "date": "2026-12-15T06:01:09+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687596.jpg?v=1797288245",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "La emisión más tardía de Esmeralda 3*DS sólo podría ser la manera mejor de experimentar *Hoenn",
+      "description": "*Pokemon La esmeralda es un juegobienquerido por ambas la ROM que corta comunitario y la multitud más tradicional. Está sido torcido cada qué manera, con un bueno *chunk de aquellas variaciones que son compartidos bien en esta página de casa. Los tipos de proyectos tiendo a la portada es el más ambicioso unos. Los que salen de su manera de transformar el juego a algo más enteramente; qué I raramente coge una #casualidad de hacer es cariz en la manera mejor de tocar el básico *Pokemon experiencia de Esmeralda. Esmeralda 3*DS es, como el nombre..."
+    },
+    {
+      "title_original": "Monkey Island 2: LeChuck's Revenge - Part V: The Awakening - An unofficial Monkey Island adventure for the PC (Requested Feature)",
+      "description_original": "Longtime fans of the classic point-and-click adventure series have a new, unofficial chapter to explore on PC with the release of Monkey Island 2: LeChuck's Revenge — Part V: The Awakening. Created by pixelplus2d with the help of AI just in time for the franchise's 35th anniversary, this playable fan-game sets out to answer some of the biggest lingering mysteries left behind by the original 1991",
+      "url": "https://www.indieretronews.com/feeds/5439012174669704991/comments/default",
+      "date": "2026-12-14T17:20:37.698000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhudHvb7Z1HWNnlqY7-VFZzqu1J2DUEphs0k7zYq0xk4Xmt9rPWyMPWKfmaWljKILqP0qj8KJwl4XD_puOnT58SWdehGcYGd9PHTwhU12ci4_osqQ48U5HEuwqIsopt2dSJBmoLp_cVTTxBLziHbO31vZWyBbukpYf8Cc6C_EGkM0D3yYwScfp-PDxUvSY/s72-w640-h404-c/whoop.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Isla de mono 2: *LeChuck Venganza - Parte V: El Despertando - Una aventura de Isla de Mono oficiosa para el PC (Característica Pedida)",
+      "description": "*Longtime Seguidores del punto clásico-y-serie de aventura del clic tiene un capítulonuevo, oficioso para explorar encima PC con la emisión de Isla de Mono 2: *LeChuck Parte — de Venganza V: El Despertando. Creado por *pixelplus2d con la ayuda de *AI justo a tiempo para el 35.º aniversario de la franquicia, este *playable seguidor-conjuntos de juego fuera para contestar algunos del más grandes persistiendo los misterios rezagados por el original 1991"
+    },
+    {
+      "title_original": "Theme Park - A static recompilation of Bullfrog's classic theme park game for your PC!",
+      "description_original": "Fancy a trip back to 1990s management sims? Well thanks to developer sp00nznet, he has released a native PC recompile of Bullfrog’s 1994 hit, Theme Park. Rather than relying on DOSBox or traditional emulation, the project uses a tool called pcrecomp to statically recompile the original 32-bit DOS code directly into C, allowing it to run natively across Windows, Linux, and macOS—with experimental",
+      "url": "https://www.indieretronews.com/feeds/4293911957414380528/comments/default",
+      "date": "2026-12-14T17:05:11.788000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtQtvJvmytFnprEWZ6Xqolmn79NCNUS6aiIsGuy5MyVzmYemlz_kkFzcu9n2UfnRRtAlLfMitcf-NhuBPI5ZjPbeKGetWGv0UB5tl13O87l980428TSFYlimtnRwyvzyZRJeHh8BkNQY0VO2ShpLpRBH-_dYW5Et-WdDJYUKY7znIA1RIzMWBdWnkrI0A/s72-w640-h360-c/theme%20park.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Parque de tema - Un estático *recompilation de *Bullfrog juego de parque de tema clásico para vuestro PC!",
+      "description": "Elegante un viaje atrás a @1990s gestión *sims? Bien gracias a desarrollador *sp00nznet, ha liberado un PC nativo *recompile de *Bullfrog 1994 golpe, Parque de Tema. Más que confiar en *DOSBox o emulación tradicional, el proyecto utiliza una herramienta llamó *pcrecomp a *statically *recompile el original 32-mordió *DOS código directamente a C, dejándolo para correr *natively a través de Ventanas, Linux, y *macOS—con experimental"
+    },
+    {
+      "title_original": "H.E.R.O CPC - A graphically superior version of H.E.R.O for your Amstrad CPC",
+      "description_original": "Here's a classic for you, it's H.E.R.O CPC, a newly polished take on the beloved rescue action title. Rather than starting entirely from scratch, the project takes the original 2005 Amstrad CPC source code and gives it a comprehensive visual overhaul, resulting in noticeably sharper and more vibrant graphics than its twenty-year-old predecessor and the original Atari 2600 version. To make sure",
+      "url": "https://www.indieretronews.com/feeds/232251268148740354/comments/default",
+      "date": "2026-12-14T16:41:17.277000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_cQrjf38-FMS5fAw-lVnpxxOogl_xhAwkhPmViOlKTs9oryXYz0yyOeVdxEzT85HNXV16fRCuu3Vxi-o5m_B9LhrdQ_7h4uqZcIiozvi30rMN5n5gid7WVBLW2VWF5wSvakh82rVUdePO81OuB6jNsN0PWwICNfVCm4SK3aDJxUghmT2o1fYo7HVsFSg/s72-w640-h432-c/H.E.R.O.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*H.*E.*R.*O *CPC - Un *graphically versión superior de *H.*E.*R.*O Para vuestro *Amstrad *CPC",
+      "description": "Aquí es un clásico para ti, es *H.*E.*R.*O *CPC, un nuevamente abrillantado apechugar con el título de acción de rescate amado. Más que empezar enteramente de arañazo, el proyecto toma el original 2005 *Amstrad *CPC código de fuente y lo da una revisión visual comprensible, resultando en sensiblemente gráfico más agudo y más vibrante que su predecesordeveinteaños y el original *Atari 2600 versión. Para hacer seguro"
+    },
+    {
+      "title_original": "Hekate 6.5.6 and Nyx 1.9.5 released for Switch firmware 23.6.0",
+      "description_original": "@CTCaer has released hekate v6.5.6, the latest version of the Switch bootloader and multi-tool. This new version adds support for Switch system update 23.6.0. Together with Atmosphère 1.12.3, which arrived a day earlier you can now update your console to 23.6.0 and keep booting custom firmware, emuMMC included. This is a compatibility release and nothing more. The changelog lists a single change for hekate and one for emuMMC: hekate v6.5.6 changes - HOS 23.6.0 support emuMMC Changes -...",
+      "url": "https://gbatemp.net/news/hekate-6-5-6-and-nyx-1-9-5-released-for-switch-firmware-23-6-0.687574/",
+      "date": "2026-12-14T14:09:26+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687574.jpg?v=1797257366",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*Hekate 6.5.6 y *Nyx 1.9.5 liberado para Cambiar *firmware 23.6.0",
+      "description": "@*CTCaer Ha liberado *hekate *v6.5.6, la versión más tardía del Cambio *bootloader y *multi-herramienta. Esta versión nueva añade apoyo para actualización de sistema del Cambio 23.6.0. Junto con *Atmosphère 1.12.3, el cual llegó un día más temprano te ahora puede actualizar vuestra consola a 23.6.0 y mantener chutando hecho de encargo *firmware, *emuMMC incluido. Esto es una emisión de compatibilidad y nada más. El *changelog listas un cambio solo para *hekate y uno para *emuMMC: *hekate *v6.5.6 cambios - *HOS 23.6.0 apoyo *emuMMC Cambios -..."
+    },
+    {
+      "title_original": "Voultar Releases SNES Diagnostic ROM",
+      "description_original": "The SNES/Super Famicom has been available for nearly forty years and it is not uncommon to find units with failing components. These failing components can cause issues that stymie even the most experienced modders, let alone the layman who might be having issues with their childhood system or the enthusiast looking to pick up some […]",
+      "url": "https://retrorgb.com/voultar-releases-snes-diagnostic-rom.html",
+      "date": "2026-12-14T00:35:17+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*Voultar Emisiones *SNES ROM de Diagnóstico",
+      "description": "El *SNES/*Super *Famicom ha sido disponible para casi cuarenta años y él no es *uncommon para encontrar unidades con fallar componentes. Estos fallando los componentes pueden causar asuntos que *stymie incluso el más experimentados *modders, dejados sólo el *layman quién podría ser habiendo asuntos con su sistema de niñez o el entusiasta que mira para elegir arriba algunos […]"
+    },
+    {
+      "title_original": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
+      "description_original": "Commodore Amiga owners here's a festive treat to boot up this holiday season, as developer Mute . Ink has just dropped a playable XMAS demo for Cactstyle - Tales Of Also (The Story Of Freestyle - Tales Of Itch Side B). Fit for Christmas, the release acts as a companion piece to the earlier Amiga title Freestyle - Tales Of Itch. While the original game put players in the paws of Stupid Cat, this",
+      "url": "https://www.indieretronews.com/feeds/4321114856103403271/comments/default",
+      "date": "2026-12-13T14:41:16.631000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2nJAtG_CS9XErXpxyVjKBvMgMcCVJshFIYyVBNfoUGNN8lyHleHCYdydzFUuCc1oTycN_uBvrEJd6xwo2mgqsrZYbvDvUNeSxg0pZWe_ax1rQkvorLYiq25Qbkv_97GAcNQnyLAksG8fGBU0biMjRYzZuTsc-ebMFnb8fXvCqtoZnr8NR11GIsUE_fJc/s72-w640-h318-c/ahhhhhhhhhhh.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*Cactstyle - Cuentos De También - Un preciosos *XMAS *demo para el *Commodore *Amiga!",
+      "description": "*Commodore *Amiga Los dueños aquí es un festivos trata para chutar arriba de esta estación de vacaciones, como el desarrollador Mudo . La tinta ha sólo cayó un *playable *XMAS *demo para *Cactstyle - Cuentos De También (La Historia De *Freestyle - Cuentos De Lado de Escozor *B). Cabido para Navidad, las leyes de emisión como pieza de compañero al más temprano *Amiga título *Freestyle - Cuentos De Escozor. Mientras el juego original pone jugadores en el *paws de Gato Estúpido, esto"
+    },
+    {
+      "title_original": "Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision",
+      "description_original": "GuruVision has rolled out a massive update for its ground-up Commodore Amiga AI conversion of Sega’s 1988 coin-op classic, Altered Beast. Rather than basing the project on the lacklustre 1989 home port, this version is built directly from the original Sega System 16B arcade cabinet—and remarkably, it runs on a standard Amiga 500 with just 1 MB of RAM. The latest milestone pushes arcade",
+      "url": "https://www.indieretronews.com/feeds/4114797185724757569/comments/default",
+      "date": "2026-12-13T14:11:59.159000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-Mq08Gq1tPqp4Ttj9Ww4_mg164Wgzf6SoVw1R00LC0v_CD0nKwGL6OOQx5Dnrhr5WjCJ45G-fw1JCzcHV3_exsVbVFjY0IyT1JrNRc9zOwo-d8G4a8kZ_-r1B2rauiVhjptTIFqLXdLPD8tlS1PqYStnqCZIVPN08Qaq9_9PlGy38NcGxl2W-uDqfiQs/s72-w640-h214-c/wVct8d.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Bestia alterada - Una conversión nueva de *Sega 1988 moneda-*op para el *Commodore *Amiga vía *AI/*GuruVision",
+      "description": "*GuruVision Ha rodado fuera de una actualización masiva para su tierra-arriba de *Commodore *Amiga *AI conversión de *Sega 1988 moneda-*op Bestia clásica , Alterada. Más que basar el proyecto en el *lacklustre 1989 puerto de casa, esta versión está construida directamente del original *Sega Sistema 16*B armario de arcada—y extraordinariamente, corre en un estándar *Amiga 500 con justo 1 MB de RAM. La arcada de empujones de hito más tardía"
+    },
+    {
+      "title_original": "PSP emulator PPSSPP hits v2.0, adds firmware install and XMB",
+      "description_original": "PPSSPP, the long-running PSP emulator by developer Henrik Rydgård, has now reached version 2.0. It's the biggest release in a long time and adds lots of new features such as proper firmware support instead of relying on its own code; the ability to boot into the console's own XMB menu, play UMD video discs, run emulated PS1 games the way a real PSP does and more. The release notes list the major changes: Firmware installation is now supported and you can run the XMB, including UMD video...",
+      "url": "https://gbatemp.net/news/psp-emulator-ppsspp-hits-v2-0-adds-firmware-install-and-xmb.687537/",
+      "date": "2026-12-13T12:31:01+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687537.jpg?v=1797158029",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "Emulador de PSP *PPSSPP golpes *v2.0, añade *firmware instalar y *XMB",
+      "description": "*PPSSPP, el emulador de PSP quecorrelargo por desarrollador *Henrik *Rydgård, ahora ha logrado versión 2.0. Es la emisión más grande en un tiempo largo y añade muchas características nuevas como apropiados *firmware apoyo en vez de confiar en su código propio; la capacidad de chutar a la consola propio *XMB carta, juego *UMD discos de vídeo, la carrera emuló *PS1 juegos la manera un PSP real hace y más. Las notas de emisión listan los cambios importantes: *Firmware la instalación es ahora apoyada y puedes correr el *XMB, incluyendo *UMD vídeo..."
+    },
+    {
+      "title_original": "Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}",
+      "description_original": "The 1989 Commodore Amiga port of Capcom’s arcade classic Ghouls 'n Ghosts looks to be getting a face-lift courtesy of CFou!. While the original Software Creations port—published by U.S. Gold—was a respectable attempt for its time, it famously suffered from a common issue among era-specific ports by failing to utilise any of the Amiga’s powerful custom hardware. The new version by CFou! may well",
+      "url": "https://www.indieretronews.com/feeds/7353538196963545234/comments/default",
+      "date": "2026-12-13T12:22:28.400000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglNgdVxK62ZbKAnqKMQP4o5w-Q06T5I3ua3N2bKFAylrTcgwW0t_fQu5eZ2mivMxrw5MHFZNflECnEiNgiVbGj__ry10vlZHSc7KwJV6rE5-pdMpJCgX9DS-Y7tUurA_FWBbtugSDzBa6satJDVfex_21XbypxtshcsW5lIDFqVsRV-Cj7mo2X1tkiRCk/s72-w518-h640-c/ghouls.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*Ghouls '*n Fantasmas - *CFou! También pone fuera para mejorar un *Amiga puerto de una Arcada clásica {*WIP}",
+      "description": "El 1989 *Commodore *Amiga puerto de *Capcom la arcada clásica *Ghouls '*n los fantasmas mira para ser cogiendo una cara-cortesía de impulso de *CFou!. Mientras el puerto de Creaciones de Software original—publicado por Oro de EE.UU.—era un intento respetable para su tiempo, él *famously adolecido un asunto común entre era-puertos concretos por fallar para utilizar cualquiera del *Amiga hardware hecho de encargo poderoso. La versión nueva por *CFou! Poder bien"
+    },
+    {
+      "title_original": "220 - A rather cool browser based homage to the Amiga racer Jaguar XJ220",
+      "description_original": "If you miss the golden era of 16-bit arcade racers, a newly released browser game called 220 is ready to take you right back to 1992. Created by shotokan_111, the title serves as a playable love letter to Core Design’s Commodore Amiga classic, Jaguar XJ220. Rather than simply porting the old code, the developer crafted brand-new car sprites, dashboard instruments, and scenic panoramas that",
+      "url": "https://www.indieretronews.com/feeds/4287647541732114566/comments/default",
+      "date": "2026-12-13T11:49:24.610000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBUbM7C8rcNDw_8DQlFuWmxlo7SYmSdRVea4gPEgKxBflcGsSjtstzAfkcBI_55LwmLdbfJHxHRAFa44r5sxPtjJIEEByuBgPExCYWk977Ji5MXrDYZ5LChBptw27sso18_kMzSuKOyRYtvQkKPUZH5nTXjNeW6SHk7rO7SOXbEcoL_rLALg5SG1gp-7Y/s72-w640-h360-c/XJ.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "220 - Un navegador bastante fresco homenaje basado al *Amiga *racer Jaguar *XJ220",
+      "description": "Si pierdes la era dorada de 16-mordió arcada *racers, un navegador nuevamente liberado el juego llamó 220 está a punto para tomarte bien atrás a 1992. Creado por *shotokan_111, el título sirve como *playable letra de amor a Diseño de Núcleo *Commodore *Amiga clásico, Jaguar *XJ220. Más que sencillamente *porting el código viejo, el desarrollador *crafted marca-nuevo automovilístico *sprites, instrumentos de salpicadero, y panoramas escénicos que"
+    },
+    {
+      "title_original": "Yoomp!GX - This banging Atari 8-Bit homebrew is now on your Amstrad Plus and GX4000 via NBSystems",
+      "description_original": "NBSystems has officially brought the modern Atari 8-bit homebrew classic Yoomp! to the Amstrad GX4000 and Amstrad Plus under the title Yoomp!GX. Originally created by Marcin \"Eru\" Żukowski, Łukasz \"X-Ray\" Sychowicz, Bartek \"BeWu\" Wąsiel, and Piotr \"0xF\" Fusik—who blended ideas from the DOS title Tube and the Atari game Jump!—this addictive rhythm-bouncer challenges players to guide a bouncing",
+      "url": "https://www.indieretronews.com/feeds/2758845335928163595/comments/default",
+      "date": "2026-12-13T11:29:23.904000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6frdjzHHZqcZuysSbcFH7LbbIXmxokVVm716HLIAeyiHQJ5A_ypG_Bl0pkfLBOPgzheyJFhq6tFvG0-5Aqi3NQiisXuTfdUezvof9x8blG5kbvxYFGKZZliJNOg1OXzhxLIeM_ZJ8InL_sv8OZ97bQySFaqw6dtmvsXmHhPeIeT5H0c9skLcGiOPjQ9Q/s72-w640-h384-c/yoomp.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "*Yoomp!*GX - Esto golpeando *Atari 8-Mordió *homebrew es ahora en vuestro *Amstrad Plus y *GX4000 vía *NBSystems",
+      "description": "*NBSystems Ha oficialmente trajo el moderno *Atari 8-mordió *homebrew clásico *Yoomp! Al *Amstrad *GX4000 y *Amstrad Plus bajo el título *Yoomp!*GX. Originalmente creado por *Marcin \"*Eru\" *Żukowski, *Łukasz \"radiografía\" *Sychowicz, *Bartek \"*BeWu\" *Wąsiel, y *Piotr \"0*xF\" *Fusik—quién *blended ideas del *DOS Tubo de título y el *Atari Salto de juego!—Este *addictive ritmo-*bouncer jugadores de retos para guiar un botando"
+    },
+    {
+      "title_original": "New Xbox 360 hypervisor exploit released with 100% reliability",
+      "description_original": "Developer lander has released a new hypervisor exploit for the Xbox 360 that should work 100% reliably. It abuses a stack buffer overflow in how the console's hypervisor handles encryption keys for IPTV (the internet TV services such as AT&T U-verse that the 360 once supported). Máté Kukri reportedly found the same bug at around the same time, through what lander calls \"completely different (cooler) means\". Lander found it during a hypervisor and kernel recompilation project using OpenAI's...",
+      "url": "https://gbatemp.net/news/new-xbox-360-hypervisor-exploit-released-with-100-reliability.687535/",
+      "date": "2026-12-13T09:58:45+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687535.jpg?v=1797155925",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "Nuevo *Xbox 360 *hypervisor la proeza liberada con 100% fiabilidad",
+      "description": "Desarrollador *lander ha liberado un nuevo *hypervisor proeza para el *Xbox 360 aquello tendría que obrar 100% *reliably. Insulta un *stack *buffer desbordamiento en cómo la consola *hypervisor tonos de encriptación de los mangos para *IPTV (los servicios de televisión del internet como AT&T *U-verso que el 360 una vez apoyado). *Máté *Kukri Según se dice encontrado el mismo bug en alrededor del mismo tiempo, a través de qué *lander las llamadas \"completamente diferentes (más frescos) significa\". *Lander Encontrado él durante un *hypervisor y *kernel *recompilation el proyecto que utiliza *OpenAI es..."
+    },
+    {
+      "title_original": "Atmosphère 1.12.3 released with support for Switch firmware 23.6.0",
+      "description_original": "Atmosphère version 1.12.3 has released - the Switch custom firmware now has basic support for system update 23.6.0. If you have been holding off on updating your console's firmware, this is the release that lets you move to 23.6.0 and keep running CFW. The release also bundles hbloader 2.4.5 and hbmenu 3.6.1. As usual with a new Atmosphère version, make sure you update fusee along with it rather than just copying over the rest of the files. Atmosphère 1.12.3 is available now from the...",
+      "url": "https://gbatemp.net/news/atmosphere-1-12-3-released-with-support-for-switch-firmware-23-6-0.687503/",
+      "date": "2026-12-12T16:39:51+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687503.jpg?v=1797093591",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*Atmosphère 1.12.3 liberado con apoyo para Cambiar *firmware 23.6.0",
+      "description": "*Atmosphère Versión 1.12.3 ha liberado - la costumbre de Cambio *firmware ahora tiene apoyo básico para actualización de sistema 23.6.0. Si has sido aguantando fuera encima actualizando vuestra consola *firmware, esto es la emisión que deja mueves a 23.6.0 y mantener corriendo *CFW. La emisión también fardos *hbloader 2.4.5 y *hbmenu 3.6.1. Tan habitual con un nuevo *Atmosphère versión, marca seguro actualizas *fusee junto con él más que justo copiando sobre el resto de las limas. *Atmosphère 1.12.3 es disponible ahora del..."
+    },
+    {
+      "title_original": "DIG DUG - Namco's 1982 Arcade classic comes to the Amstrad CPC via AI/DVG Games",
+      "description_original": "It's time for an Amstrad CPC feature, as DVG Games has brought Namco’s iconic 1982 arcade classic DIG DUG to the 8-bit home computer. Built directly from the original arcade ROM with the help of AI, this conversion aims to capture everything that made the coin-op original so addictive. You’ll dig tunnels beneath the earth, inflate Pookas and fire-breathing Fygars until they pop, crush baddies",
+      "url": "https://www.indieretronews.com/feeds/7697890022851995563/comments/default",
+      "date": "2026-12-12T13:36:50.528000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYa30DDTt1F1_ALrSlQ_B-1QBvzmBbG-4o39NJH1__06nPqN67odt9Mz5FvCoxyksiqsLgA0ahBw5p4y9QlpTTlWeucpFbX4wV25zn2aHQwnLCagi75_YmxU2SUwGNEnnrcQNURv8hZQuXBeKIgJuve_2tghrURDJ2t32YFDsdvtaHHDGD2LtWp4bfyls/s72-w640-h480-c/Clipboard_12-12-2026_01.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Cava CAVADO - *Namco 1982 Arcada clásica viene al *Amstrad *CPC vía *AI/*DVG Juegos",
+      "description": "Es tiempo para un *Amstrad *CPC característica, tan *DVG los juegos ha traído *Namco icónicos 1982 arcada clásica CAVAR CAVADO al 8-mordió ordenador de casa. Construido directamente de la ROM de arcada original con la ayuda de *AI, estos objetivos de conversión para captar todo aquello hizo la moneda-*op original tan *addictive. Cavarás túneles debajo la tierra, hincha *Pookas y querespirafuego *Fygars hasta que revientan, aplasta *baddies"
+    },
+    {
+      "title_original": "Tutoriel Tutorial: install RetroBat 8.4.1 on Windows and play your first games A beginner walkthrough: install, controller, roms and bios folders, game list and updates with RetroBat 8.4.1. RetroVault Team 16/12/2026 55 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/tutoriel-retrobat-841-installer-windows-ajouter-jeux-manette-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "*Tutoriel Preceptoral: instala *RetroBat 8.4.1 en Ventanas y tocar vuestros primeros juegos Un principiante *walkthrough: instala, controlador, *roms y *bios carpetas, lista de juego y actualizaciones con *RetroBat 8.4.1. *RetroVault Equipo 16/12/2026 55 0",
+      "description": ""
+    },
+    {
+      "title_original": "Émulation Azahar 2128 Alpha 1: bit-perfect 3DS audio and less stutter The first alpha of the 3DS emulator’s 2128 branch arrives on December 15, one day after the 2127.1.… 16/12/2026 49 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/azahar-2128-alpha-1-son-fidele-3ds-shaders-2127-1-1-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "*Émulation *Azahar 2128 Alfa 1: bit-perfecto 3*DS audio y menos tartamudear La primera alfa del 3*DS la 2128 rama del emulador llega encima diciembre 15, un día después del 2127.1.… 16/12/2026 49 0",
+      "description": ""
+    },
+    {
+      "title_original": "Hack & Homebrew PS5 firmware 14.42 lands twelve days after 14.40 Sony is rolling out version 26.08-14.42.00, listing security fixes only. The public jailbreak still… 16/12/2026 65 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/ps5-firmware-1442-correctifs-securite-relapse-1360-decembre-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "Tajo & *Homebrew *PS5 *firmware 14.42 tierras doce días después de que 14.40 *Sony está rodando fuera versión 26.08-14.42.00, listando la seguridad fija sólo. El público *jailbreak quieto… 16/12/2026 65 0",
+      "description": ""
+    },
+    {
+      "title_original": "Hardware Retro THEA1200 is out: the Amiga returns full size with 25 games Retro Games and PLAION REPLAI launched their full-size Amiga 1200 recreation on December 15, with a… 16/12/2026 49 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/thea1200-sortie-mondiale-amiga-25-jeux-whdload-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "Hardware *Retro *THEA1200 es fuera: el *Amiga regresos medida llena con 25 juegos *Retro Juegos y *PLAION *REPLAI lanzados su llenos-medida *Amiga 1200 recreación encima diciembre 15, con un… 16/12/2026 49 0",
+      "description": ""
+    },
+    {
+      "title_original": "Retrogaming Ridge Racer 2 hits consoles and PC this week through Arcade Archives Namco’s 1994 arcade racer arrives on December 17 on PS4, PS5, Xbox and PC, and on December 18 on Sw… 16/12/2026 39 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ridge-racer-2-arcade-archives-switch-ps5-xbox-pc-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming *Ridge *Racer 2 consolas de golpes y PC esta semana a través de Archivos de Arcada *Namco 1994 arcada *racer llega encima diciembre 17 en *PS4, *PS5, *Xbox y PC, y encima diciembre 18 en *Sw… 16/12/2026 36 0",
+      "title": "*Retrogaming *Ridge *Racer 2 consolas de golpes y PC esta semana a través de Archivos de Arcada *Namco 1994 arcada *racer llega encima diciembre 17 en *PS4, *PS5, *Xbox y PC, y encima diciembre 18 en *Sw… 16/12/2026 39 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro Analogue updates the Super Nt and Mega Sg for the first time since 20… Super Nt firmware 5.5 and Mega Sg firmware 5.1, dated December 15, prepare the “+” models and fix s… 16/12/2026 41 0",
+      "title_original": "Hardware Retro Analogue updates the Super Nt and Mega Sg for the first time since 20… Super Nt firmware 5.5 and Mega Sg firmware 5.1, dated December 15, prepare the “+” models and fix s… 16/12/2026 45 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/analogue-super-nt-55-mega-sg-51-firmware-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro el equivalente actualiza el *Super *Nt y *Mega *Sg por primera vez desde entonces 20… *Super *Nt *firmware 5.5 y *Mega *Sg *firmware 5.1, diciembre datado 15, preparar los “+” modelos y fijar *s… 16/12/2026 41 0",
+      "title": "Hardware *Retro el equivalente actualiza el *Super *Nt y *Mega *Sg por primera vez desde entonces 20… *Super *Nt *firmware 5.5 y *Mega *Sg *firmware 5.1, diciembre datado 15, preparar los “+” modelos y fijar *s… 16/12/2026 45 0",
       "description": ""
     },
     {
-      "title_original": "Tutoriel FCEUX 2.8.1 tutorial: play your NES games on PC and unlock RetroAchie… A step-by-step guide to installing FCEUX 2.8.1 (Qt interface) on Windows, loading a ROM from your o… 15/12/2026 56 0",
+      "title_original": "Hack & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 16/12/2026 3,708 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/ps5-relapse-jailbreak-guide-debutant-firmware-700-1360-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "Tajo & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 16/12/2026 3,708 0",
+      "description": ""
+    },
+    {
+      "title_original": "Tutoriel FCEUX 2.8.1 tutorial: play your NES games on PC and unlock RetroAchie… A step-by-step guide to installing FCEUX 2.8.1 (Qt interface) on Windows, loading a ROM from your o… 15/12/2026 59 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-fceux-281-jouer-jeux-nes-pc-retroachievements-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel *FCEUX 2.8.1 preceptoral: juego vuestro *NES juegos encima PC y *unlock *RetroAchie… Un paso-por-guía de paso a instalar *FCEUX 2.8.1 (*Qt interfaz) en Ventanas, cargando una ROM de vuestro *o… 15/12/2026 56 0",
+      "title": "*Tutoriel *FCEUX 2.8.1 preceptoral: juego vuestro *NES juegos encima PC y *unlock *RetroAchie… Un paso-por-guía de paso a instalar *FCEUX 2.8.1 (*Qt interfaz) en Ventanas, cargando una ROM de vuestro *o… 15/12/2026 59 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro Atari Gamestation Go: the handheld ships in the UK and Europe, from £… My Arcade announces the European launch of Atari's Gamestation Go: over 200 games, a 7-inch screen,… 15/12/2026 50 0",
+      "title_original": "Hardware Retro Atari Gamestation Go: the handheld ships in the UK and Europe, from £… My Arcade announces the European launch of Atari's Gamestation Go: over 200 games, a 7-inch screen,… 15/12/2026 52 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/atari-gamestation-go-livraison-royaume-uni-europe-149-179-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *Atari *Gamestation Va: los barcos de mano en el Reino Unido y Europa, de £… Mi Arcada anuncia la lancha europea de *Atari *Gamestation Va: encima 200 juegos, una pantallade7 pulgadas,… 15/12/2026 50 0",
+      "title": "Hardware *Retro *Atari *Gamestation Va: los barcos de mano en el Reino Unido y Europa, de £… Mi Arcada anuncia la lancha europea de *Atari *Gamestation Va: encima 200 juegos, una pantallade7 pulgadas,… 15/12/2026 52 0",
       "description": ""
     }
   ]
