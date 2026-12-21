@@ -1,67 +1,13 @@
 {
-  "updated_at": "2026-12-20T19:00:31.319073+00:00",
+  "updated_at": "2026-12-21T00:01:18.122167+00:00",
   "language": "es",
-  "count": 53,
+  "count": 48,
   "sources_checked": 5,
   "errors": [
-    "RetroRGB: HTTP Error 403: Forbidden"
+    "RetroRGB: HTTP Error 403: Forbidden",
+    "5 noticia(s) omitida(s) porque no se pudieron traducir al español."
   ],
   "news": [
-    {
-      "title_original": "Nintendo eShop Hosting EGG Console Sale, Featuring a Fistful of PC-88 Obscurities",
-      "description_original": "Eggcellent Adventures. The Nintendo eShop is currently holding a sale featuring a selection of titles from the EGG Console collection. For those not inclined, this is the console arm of D4 Enterprise's Project EGG, an effort to publish obscure Japanese home computer releases of yesteryear on modern platforms. The sale, which runs until January 11, features 11 titles from the halcyon days of the MSX and PC-8801, two of Japan's most popular computer platforms through the 1980s and 1990s. All of the titles available are in their native Japanese language, but all feature descriptive English Main Menu and \"How to Play\" pages, so you should be able to get to grips with some of the actioners, at the very least. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/nintendo-eshop-hosting-egg-console-sale-featuring-a-fistful-of-pc-88-obscurities",
-      "date": "2026-12-20T16:00:00+00:00",
-      "image": "https://images.timeextension.com/6f74368b7a427/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Nintendo *eShop *Hosting Venta de Consola del HUEVO, Constando un *Fistful de PC-88 Obscuridades",
-      "description": "*Eggcellent Aventuras. El Nintendo *eShop actualmente está aguantando una venta que consta una selección de títulos de la colección de Consola del HUEVO. Para aquellos no inclinado, esto es el brazo de consola de *D4 el HUEVO de Proyecto de la empresa, un esfuerzo para publicar ordenador de casa japonés oscuro emisiones de *yesteryear en #programa modernas. La venta, el cual corre hasta que enero 11, consta 11 títulos del *halcyon días del *MSX y PC-8801, dos de la mayoría de #programa de ordenador populares de Japón a través del @1980s y @1990s. Todo de los títulos disponibles es en su lengua japonesa nativa, pero todos constan descriptivos Carta Principal inglesa y \"Cómo para Tocar\" páginas, así que tendrías que ser capaz"
-    },
-    {
-      "title_original": "Kickstarter Launching Soon for 'anyway', a Game Boy Cartridge That Will Play Your Music Library",
-      "description_original": "\"Your Music. Your Game Boy.\". Japanese homebrew studio Nanu is currently preparing to launch a crowdfunding campaign for new hardware that allows users to play their music collection through an original Nintendo Game Boy. With the nondescript moniker of ' anyway ' the tool is currently light on details but heavy on ambition. Currently in its prototype stage, anyway will be a Game Boy cart that features its own SD Card slot. From the description on the Kickstarter waiting page , users will be able to transfer their own music to the SD Card, slip the SD Card into the anyway cart, then plug the whole shebang into original Game Boy hardware. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/kickstarter-launching-soon-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
-      "date": "2026-12-20T14:00:00+00:00",
-      "image": "https://images.timeextension.com/198f29fa6f475/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Kickstarter Lanzamiento Pronto para 'en todo caso', un Cartucho de Game Boy Que Tocará Vuestra Biblioteca de Música",
-      "description": "\"Vuestra Música. Vuestro Game Boy.\". Japonés *homebrew estudio *Nanu actualmente está preparando para lanzar un *crowdfunding campaña para hardware nuevo que deja usuarios para tocar su colección de música a través de un Game Boy de Nintendo original. Con el *nondescript *moniker de ' en todo caso ' la herramienta es actualmente ligera en detalles pero pesados encima ambición. Actualmente en su fase de prototipo, en todo caso será un carro de Game Boy que características su propios *SD #hueco de Carta. De la descripción en el *Kickstarter esperando página , los usuarios serán capaces de transferir su música propia al *SD Carta, resbalón el *SD Carta al en todo caso carro, entonces tapón el entero *shebang a hardware de Game Boy original. Leído"
-    },
-    {
-      "title_original": "F1 (AGA) Amiga - An enhanced AGA version of a classic Amiga racing game via AmigaJay",
-      "description_original": "AmigaJay has just released F1 (AGA) Amiga, a major overhaul of the classic Domark racer. While keeping the original game’s iconic steering wheel, gloves, and dashboard artwork intact, this release takes full advantage of the AGA chipset to give the track a vibrant new lease of life. You will immediately notice smoother Copper gradients across the blue skies, richer green grass with graduated",
-      "url": "https://www.indieretronews.com/feeds/2394956789509228463/comments/default",
-      "date": "2026-12-20T12:41:46.054000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjY6aysTgBdUfwkjWQC0BErzGm_6rZ2xTXsNddDEazkrqdas7DdpDjKf_YKOsbxQlisU7BfkyEWyCAJ2Qnl9xmVCk7aBmUhcXp5mAz5vUg_VHkjviqz7wKQMpmDbG_nu9bl_wlav4Ltr6oSczocJkFHr4Y6LKBLQRmXYtB2V2gLDBSRSbPJkK6WgtGMuQY/s72-w640-h230-c/aheee.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "*F1 (*AGA) *Amiga - Un realzado *AGA versión de un clásico *Amiga corriendo juego vía *AmigaJay",
-      "description": "*AmigaJay acaba de liberar *F1 (*AGA) *Amiga, una revisión importante del clásico *Domark *racer. Mientras manteniendo el volante icónico del juego original, guantes, e ilustraciones de salpicadero intactas, esta emisión toma ventaja llena del *AGA *chipset para dar la pista un arrendamiento nuevo vibrante de vida. Inmediatamente notarás gradientes Cobrizos más lisos a través de los cielos azules, hierba verde más rica con graduó"
-    },
-    {
-      "title_original": "SatCast Is a New Sega Saturn Emulator in Early Development for the Dreamcast",
-      "description_original": "The Marriage of the Misunderstood. A homebrew crew has released early footage of a new emulator looking to bring Sega Saturn emulation to the Sega Dreamcast. Satcast , created by \"DerPlayer\" and their friends , is still in its early development stage. DerPlayer has uploaded three videos of the Satcast's demo build in action. The first shows the emulator running Sega Saturn Sample , an unofficial program that tests every element of the 32-bit console's infrastructure and is thus perfect for Saturn homebrew troubleshooting. The second and third videos focus on live gameplay from puzzlers Baku Baku Animal and Bust-A-Move 2 , as well as platformers Clockwork Knight and Mega Man X4 . The gameplay is reasonably stable for the former titles, though Satcast starts to show some severe speed issues with the latter, with Mega Man X4 being particularly troublesome. Still, this is a formative build. ",
-      "url": "https://www.timeextension.com/news/2026/12/satcast-is-a-new-sega-saturn-emulator-in-early-development-for-the-dreamcast",
-      "date": "2026-12-20T12:00:00+00:00",
-      "image": "https://images.timeextension.com/67416c3422130/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*SatCast Es un Nuevo *Sega Emulador de Saturno en Desarrollo Temprano para el *Dreamcast",
-      "description": "El Matrimonio del Entendido mal. Un *homebrew la tripulación ha liberado imágenes tempranas de un emulador nuevo que mira para traer *Sega emulación de Saturno al *Sega *Dreamcast. *Satcast , creado por \"*DerPlayer\" y sus amigos , sigue en su fase de desarrollo temprana. *DerPlayer Ha cargado tres vídeos del *Satcast *demo complexión en acción. Los primeros espectáculos el emulador que corre *Sega Muestra de Saturno , un programa oficioso que pruebas cada elemento del 32-mordió la infraestructura de la consola y es así perfeccionar para Saturno *homebrew *troubleshooting. El segundo y tercer foco de vídeos en vivo *gameplay de *puzzlers *Baku *Baku Animal y Busto-Un-Movimiento 2 , así como *platforme"
-    },
-    {
-      "title_original": "Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port",
-      "description_original": "An unofficial Amiga AGA port of Knights of the Round, developed by sebagiova with AI-assisted coding, is in the works! Bringing Capcom's 1991 arcade brawler to the Amiga 1200. Rewritten in 68020 assembly after studying the coin-op original, this fan conversion lets you step into the boots of Arthur, Lancelot, or Perceval—solo or with a mate—and fight through seven stages toward Garibaldi,",
-      "url": "https://www.indieretronews.com/feeds/3707666655036463977/comments/default",
-      "date": "2026-12-20T11:50:15.921000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixc2Aq-YQax8cJe4prxOsoPxpCK29AQL5T-cIFGQn6NBf2scUxfsnFxgsiEmyqrSH0ErHX8EHzMLVKiQiNibh-rvrhP1ZfWmAWoz9xtQC8yZNPKNRB0jFFz5ZKRxtfyqzLyhs_MFJziK1MbkAtrHOQkN-0a7aRZ5GNrtiGByG6nefb0jSLzrudOBwg8Io/s72-w640-h386-c/ahhh.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "Caballeros de la Ronda - Un juego de Arcada fantástico está cogiendo un oficioso *AI/*sebagiova *Amiga *AGA puerto",
-      "description": "Un oficioso *Amiga *AGA puerto de Caballeros de la Ronda, desarrollado por *sebagiova con *AI-codificación asistida, es en las obras! Trayendo *Capcom 1991 arcada *brawler al *Amiga 1200. Reescrito en 68020 asamblea después de estudiar la moneda-*op original, esta conversión de seguidor deja entras las botas de Arthur, Lanzarote, o Perceval—solo o con un compañero—y pelea a través de siete fases hacia *Garibaldi,"
-    },
     {
       "title_original": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week",
       "description_original": "We also got our very own Worms level this week! Welcome to Retro Recap , a regular feature we run each and every weekend which rounds up all of the best retro gaming news and content from the past week in one place. Read the full article on timeextension.com",
@@ -481,113 +427,113 @@
       "description": "*PPSSPP, el emulador de PSP quecorrelargo por desarrollador *Henrik *Rydgård, ahora ha logrado versión 2.0. Es la emisión más grande en un tiempo largo y añade muchas características nuevas como apropiados *firmware apoyo en vez de confiar en su código propio; la capacidad de chutar a la consola propio *XMB carta, juego *UMD discos de vídeo, la carrera emuló *PS1 juegos la manera un PSP real hace y más. Las notas de emisión listan los cambios importantes: *Firmware la instalación es ahora apoyada y puedes correr el *XMB, incluyendo *UMD vídeo..."
     },
     {
-      "title_original": "Tutoriel Tutorial: install sd2snes+ 3.0.1 on an sd2snes or FXPAK PRO Box art, IPS/BPS patches, menu in 10 languages: install this free alternative firmware step by step, and roll back if needed. RetroVault Team 20/12/2026 20 0",
+      "title_original": "Tutoriel Tutorial: install sd2snes+ 3.0.1 on an sd2snes or FXPAK PRO Box art, IPS/BPS patches, menu in 10 languages: install this free alternative firmware step by step, and roll back if needed. RetroVault Team 20/12/2026 31 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-sd2snes-plus-301-installer-fxpak-pro-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel Preceptoral: instala *sd2snes+ 3.0.1 en un *sd2snes o *FXPAK *PRO arte de Caja, *IPS/*BPS parches, carta en 10 lenguas: instalar esta alternativa libre *firmware paso a paso, y corro atrás si necesitó. *RetroVault Equipo 20/12/2026 20 0",
+      "title": "*Tutoriel Preceptoral: instala *sd2snes+ 3.0.1 en un *sd2snes o *FXPAK *PRO arte de Caja, *IPS/*BPS parches, carta en 10 lenguas: instalar esta alternativa libre *firmware paso a paso, y corro atrás si necesitó. *RetroVault Equipo 20/12/2026 31 0",
       "description": ""
     },
     {
-      "title_original": "Actualités Zelda movie: a Nintendo Direct on December 22 for a first look at its… Nintendo is devoting a Direct to The Legend of Zelda film on Tuesday. A good time to replay Ocarina… 20/12/2026 18 0",
+      "title_original": "Actualités Zelda movie: a Nintendo Direct on December 22 for a first look at its… Nintendo is devoting a Direct to The Legend of Zelda film on Tuesday. A good time to replay Ocarina… 20/12/2026 29 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/zelda-film-nintendo-direct-22-decembre-ocarina-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Actualités Zelda película: un Nintendo Directo encima diciembre 22 para un primer cariz en su… Nintendo está dedicando un Directo a La Leyenda de Zelda filma encima martes. Un tiempo bueno a *replay Ocarina… 20/12/2026 18 0",
+      "title": "*Actualités Zelda película: un Nintendo Directo encima diciembre 22 para un primer cariz en su… Nintendo está dedicando un Directo a La Leyenda de Zelda filma encima martes. Un tiempo bueno a *replay Ocarina… 20/12/2026 29 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro Anbernic RG 47G1: the vertical 4:3 handheld arrives from about $150 On sale December 19: 4.7-inch 120 Hz screen, Snapdragon G1, active cooling and three colours. 20/12/2026 18 0",
+      "title_original": "Hardware Retro Anbernic RG 47G1: the vertical 4:3 handheld arrives from about $150 On sale December 19: 4.7-inch 120 Hz screen, Snapdragon G1, active cooling and three colours. 20/12/2026 30 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/anbernic-rg-47g1-sortie-prix-150-dollars-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *Anbernic RG 47*G1: el vertical 4:3 de mano llega de sobre $150 diciembre A la venta 19: 4.7-pulgada 120 *Hz pantalla, *Snapdragon *G1, enfriamiento activo y tres colores. 20/12/2026 18 0",
+      "title": "Hardware *Retro *Anbernic RG 47*G1: el vertical 4:3 de mano llega de sobre $150 diciembre A la venta 19: 4.7-pulgada 120 *Hz pantalla, *Snapdragon *G1, enfriamiento activo y tres colores. 20/12/2026 30 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew Hyper Valley: a new free shmup for the Master System The developer of Razing Core releases a score-attack shooter for the Master System, with 2 or 5 min… 20/12/2026 18 0",
+      "title_original": "Homebrew Hyper Valley: a new free shmup for the Master System The developer of Razing Core releases a score-attack shooter for the Master System, with 2 or 5 min… 20/12/2026 28 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/hyper-valley-shmup-master-system-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew *Hyper Valle: un nuevo libre *shmup para el Sistema Maestro El desarrollador de *Razing el núcleo libera un marcador-atacar *shooter para el Sistema Maestro, con 2 o 5 *min… 20/12/2026 18 0",
+      "title": "*Homebrew *Hyper Valle: un nuevo libre *shmup para el Sistema Maestro El desarrollador de *Razing el núcleo libera un marcador-atacar *shooter para el Sistema Maestro, con 2 o 5 *min… 20/12/2026 28 0",
       "description": ""
     },
     {
-      "title_original": "Émulation SatCast: a Saturn emulator for Dreamcast shows its first games A homebrew team released a very early demo of a Sega Saturn emulator for Dreamcast. 20/12/2026 19 0",
+      "title_original": "Émulation SatCast: a Saturn emulator for Dreamcast shows its first games A homebrew team released a very early demo of a Sega Saturn emulator for Dreamcast. 20/12/2026 29 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/satcast-emulateur-saturn-dreamcast-demo-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Émulation *SatCast: Un emulador de Saturno para *Dreamcast espectáculos sus primeros juegos Un *homebrew el equipo liberó un muy temprano *demo de un *Sega emulador de Saturno para *Dreamcast. 20/12/2026 19 0",
+      "title": "*Émulation *SatCast: Un emulador de Saturno para *Dreamcast espectáculos sus primeros juegos Un *homebrew el equipo liberó un muy temprano *demo de un *Sega emulador de Saturno para *Dreamcast. 20/12/2026 29 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro ArchGX: open-source firmware that rescues Hyperkin's RetroN GX PC Eng… This open-source firmware adds SuperGrafx, CD games, save states and rewind to the RetroN GX. 20/12/2026 14 0",
+      "title_original": "Hardware Retro ArchGX: open-source firmware that rescues Hyperkin's RetroN GX PC Eng… This open-source firmware adds SuperGrafx, CD games, save states and rewind to the RetroN GX. 20/12/2026 25 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/archgx-firmware-libre-retron-gx-pc-engine-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *ArchGX: abierto-fuente *firmware que rescates *Hyperkin *RetroN *GX PC *Eng… Este abierto-fuente *firmware añade *SuperGrafx, #CD juegos, salvar estados y rebobinado al *RetroN *GX. 20/12/2026 14 0",
+      "title": "Hardware *Retro *ArchGX: abierto-fuente *firmware que rescates *Hyperkin *RetroN *GX PC *Eng… Este abierto-fuente *firmware añade *SuperGrafx, #CD juegos, salvar estados y rebobinado al *RetroN *GX. 20/12/2026 25 0",
       "description": ""
     },
     {
-      "title_original": "Outils Super System Analyzer: a free tool to diagnose a faulty SNES Repair technician Voultar released a diagnostic ROM for SNES and Super Famicom. The V.87 beta is da… 20/12/2026 26 0",
+      "title_original": "Outils Super System Analyzer: a free tool to diagnose a faulty SNES Repair technician Voultar released a diagnostic ROM for SNES and Super Famicom. The V.87 beta is da… 20/12/2026 34 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/super-system-analyzer-diagnostic-snes-v87-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Outils *Super Sistema *Analyzer: una herramienta libre para diagnosticar un *faulty *SNES técnico de Reparación *Voultar liberado una ROM de diagnóstico para *SNES y *Super *Famicom. El V.87 beta es *da… 20/12/2026 26 0",
+      "title": "*Outils *Super Sistema *Analyzer: una herramienta libre para diagnosticar un *faulty *SNES técnico de Reparación *Voultar liberado una ROM de diagnóstico para *SNES y *Super *Famicom. El V.87 beta es *da… 20/12/2026 34 0",
       "description": ""
     },
     {
-      "title_original": "Tutoriel xemu 0.8.141 tutorial: play your Xbox games on PC, what to prepare Beginner guide for xemu 0.8.141 (checked December 20, 2026): required files, download, installation… 20/12/2026 134 0",
+      "title_original": "Tutoriel xemu 0.8.141 tutorial: play your Xbox games on PC, what to prepare Beginner guide for xemu 0.8.141 (checked December 20, 2026): required files, download, installation… 20/12/2026 135 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-xemu-0-8-140-jouer-jeux-xbox-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel *xemu 0.8.141 preceptoral: juego vuestro *Xbox juegos encima PC, qué para preparar guía de Principiante para *xemu 0.8.141 (diciembre comprobado 20, 2026): requirió limas, descarga, instalación… 20/12/2026 134 0",
+      "title": "*Tutoriel *xemu 0.8.141 preceptoral: juego vuestro *Xbox juegos encima PC, qué para preparar guía de Principiante para *xemu 0.8.141 (diciembre comprobado 20, 2026): requirió limas, descarga, instalación… 20/12/2026 135 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro sd2snes+ Link: a roughly $10 Wi-Fi dongle for online play, cloud save… The sd2snes+ project has released Link, a firmware for an ESP32-S3 board that adds Wi-Fi, cloud, Re… 20/12/2026 349 0",
+      "title_original": "Hardware Retro sd2snes+ Link: a roughly $10 Wi-Fi dongle for online play, cloud save… The sd2snes+ project has released Link, a firmware for an ESP32-S3 board that adds Wi-Fi, cloud, Re… 20/12/2026 350 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/sd2snes-link-dongle-wifi-esp32-cloud-retroachievements-snes-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *sd2snes+ Enlace: un aproximadamente $10 Wi-Fi *dongle para juego on-line, la nube salva… El *sd2snes+ el proyecto ha liberado Enlace, un *firmware para un *ESP32-*S3 junta que añade Wi-Fi, nube, *Re… 20/12/2026 349 0",
+      "title": "Hardware *Retro *sd2snes+ Enlace: un aproximadamente $10 Wi-Fi *dongle para juego on-line, la nube salva… El *sd2snes+ el proyecto ha liberado Enlace, un *firmware para un *ESP32-*S3 junta que añade Wi-Fi, nube, *Re… 20/12/2026 350 0",
       "description": ""
     },
     {
-      "title_original": "Tutoriel Tutorial: install RetroBat 8.4.1 on Windows and play your first games A beginner walkthrough: install, controller, roms and bios folders, game list and updates with Retr… 16/12/2026 121 0",
+      "title_original": "Tutoriel Tutorial: install RetroBat 8.4.1 on Windows and play your first games A beginner walkthrough: install, controller, roms and bios folders, game list and updates with Retr… 16/12/2026 123 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-retrobat-841-installer-windows-ajouter-jeux-manette-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel Preceptoral: instala *RetroBat 8.4.1 en Ventanas y tocar vuestros primeros juegos Un principiante *walkthrough: instala, controlador, *roms y *bios carpetas, lista de juego y actualizaciones con *Retr… 16/12/2026 121 0",
+      "title": "*Tutoriel Preceptoral: instala *RetroBat 8.4.1 en Ventanas y tocar vuestros primeros juegos Un principiante *walkthrough: instala, controlador, *roms y *bios carpetas, lista de juego y actualizaciones con *Retr… 16/12/2026 123 0",
       "description": ""
     }
   ]
