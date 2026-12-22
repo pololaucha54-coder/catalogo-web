@@ -1,10 +1,45 @@
 {
-  "updated_at": "2026-12-22T04:44:12.716367+00:00",
+  "updated_at": "2026-12-22T13:09:02.326560+00:00",
   "language": "es",
-  "count": 58,
+  "count": 51,
   "sources_checked": 5,
-  "errors": [],
+  "errors": [
+    "RetroRGB: HTTP Error 403: Forbidden"
+  ],
   "news": [
+    {
+      "title_original": "Nintendo PlayStation SDK and source code discovered in old backups",
+      "description_original": "A swath of development files for the Nintendo PlayStation - the cancelled SNES-era console Nintendo and Sony worked on together have been found on old hard drive backups from Night Trap studio Digital Pictures. The discovery was made by Tyler Hogle, founder of Screaming Villains, who is currently working on remasters of the studio's games. It was announced on Twitter/X by Josh Fairhurst, founder of Limited Run Games. They have since provided a rough list of what files have, including source...",
+      "url": "https://gbatemp.net/news/nintendo-playstation-sdk-and-source-code-discovered-in-old-backups.687834/",
+      "date": "2026-12-22T12:32:13+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687834.jpg?v=1797942734",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "Nintendo *PlayStation *SDK y código de fuente descubierto en copias de seguridad viejas",
+      "description": "Un *swath de limas de desarrollo para el Nintendo *PlayStation - el anulado *SNES-consola de era Nintendo y *Sony obró en junto ha sido encontrado en copias de seguridad de paseo duras viejas de estudio de Trampa de la Noche Cuadros Digitales. El descubrimiento estuvo hecho por Tyler *Hogle, fundador de Chillar Villanos, quién actualmente está obrando en *remasters de los juegos del estudio. Estuvo anunciado encima Twitter/X por Josh *Fairhurst, fundador de Juegos de Carrera Limitada. Desde entonces han proporcionado una lista áspera de qué limas tiene, incluyendo fuente..."
+    },
+    {
+      "title_original": "Feature: Best of 2026 - 'We'll Be The First Human-Led Recomp' - Vibe Coders Outpaced Them, But This Beetle Adventure Racing Fan Isn't Giving Up",
+      "description_original": "\"Good software is going to last\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! One of the most exciting developments in the retro gaming scene over the last few years is the rise of recompilation projects, offering players a new way to experience some of their favourite games on modern PC platforms. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/features/best-of-2026-well-be-the-first-human-led-recomp-vibe-coders-outpaced-them-but-this-beetle-adventure-racing-fan-isnt-giving-up",
+      "date": "2026-12-22T12:00:00+00:00",
+      "image": "https://images.timeextension.com/8a5ef0bb8a6cd/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Característica: Más de 2026 - ' Seremos El Primer Humanos-Dirigidos *Recomp' - *Vibe *Coders *Outpaced Les, Pero Esta Aventura de Escarabajo que Corre el seguidor no está Dando Arriba",
+      "description": "\"El software bueno va a durar\". No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! Uno de los desarrollos más apasionantes en el *retro *gaming escena sobre el últimos pocos años es el aumento de *recompilation proyectos, ofreciendo jugadores una manera nueva de experimentar algunos de sus juegos favoritos en #programa de PC moderno. Leído la prenda llena en timeextension.com"
+    },
+    {
+      "title_original": "A 'Cache of Historically Significant Nintendo PlayStation Files' Has Been Discovered",
+      "description_original": "Discovery will \"advance emulation and research on this platform by several orders of magnitude\". Former Limited Run Games boss Josh Fairhurst has revealed that a \"cache of historically significant Nintendo PlayStation files\" has been unearthed on a hard drive which once belonged to Digital Pictures, the company behind titles such as Night Trap , Ground Zero: Texas and Sewer Shark . The discovery was made by Screaming Villains founder Tyler Hogle, who has been working on remastering Digital Pictures' library for modern systems. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/a-cache-of-historically-significant-nintendo-playstation-files-has-been-discovered",
+      "date": "2026-12-22T10:00:00+00:00",
+      "image": "https://images.timeextension.com/9e4f95d8d3cfb/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Un '*Cache de Históricamente Nintendo Significativo *PlayStation Archiva' Tiene Sido Descubierto",
+      "description": "El descubrimiento adelantará \" emulación y búsqueda en esta #programa por varios órdenes de magnitud\". Juegos de Carrera Limitados anteriores jefe Josh *Fairhurst ha revelado que un \"*cache de históricamente Nintendo significativo *PlayStation las limas\" ha sido desenterradas en un duros conducir cuál una vez pertenecido a Cuadros Digitales, la empresa detrás de títulos como Trampa de Noche , Tierra Cero: Texas y *Sewer Tiburón . El descubrimiento estuvo hecho por Chillar fundador de Villanos Tyler *Hogle, quién ha sido obrando en *remastering Cuadros Digitales' biblioteca para sistemas modernos. Leído la prenda llena en timeextension.com"
+    },
     {
       "title_original": "Donut Dodo - Pixel's Arcade game Donut Dodo looks fantastic on the GX4000/Amstrad CPC Plus!",
       "description_original": "DeadSystem has brought Donut Dodo, the arcade throwback originally from Pixel Games, to the Amstrad GX4000 and Amstrad CPC Plus, where it looks surprisingly good in this latest video provided by Xenomorph. Players step into the shoes of pastry chef Billy Burns after an unhinged bird makes off with his batch, dashing, leaping, and climbing through 1983-style fixed-screen stages to round up the",
@@ -171,17 +206,6 @@
       "description": "También cogíamos nuestros Gusanos muy propios nivelan esta semana! Bienvenido a *Retro *Recap , una característica regular corremos cada cual y cada fin de semana qué rondas arriba todo del mejor *retro *gaming noticioso y contenido de la semana pasada en una coloca. Leído la prenda llena en timeextension.com"
     },
     {
-      "title_original": "SD2SNES+ v3 Firmware Released",
-      "description_original": "Developer Luan Freitas recently released the version 3 firmware for SD2SNES+ – A complete overhaul of the FXPak Pro’s firmware. Lon Seidman just posted a great overview of what it does in the video above and I also took it for a spin in a livestream linked at the bottom of the post. I’ll go […]",
-      "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html",
-      "date": "2026-12-20T04:16:36+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*SD2SNES+ *v3 *Firmware Liberó",
-      "description": "Desarrollador *Luan *Freitas recientemente liberó la versión 3 *firmware para *SD2SNES+ – Una revisión completa del *FXPak *Pro *firmware. *Lon *Seidman Sólo *posted una visión general suma de qué hace en el vídeo encima y también tomé él para un giro en un *livestream enlazado en el fondo del poste. Iré […]"
-    },
-    {
       "title_original": "A PS Vita port of Demon's Souls is in the works",
       "description_original": "The golden age of homebrew ports appears to be showing no signs of slowing down. A few weeks ago we saw PS Vita games running natively on the Switch, but for those of you who are still clutching your PS Vitas, there's some great news for you too. Shown off for the first time three days ago and getting a daily update video since then, developer irxd has teased a PS Vita port of the FromSoft classic Demon's Souls. Naturally this is a port of the PS3 version of the game, as opposed to its...",
       "url": "https://gbatemp.net/news/a-ps-vita-port-of-demons-souls-is-in-the-works.687734/",
@@ -237,17 +261,6 @@
       "description": "Arconte Anual *Archery Hacha-*travaganza, un nuevo *Commodore *Amiga emisión de acción de *Tedzogh, ha llegado en público beta al frente del 31 diciembre *AmiGameJam 9 fecha límite. Puesto en Pueblo de Arconte, el juego trae Nodo posterior para primer torneo anual del poblamiento, este tiempo reculado por un *roster de compañeros cuyo especiales *perks queda para jugadores a *uncover ellos.Los jugadores son arriba contra el reloj"
     },
     {
-      "title_original": "Nichibutsu's 1982 Arcade Release Radical Radial Gets the PS5 Update It Sorely Needs",
-      "description_original": "(Set to Performance Mode). Back when Nichibutsu's coin-op classic Radical Radial was added to the Arcade Archives range, we were all stoked to see it. But it had to be said that it was 2020, and the technology of the time perhaps wasn't quite up to the task. Fortunately, six years later, Hamster has seen fit to give the road-ripper the update we've all been waiting for, and Radical Radial is now available, better than ever, on PS5 and Nintendo Switch 2. Originally released in 1982, Radical Radial is a one-sentence concept turned into an entire video game - the concept being: What if a sentient car tyre had a laser gun? And so, players control the rubbery rebel as it bombs down the highway in high-speed vertically scrolling action, no doubt boosted by the PS5's modern ray-tracing capabilities. Dodge hazards, perform sick jumps, and blast away at waves of enemies - all of which look like J",
-      "url": "https://www.timeextension.com/news/2026/12/nichibutsus-1982-arcade-release-radical-radial-gets-the-ps5-update-it-sorely-needs",
-      "date": "2026-12-19T16:00:00+00:00",
-      "image": "https://images.timeextension.com/e0fe84a29b21d/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Nichibutsu 1982 Emisión de Arcada Radical Radial Coge el *PS5 Actualización Él *Sorely Necesidades",
-      "description": "(Puesto a Modo de Actuación). Atrás cuándo *Nichibutsu moneda-*op clásico Radical Radial estuvo añadido a la gama de Archivos de la Arcada, éramos todos *stoked para verlo. Pero tuvo que ser dicho que era 2020, y la tecnología del tiempo quizás no fue bastante hasta la tarea. Afortunadamente, seis años más tarde, el hámster ha visto apto de dar la carretera-*ripper la actualización hemos todo #ser esperando a, y Radicales Radiales es ahora disponible, mejor que nunca, en *PS5 y Cambio de Nintendo 2. Originalmente liberado en 1982, Radical Radial es un conceptodeuna frases girado a un videojuego entero - el ser de concepto: Qué si un *sentient la rueda automovilística tuvo una pistola de láser? Y tan, control de jugadores"
-    },
-    {
       "title_original": "Sony CEO says PS5 is \"doing very well\", sees no rush for next gen",
       "description_original": "Sony CEO Hiroki Totoki says the PS5 is selling very well and that the company doesn't plan to hurry its next console to market. He made the comments on December 17th in a talk with Mizuho Securities, which Sony then posted as an investor relations video. The talk was in Japanese; so the quotes below are translations by PS Store DB. PS5 is doing very well right now. We have raised prices in the past, but people are still buying it. We have reached 100 million units in total, so engagement...",
       "url": "https://gbatemp.net/news/sony-ceo-says-ps5-is-doing-very-well-sees-no-rush-for-next-gen.687732/",
@@ -259,17 +272,6 @@
       "description": "*Sony *CEO *Hiroki *Totoki Dice el *PS5 está vendiendo muy bien y que la empresa no planea para darse prisa su consola próxima a lonja. Hizo los comentarios encima diciembre 17.º en una charla con *Mizuho Seguridades, el cual *Sony entonces *posted como un vídeo de relaciones del inversor. La charla era en japonés; así que el cita abajo es traducciones por *PS Tienda *DB. *PS5 Está haciendo muy bien ahora mismo. Hemos criado tasa antiguamente, pero las personas todavía están comprándolo. Hemos logrado 100 millones de unidades en totales, así que compromiso..."
     },
     {
-      "title_original": "Super System Analyzer Is a Homebrewed Diagnostic Tool for All Your SNES Hardware Woes",
-      "description_original": "Beta build now available. A tech-headed homebrewer has devised new diagnostic software to isolate problems and errors in Super Nintendo and Super Famicom hardware. The \" SUPER SYSTEM ANALyzer \" is now available to download from the website of its developer, \"Voultar\" Super System Analyzer works in a similar fashion to the classic SNES Burn In Test Cartridge , which was used by Nintendo support in order to analyse faulty SNES hardware sent in by disgruntled customers. Voultar's software runs diagnostic checks on all of the console's components, including its CPU, PPUs and audio chips, in order to identify failing or partially failing components - saving on shotgun repairs. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/super-system-analyzer-is-a-homebrewed-diagnostic-tool-for-all-your-snes-hardware-woes",
-      "date": "2026-12-19T14:00:00+00:00",
-      "image": "https://images.timeextension.com/bbc9f8aa72abc/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Super Sistema *Analyzer Es un *Homebrewed Herramienta de Diagnóstico para Todo Vuestro *SNES Hardware *Woes",
-      "description": "Complexión de beta ahora disponible. Una tecnología-encabezado *homebrewer ha ingeniado software de diagnóstico nuevo para aislar problemas y errores en *Super Nintendo y *Super *Famicom hardware. El \" *SUPER SISTEMA *ANALyzer \" es ahora disponible de descargar del sitio web de su desarrollador, \"*Voultar\" *Super Sistema *Analyzer obras en una moda similar al clásico *SNES Quemadura En Cartucho de Prueba , el cual estuvo utilizado por apoyo de Nintendo para analizar *faulty *SNES el hardware enviado por clientes descontentos. *Voultar controles de diagnóstico de carreras de software encima todo de los componentes de la consola, incluyendo su *CPU, *PPUs y chips de audio, para identificar fallando o parcialmente fallando componente"
-    },
-    {
       "title_original": "New Nintendo patent details AI-based lossless compression",
       "description_original": "Nintendo has filed a new patent that describes a way of compressing game files using a separate, very small neural network for each file. The application, titled \"Lossless Neural Compression with Hardware-Efficient Separable Tensor Transform Networks\" (try saying that 10 times fast) was published in the US on December 17th. It was filed in June 2025 and lists two Paris-based inventors, Alexandre Delattre and Mickaël Corroyer. The filing opens by explaining the problem it's trying to solve...",
       "url": "https://gbatemp.net/news/new-nintendo-patent-details-ai-based-lossless-compression.687731/",
@@ -277,19 +279,8 @@
       "image": "https://gbatemp.net/data/news/lead/687731.jpg?v=1797672784",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Patente de Nintendo nuevo detalla *AI-basado *lossless compresión",
+      "title": "Detalles de patente de Nintendo nuevos *AI-basados *lossless compresión",
       "description": "Nintendo ha archivado una patente nueva que describe una manera de comprimir el juego archiva utilizar un separado, muy pequeño red neuronal para cada lima. La aplicación, titulado \"*Lossless Compresión Neuronal con Hardware-Eficaz *Separable el tensor Transforma Redes\" (prueba decir que 10 tiempo rápido) estuvo publicado en los EE.UU. encima diciembre 17.º. Estuvo archivado en junio 2025 y lista dos París-basó inventores, Alexandre *Delattre y *Mickaël *Corroyer. El archivando abre por explicar el problema está intentando solucionar..."
-    },
-    {
-      "title_original": "Random Game Saturday: Phantom Gear (Mega Drive)",
-      "description_original": "Gear up. While we usually showcase classic titles in our ongoing Random Game Saturday series, today we're looking at a new game for the Sega Genesis/ Mega Drive called Phantom Gear . Developed by Bits Rule Games and published by Mega Cat Studios, Phantom Gear is an action platformer which places you in the role of Josephine, who is blessed with some cool battle armour and funky moves – which is all well and good, as she's expected to stop the evil Ocular Force from destroying the world. Gulp . Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/random-game-saturday-phantom-gear-mega-drive",
-      "date": "2026-12-19T10:00:00+00:00",
-      "image": "https://images.timeextension.com/bb2672badfef0/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Juego aleatorio sábado: *Phantom #Tren (*Mega Paseo)",
-      "description": "#Tren arriba. Mientras normalmente exhibimos títulos clásicos en nuestro Juego Aleatorio actual sábado serie, hoy estamos mirando en un juego nuevo para el *Sega Génesis/ *Mega el paseo llamó *Phantom #Tren . Desarrollado por Juegos de Regla de los Bits y publicados por *Mega Estudios de Gato, *Phantom la #tren es una acción *platformer qué sitios tú en la función de Josephine, quién está bendecido con alguna armadura de batalla fresca y movimientos de funky – cuál es todo bien y bueno, como está esperada para parar el mal Fuerza Ocular de destruir el mundo. *Gulp . Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Contentbomb Wii exploit now works on every System Menu and vWii",
@@ -299,7 +290,7 @@
       "image": "https://gbatemp.net/data/news/lead/687730.jpg?v=1797670819",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*Contentbomb *Wii Proeza ahora obras en cada Carta de Sistema y *vWii",
+      "title": "*Contentbomb *Wii Explota ahora obras en cada Carta de Sistema y *vWii",
       "description": "*Contentbomb, el *Wii proeza que carreras directamente de la pantalla de Gestión del Dato de la Carta de Sistema ha sido *reworked a una emisión sola que apoyos cada *Wii de Carta de Sistema 2.*x A través de 4.3, con el *Wii *U *vWii también incluido. Desarrollador *Layle (*ioncodes) puesto fuera de la primera versión días únicos hace, pero vino como complexión separada para cada versión de carta y necesitó 15 canales delante de vuestro *SD carta. Después de que retroalimentación de *XFlak de *ModMii y *grunt22fox de Nintendo *Homebrew, quién obra en el..."
     },
     {
@@ -432,18 +423,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "El *Playdate de mano coge un corte de precio",
-      "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendido de ahora en adelante también vendrá incluido con un nuevo..."
-    },
-    {
-      "title_original": "ArchGX Open-source firmware for the Hyperkin RetroN GX",
-      "description_original": "ArchGX is an open source, homebrew firmware for Hyperkin’s PC Engine / TurboGrafx-16. After installing, you can still use original HU Cards from both consoles, as well as load games from a USB stick. And you can even run SuperGrafx games, as well as CD games. According to the github, it keeps the console’s own […]",
-      "url": "https://retrorgb.com/archgx-open-source-firmware-for-the-hyperkin-retron-gx.html",
-      "date": "2026-12-17T00:51:24+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*ArchGX Abierto-fuente *firmware para el *Hyperkin *RetroN *GX",
-      "description": "*ArchGX Es un código abierto, *homebrew *firmware para *Hyperkin Motor de PC / *TurboGrafx-16. Después de instalar, todavía puedes utilizar original *HU Cartas de ambas consolas, así como juegos de carga de un palo de USB. Y puedes incluso corrido *SuperGrafx juegos, así como juegos de CD. Según el *github, mantiene la consola propio […]"
+      "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendió de ahora en adelante también vendrá incluido con un nuevo..."
     },
     {
       "title_original": "Lands of Lore AGA - Westwood's incredible PC Dungeon Crawler gets an Amiga release via AI/CFou!",
@@ -457,17 +437,6 @@
       "description": "En paralelo a *Vairn mano-esfuerzo rodado aquello es ser quieto obró encima, veterano *Amiga *coder *CFou!—Sabido para su anterior *AGA puertos de Ojo del *Beholder I & II y Duna II—ha finalmente liberó su puerto de Tierras de Lore, aunque ha girado a inteligencia artificial para ayudar cruzar la línea de llegada en un gol él primero puesto atrás en 2006. Después de pegar una #muro con el juego complejo *EMC2 guiones,"
     },
     {
-      "title_original": "Fightbox R10 Rotary Arcade Stick",
-      "description_original": "Fightbox has just launched two new versions of their R10 USB arcade controller, this time with an LS-30-style rotary stick. These allow you to rotate the arcade stick, while also changing it’s direction, for games like Ikari Warriors, Heavy Barrel, Time Soldiers and more. You can choose from two models: One 6-button version which also […]",
-      "url": "https://retrorgb.com/fightbox-r10-rotary-arcade-stick.html",
-      "date": "2026-12-16T19:40:18+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*Fightbox *R10 Palo de Arcada rotativa",
-      "description": "*Fightbox Ha sólo lanzó dos versiones nuevas de su *R10 controlador de arcada del USB, este tiempo con un *LS-30-moda palo rotativo. Estos te dejáis a *rotate el palo de arcada, mientras también cambiando es dirección , para juegos como *Ikari Guerreros, Barril Pesado, Soldados de Tiempo y más. Puedes escoger de dos modelos: Uno versiónde6 botones qué también […]"
-    },
-    {
       "title_original": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
       "description_original": "Nintendo has announced a Nintendo Direct dedicated to Metroid Ravenous, the new Metroid game exclusive to Switch 2. The Direct will air on January 7th at 6am PT / 9am ET / 2pm GMT and will run for around 15 minutes. Metroid Ravenous is being developed by MercurySteam - the same devs behind the 2021 Metroid Dread. It was announced back in September and so far details have been fairly scarce, though the first trailer appeared to show Samus having to absorb her enemies in some way, with the...",
       "url": "https://gbatemp.net/news/metroid-ravenous-gets-a-15-minute-nintendo-direct-on-january-7th.687634/",
@@ -477,28 +446,6 @@
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "*Metroid Voraz coge un Nintendode15 minutos Directo encima enero 7.º",
       "description": "Nintendo ha anunciado un Nintendo Dirige dedicado a *Metroid Voraz, el nuevo *Metroid juego exclusivo de Cambiar 2. El Directo aireará encima enero 7.º en 6soy *PT / 9soy *ET / 2*pm *GMT y estará en cartelera alrededor 15 minutos. *Metroid Voraz está siendo desarrollado por *MercurySteam - igual *devs detrás del 2021 *Metroid Pavor. Estuvo anunciado atrás en el septiembre y detalles tan lejanos han sido bastante escasos, aunque el primer trailer pareció a espectáculo *Samus teniendo que absorber sus enemigos en alguna manera, con el..."
-    },
-    {
-      "title_original": "Analogue Releases SNt and MSg Firmware Updates",
-      "description_original": "One of the curious parts of the Super Nt and Mega Sg “Plus” announcement was that it seemed like the underlying hardware platform hadn’t seen any radical changes—outside of things like passthrough USB power and wireless controller support. To be clear, I don’t think that’s a bad thing! Both these consoles were very well reviewed […]",
-      "url": "https://retrorgb.com/analogue-updates-snt-msg-firmware.html",
-      "date": "2026-12-15T17:52:10+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "El equivalente Libera *SNt y *MSg *Firmware Actualizaciones",
-      "description": "Uno de las partes curiosas del *Super *Nt y *Mega *Sg “anuncio” de Plus era que parecía como la #programa de hardware subyacente no había visto cualesquier cambios radicales—exteriores de cosas como *passthrough poder de USB y apoyo de controlador inalámbrico. Para ser claro, no creo que es una cosa mala! Ambos estas consolas eran muy bien revisados […]"
-    },
-    {
-      "title_original": "OSSC: Time Base Correction Firmware",
-      "description_original": "Developer Manfredi90 has just released another awesome 2nd firmware for the original OSSC, that adds line-based Time Base Correction (TBC) as an option. Some kind of TBC is required for proper tape transfer (like VHS), so the goal of this firmware is to turn the OSSC into a digitizer, as well as a TBC, to […]",
-      "url": "https://retrorgb.com/ossc-time-base-correction-firmware.html",
-      "date": "2026-12-15T14:32:19+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*OSSC: Corrección de Base del tiempo *Firmware",
-      "description": "Desarrollador *Manfredi90 ha sólo liberó otro *awesome 2.º *firmware para el original *OSSC, aquello añade línea-Corrección de Base de Tiempo basada (*TBC) como una opción. Alguna clase de *TBC está requerido para traslado de cinta apropiada (como *VHS), así que el gol de este *firmware es para girar el *OSSC a un *digitizer, así como un *TBC, a […]"
     },
     {
       "title_original": "Ounce2NX v0.1.5 gets Donkey Kong Bananza running on Switch 1",
@@ -523,124 +470,102 @@
       "description": "*Pokemon La esmeralda es un juegobienquerido por ambas la ROM que corta comunitario y la multitud más tradicional. Está sido torcido cada qué manera, con un bueno *chunk de aquellas variaciones que son compartidos bien en esta página de casa. Los tipos de proyectos tiendo a la portada es el más ambicioso unos. Los que salen de su manera de transformar el juego a algo más enteramente; qué I raramente coge una #casualidad de hacer es cariz en la manera mejor de tocar el básico *Pokemon experiencia de Esmeralda. Esmeralda 3*DS es, como el nombre..."
     },
     {
-      "title_original": "Hekate 6.5.6 and Nyx 1.9.5 released for Switch firmware 23.6.0",
-      "description_original": "@CTCaer has released hekate v6.5.6, the latest version of the Switch bootloader and multi-tool. This new version adds support for Switch system update 23.6.0. Together with Atmosphère 1.12.3, which arrived a day earlier you can now update your console to 23.6.0 and keep booting custom firmware, emuMMC included. This is a compatibility release and nothing more. The changelog lists a single change for hekate and one for emuMMC: hekate v6.5.6 changes - HOS 23.6.0 support emuMMC Changes -...",
-      "url": "https://gbatemp.net/news/hekate-6-5-6-and-nyx-1-9-5-released-for-switch-firmware-23-6-0.687574/",
-      "date": "2026-12-14T14:09:26+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687574.jpg?v=1797257366",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*Hekate 6.5.6 y *Nyx 1.9.5 liberado para Cambiar *firmware 23.6.0",
-      "description": "@*CTCaer Ha liberado *hekate *v6.5.6, la versión más tardía del Cambio *bootloader y *multi-herramienta. Esta versión nueva añade apoyo para actualización de sistema del Cambio 23.6.0. Junto con *Atmosphère 1.12.3, el cual llegó un día más temprano te ahora puede actualizar vuestra consola a 23.6.0 y mantener chutando hecho de encargo *firmware, *emuMMC incluido. Esto es una emisión de compatibilidad y nada más. El *changelog listas un cambio solo para *hekate y uno para *emuMMC: *hekate *v6.5.6 cambios - *HOS 23.6.0 apoyo *emuMMC Cambios -..."
-    },
-    {
-      "title_original": "PSP emulator PPSSPP hits v2.0, adds firmware install and XMB",
-      "description_original": "PPSSPP, the long-running PSP emulator by developer Henrik Rydgård, has now reached version 2.0. It's the biggest release in a long time and adds lots of new features such as proper firmware support instead of relying on its own code; the ability to boot into the console's own XMB menu, play UMD video discs, run emulated PS1 games the way a real PSP does and more. The release notes list the major changes: Firmware installation is now supported and you can run the XMB, including UMD video...",
-      "url": "https://gbatemp.net/news/psp-emulator-ppsspp-hits-v2-0-adds-firmware-install-and-xmb.687537/",
-      "date": "2026-12-13T12:31:01+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687537.jpg?v=1797158029",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Emulador de PSP *PPSSPP golpes *v2.0, añade *firmware instalar y *XMB",
-      "description": "*PPSSPP, el emulador de PSP quecorrelargo por desarrollador *Henrik *Rydgård, ahora ha logrado versión 2.0. Es la emisión más grande en un tiempo largo y añade muchas características nuevas como apropiados *firmware apoyo en vez de confiar en su código propio; la capacidad de chutar a la consola propio *XMB carta, juego *UMD discos de vídeo, la carrera emuló *PS1 juegos la manera un PSP real hace y más. Las notas de emisión listan los cambios importantes: *Firmware la instalación es ahora apoyada y puedes correr el *XMB, incluyendo *UMD vídeo..."
-    },
-    {
-      "title_original": "Retrogaming Toxic Crusaders: the four-player beat 'em up launches April 1, 2027 Retroware sets the date for its Toxic Avenger beat 'em up: PlayStation, PC, Xbox Series and Switch,… 21/12/2026 24 0",
+      "title_original": "Retrogaming Toxic Crusaders: the four-player beat 'em up launches April 1, 2027 Retroware sets the date for its Toxic Avenger beat 'em up: PlayStation, PC, Xbox Series and Switch,… 21/12/2026 25 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/toxic-crusaders-beat-em-up-1er-avril-2027-retroware",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming Cruzados tóxicos: el cuatro-el jugador bate '*em arriba de abril de lanchas 1, 2027 *Retroware conjuntos la cita para su Tóxico *Avenger bate '*em arriba: *PlayStation, PC, *Xbox Serie y Cambio,… 21/12/2026 24 0",
+      "title": "*Retrogaming Cruzados tóxicos: el cuatro-el jugador bate '*em arriba de abril de lanchas 1, 2027 *Retroware conjuntos la cita para su Tóxico *Avenger bate '*em arriba: *PlayStation, PC, *Xbox Serie y Cambio,… 21/12/2026 25 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming Sunsoft Is Back! 3: three Famicom games on March 25, 2027, including … The third Sunsoft collection comes to PS5, PC and Switch with Metafight, Rough World and Battle For… 21/12/2026 29 0",
+      "title_original": "Retrogaming Sunsoft Is Back! 3: three Famicom games on March 25, 2027, including … The third Sunsoft collection comes to PS5, PC and Switch with Metafight, Rough World and Battle For… 21/12/2026 31 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/sunsoft-is-back-3-metafight-rough-world-battle-formula-2027",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming *Sunsoft Está de vuelta! 3: tres *Famicom juegos encima Marcha 25, 2027, incluyendo … El tercer *Sunsoft la colección viene a *PS5, PC y Cambio con *Metafight, Batalla y Mundo Ásperos Para… 21/12/2026 29 0",
+      "title": "*Retrogaming *Sunsoft Está de vuelta! 3: tres *Famicom juegos encima Marcha 25, 2027, incluyendo … El tercer *Sunsoft la colección viene a *PS5, PC y Cambio con *Metafight, Batalla y Mundo Ásperos Para… 21/12/2026 31 0",
       "description": ""
     },
     {
-      "title_original": "Tutoriel PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 21/12/2026 183 0",
+      "title_original": "Tutoriel PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 21/12/2026 191 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-ppsspp-20-lancer-xmb-jouer-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 21/12/2026 183 0",
+      "title": "*Tutoriel *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 21/12/2026 191 0",
       "description": ""
     },
     {
-      "title_original": "Émulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 21/12/2026 605 0",
+      "title_original": "Émulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 21/12/2026 631 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ppsspp-2-0-xmb-firmware-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Émulation *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 21/12/2026 605 0",
+      "title": "*Émulation *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 21/12/2026 631 0",
       "description": ""
     },
     {
-      "title_original": "Retrogaming Mega Man: Dual Override launches April 23, 2027 on PS5, Xbox Series a… Capcom has set the date of the twelfth mainline Mega Man, with a Deluxe Edition costing 10 more and… 21/12/2026 17 0",
+      "title_original": "Retrogaming Mega Man: Dual Override launches April 23, 2027 on PS5, Xbox Series a… Capcom has set the date of the twelfth mainline Mega Man, with a Deluxe Edition costing 10 more and… 21/12/2026 20 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/mega-man-dual-override-23-avril-2027-ps5-xbox-switch-2",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retrogaming *Mega Hombre: Dual *Override abril de lanchas 23, 2027 en *PS5, *Xbox Serie un… *Capcom ha puesto la cita del duodécimo *mainline *Mega Hombre, con un *Deluxe la edición que cuesta 10 más y… 21/12/2026 17 0",
+      "title": "*Retrogaming *Mega Hombre: Dual *Override abril de lanchas 23, 2027 en *PS5, *Xbox Serie un… *Capcom ha puesto la cita del duodécimo *mainline *Mega Hombre, con un *Deluxe la edición que cuesta 10 más y… 21/12/2026 20 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro Retroid Pocket Flip 3: first teaser of the single-screen clamshell Retroid has shown a first image of the Pocket Flip 3, successor to the Pocket Flip 2. Price, date a… 21/12/2026 23 0",
+      "title_original": "Hardware Retro Retroid Pocket Flip 3: first teaser of the single-screen clamshell Retroid has shown a first image of the Pocket Flip 3, successor to the Pocket Flip 2. Price, date a… 21/12/2026 24 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/retroid-pocket-flip-3-premier-teaser-clapet-un-ecran-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *Retroid Dedo de Bolsillo 3: primer bromista del solo-pantalla *clamshell *Retroid ha asomado una primera imagen del Dedo de Bolsillo 3, sucesor al Dedo de Bolsillo 2. Precio, cita un… 21/12/2026 23 0",
+      "title": "Hardware *Retro *Retroid Dedo de Bolsillo 3: primer bromista del solo-pantalla *clamshell *Retroid ha asomado una primera imagen del Dedo de Bolsillo 3, sucesor al Dedo de Bolsillo 2. Precio, cita un… 21/12/2026 24 0",
       "description": ""
     },
     {
-      "title_original": "Tutoriel Tutorial: install sd2snes+ 3.0.1 on an sd2snes or FXPAK PRO Box art, IPS/BPS patches, menu in 10 languages: install this free alternative firmware step by step… 20/12/2026 45 0",
+      "title_original": "Tutoriel Tutorial: install sd2snes+ 3.0.1 on an sd2snes or FXPAK PRO Box art, IPS/BPS patches, menu in 10 languages: install this free alternative firmware step by step… 20/12/2026 53 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-sd2snes-plus-301-installer-fxpak-pro-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Tutoriel Preceptoral: instala *sd2snes+ 3.0.1 en un *sd2snes o *FXPAK *PRO arte de Caja, *IPS/*BPS parches, carta en 10 lenguas: instalar esta alternativa libre *firmware paso a paso… 20/12/2026 45 0",
+      "title": "*Tutoriel Preceptoral: instala *sd2snes+ 3.0.1 en un *sd2snes o *FXPAK *PRO arte de Caja, *IPS/*BPS parches, carta en 10 lenguas: instalar esta alternativa libre *firmware paso a paso… 20/12/2026 53 0",
       "description": ""
     },
     {
-      "title_original": "Actualités Zelda movie: a Nintendo Direct on December 22 for a first look at its… Nintendo is devoting a Direct to The Legend of Zelda film on Tuesday. A good time to replay Ocarina… 20/12/2026 43 0",
+      "title_original": "Actualités Zelda movie: a Nintendo Direct on December 22 for a first look at its… Nintendo is devoting a Direct to The Legend of Zelda film on Tuesday. A good time to replay Ocarina… 20/12/2026 51 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/zelda-film-nintendo-direct-22-decembre-ocarina-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Actualités Zelda película: un Nintendo Directo encima diciembre 22 para un primer cariz en su… Nintendo está dedicando un Directo a La Leyenda de Zelda filma encima martes. Un tiempo bueno a *replay Ocarina… 20/12/2026 43 0",
+      "title": "*Actualités Zelda película: un Nintendo Directo encima diciembre 22 para un primer cariz en su… Nintendo está dedicando un Directo a La Leyenda de Zelda filma encima martes. Un tiempo bueno a *replay Ocarina… 20/12/2026 51 0",
       "description": ""
     },
     {
-      "title_original": "Hardware Retro Anbernic RG 47G1: the vertical 4:3 handheld arrives from about $150 On sale December 19: 4.7-inch 120 Hz screen, Snapdragon G1, active cooling and three colours. 20/12/2026 44 0",
+      "title_original": "Hardware Retro Anbernic RG 47G1: the vertical 4:3 handheld arrives from about $150 On sale December 19: 4.7-inch 120 Hz screen, Snapdragon G1, active cooling and three colours. 20/12/2026 49 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/anbernic-rg-47g1-sortie-prix-150-dollars-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Hardware *Retro *Anbernic RG 47*G1: el vertical 4:3 de mano llega de sobre $150 diciembre A la venta 19: 4.7-pulgada 120 *Hz pantalla, *Snapdragon *G1, enfriamiento activo y tres colores. 20/12/2026 44 0",
+      "title": "Hardware *Retro *Anbernic RG 47*G1: el vertical 4:3 de mano llega de sobre $150 diciembre A la venta 19: 4.7-pulgada 120 *Hz pantalla, *Snapdragon *G1, enfriamiento activo y tres colores. 20/12/2026 49 0",
       "description": ""
     }
   ]
