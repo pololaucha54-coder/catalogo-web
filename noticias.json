@@ -1,11 +1,9 @@
 {
-  "updated_at": "2026-12-23T00:53:01.855647+00:00",
+  "updated_at": "2026-12-23T09:20:25.468773+00:00",
   "language": "es",
-  "count": 51,
+  "count": 58,
   "sources_checked": 5,
-  "errors": [
-    "RetroRGB: HTTP Error 403: Forbidden"
-  ],
+  "errors": [],
   "news": [
     {
       "title_original": "Soulcalibur 2 Plus Mod Brings Guest Stars Link, Spawn, Heihachi and More to Legacy Platforms",
@@ -272,6 +270,17 @@
       "description": "Un oficioso *Amiga *AGA puerto de Caballeros de la Ronda, desarrollado por *sebagiova con *AI-codificación asistida, es en las obras! Trayendo *Capcom 1991 arcada *brawler al *Amiga 1200. Reescrito en 68020 asamblea después de estudiar la moneda-*op original, esta conversión de seguidor deja entras las botas de Arthur, Lanzarote, o Perceval—solo o con un compañero—y pelea a través de siete fases hacia *Garibaldi,"
     },
     {
+      "title_original": "SD2SNES+ v3 Firmware Released",
+      "description_original": "Developer Luan Freitas recently released the version 3 firmware for SD2SNES+ – A complete overhaul of the FXPak Pro’s firmware. Lon Seidman just posted a great overview of what it does in the video above and I also took it for a spin in a livestream linked at the bottom of the post. I’ll go […]",
+      "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html",
+      "date": "2026-12-20T04:16:36+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*SD2SNES+ *v3 *Firmware Liberó",
+      "description": "Desarrollador *Luan *Freitas recientemente liberó la versión 3 *firmware para *SD2SNES+ – Una revisión completa del *FXPak *Pro *firmware. *Lon *Seidman Sólo *posted una visión general suma de qué hace en el vídeo encima y también tomé él para un giro en un *livestream enlazado en el fondo del poste. Iré […]"
+    },
+    {
       "title_original": "A PS Vita port of Demon's Souls is in the works",
       "description_original": "The golden age of homebrew ports appears to be showing no signs of slowing down. A few weeks ago we saw PS Vita games running natively on the Switch, but for those of you who are still clutching your PS Vitas, there's some great news for you too. Shown off for the first time three days ago and getting a daily update video since then, developer irxd has teased a PS Vita port of the FromSoft classic Demon's Souls. Naturally this is a port of the PS3 version of the game, as opposed to its...",
       "url": "https://gbatemp.net/news/a-ps-vita-port-of-demons-souls-is-in-the-works.687734/",
@@ -448,6 +457,28 @@
       "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendido de ahora en adelante también vendrá incluido con un nuevo..."
     },
     {
+      "title_original": "ArchGX Open-source firmware for the Hyperkin RetroN GX",
+      "description_original": "ArchGX is an open source, homebrew firmware for Hyperkin’s PC Engine / TurboGrafx-16. After installing, you can still use original HU Cards from both consoles, as well as load games from a USB stick. And you can even run SuperGrafx games, as well as CD games. According to the github, it keeps the console’s own […]",
+      "url": "https://retrorgb.com/archgx-open-source-firmware-for-the-hyperkin-retron-gx.html",
+      "date": "2026-12-17T00:51:24+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*ArchGX Abierto-fuente *firmware para el *Hyperkin *RetroN *GX",
+      "description": "*ArchGX Es un código abierto, *homebrew *firmware para *Hyperkin Motor de PC / *TurboGrafx-16. Después de instalar, todavía puedes utilizar original *HU Cartas de ambas consolas, así como juegos de carga de un palo de USB. Y puedes incluso corrido *SuperGrafx juegos, así como juegos de CD. Según el *github, mantiene la consola propio […]"
+    },
+    {
+      "title_original": "Fightbox R10 Rotary Arcade Stick",
+      "description_original": "Fightbox has just launched two new versions of their R10 USB arcade controller, this time with an LS-30-style rotary stick. These allow you to rotate the arcade stick, while also changing it’s direction, for games like Ikari Warriors, Heavy Barrel, Time Soldiers and more. You can choose from two models: One 6-button version which also […]",
+      "url": "https://retrorgb.com/fightbox-r10-rotary-arcade-stick.html",
+      "date": "2026-12-16T19:40:18+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*Fightbox *R10 Palo de Arcada rotativa",
+      "description": "*Fightbox Ha sólo lanzó dos versiones nuevas de su *R10 controlador de arcada del USB, este tiempo con un *LS-30-moda palo rotativo. Estos te dejáis a *rotate el palo de arcada, mientras también cambiando es dirección , para juegos como *Ikari Guerreros, Barril Pesado, Soldados de Tiempo y más. Puedes escoger de dos modelos: Uno versiónde6 botones qué también […]"
+    },
+    {
       "title_original": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
       "description_original": "Nintendo has announced a Nintendo Direct dedicated to Metroid Ravenous, the new Metroid game exclusive to Switch 2. The Direct will air on January 7th at 6am PT / 9am ET / 2pm GMT and will run for around 15 minutes. Metroid Ravenous is being developed by MercurySteam - the same devs behind the 2021 Metroid Dread. It was announced back in September and so far details have been fairly scarce, though the first trailer appeared to show Samus having to absorb her enemies in some way, with the...",
       "url": "https://gbatemp.net/news/metroid-ravenous-gets-a-15-minute-nintendo-direct-on-january-7th.687634/",
@@ -457,6 +488,28 @@
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "*Metroid Voraz coge un Nintendode15 minutos Directo encima enero 7.º",
       "description": "Nintendo ha anunciado un Nintendo Dirige dedicado a *Metroid Voraz, el nuevo *Metroid juego exclusivo de Cambiar 2. El Directo aireará encima enero 7.º en 6soy *PT / 9soy *ET / 2*pm *GMT y estará en cartelera alrededor 15 minutos. *Metroid Voraz está siendo desarrollado por *MercurySteam - igual *devs detrás del 2021 *Metroid Pavor. Estuvo anunciado atrás en el septiembre y detalles tan lejanos han sido bastante escasos, aunque el primer trailer pareció a espectáculo *Samus teniendo que absorber sus enemigos en alguna manera, con el..."
+    },
+    {
+      "title_original": "Analogue Releases SNt and MSg Firmware Updates",
+      "description_original": "One of the curious parts of the Super Nt and Mega Sg “Plus” announcement was that it seemed like the underlying hardware platform hadn’t seen any radical changes—outside of things like passthrough USB power and wireless controller support. To be clear, I don’t think that’s a bad thing! Both these consoles were very well reviewed […]",
+      "url": "https://retrorgb.com/analogue-updates-snt-msg-firmware.html",
+      "date": "2026-12-15T17:52:10+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "El equivalente Libera *SNt y *MSg *Firmware Actualizaciones",
+      "description": "Uno de las partes curiosas del *Super *Nt y *Mega *Sg “anuncio” de Plus era que parecía como la #programa de hardware subyacente no había visto cualesquier cambios radicales—exteriores de cosas como *passthrough poder de USB y apoyo de controlador inalámbrico. Para ser claro, no creo que es una cosa mala! Ambos estas consolas eran muy bien revisados […]"
+    },
+    {
+      "title_original": "OSSC: Time Base Correction Firmware",
+      "description_original": "Developer Manfredi90 has just released another awesome 2nd firmware for the original OSSC, that adds line-based Time Base Correction (TBC) as an option. Some kind of TBC is required for proper tape transfer (like VHS), so the goal of this firmware is to turn the OSSC into a digitizer, as well as a TBC, to […]",
+      "url": "https://retrorgb.com/ossc-time-base-correction-firmware.html",
+      "date": "2026-12-15T14:32:19+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "*OSSC: Corrección de Base del tiempo *Firmware",
+      "description": "Desarrollador *Manfredi90 ha sólo liberó otro *awesome 2.º *firmware para el original *OSSC, aquello añade línea-Corrección de Base de Tiempo basada (*TBC) como una opción. Alguna clase de *TBC está requerido para traslado de cinta apropiada (como *VHS), así que el gol de este *firmware es para girar el *OSSC a un *digitizer, así como un *TBC, a […]"
     },
     {
       "title_original": "Ounce2NX v0.1.5 gets Donkey Kong Bananza running on Switch 1",
@@ -481,91 +534,113 @@
       "description": "*Pokemon La esmeralda es un juegobienquerido por ambas la ROM que corta comunitario y la multitud más tradicional. Está sido torcido cada qué manera, con un bueno *chunk de aquellas variaciones que son compartidos bien en esta página de casa. Los tipos de proyectos tiendo a la portada es el más ambicioso unos. Los que salen de su manera de transformar el juego a algo más enteramente; qué I raramente coge una #casualidad de hacer es cariz en la manera mejor de tocar el básico *Pokemon experiencia de Esmeralda. Esmeralda 3*DS es, como el nombre..."
     },
     {
-      "title_original": "Retro gaming Everblue returns as a free diving game you can play in your browser Arika's vice president revives the PS2 series as a free web game with 22 chapters, 381 treasures an… 22/12/2026 80 0",
+      "title_original": "Emulation Ymir: the Sega Saturn emulator born in May 2025 now runs about 94% of the library Launched on May 1, 2025, Ymir is a free and open source Saturn emulator. Here is where it stands today, with version 0.4.3. RetroVault Team 23/12/2026 432 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/everblue-navigateur-gratuit-plongee-arika-ichiro-mihara-2026",
+      "url": "https://retrovault.ch/news/ymir-sega-saturn-emulateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Everblue Regresos como juego de buceo libre puedes tocar en vuestro navegador *Arika el vicepresidente revive el *PS2 serie como juego de web libre con 22 capítulos, 381 tesoros un… 22/12/2026 80 0",
+      "title": "Emulación *Ymir: el *Sega emulador de Saturno nato en mayo 2025 ahora corre aproximadamente 94% de la biblioteca Lanzó encima mayo 1, 2025, *Ymir es un libre y emulador de Saturno del código abierto. Aquí es donde está hoy, con versión 0.4.3. *RetroVault Equipo 23/12/2026 432 0",
       "description": ""
     },
     {
-      "title_original": "Retro Hardware ModRetro Chromatic: save states and rewind arrive in beta The FPGA handheld's beta firmware adds three ways to step back in time, even with real cartridges, … 22/12/2026 44 0",
+      "title_original": "Tutorial Ymir 0.4.3 tutorial: play your Sega Saturn games on PC, step by step BIOS, disc images, controller and settings: a beginner guide to the Ymir Saturn emulator on Windows… 23/12/2026 29 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/modretro-chromatic-beta-sauvegardes-instantanees-rembobinage-2026",
+      "url": "https://retrovault.ch/news/tutoriel-ymir-043-jouer-jeux-sega-saturn-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro Hardware *ModRetro Cromático: salva los estados y el rebobinado llegan en beta El *FPGA de mano beta *firmware añade tres maneras para dar un paso atrás en tiempo, incluso con cartuchos reales, … 22/12/2026 44 0",
+      "title": "Preceptoral *Ymir 0.4.3 preceptoral: juego vuestro *Sega juegos de Saturno encima PC, paso a paso *BIOS, imágenes de disco, controlador y encuadres: una guía de principiante al *Ymir emulador de Saturno en Ventanas… 23/12/2026 29 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Donkey Kong DX: the fan-made Game Boy Color version arrives on Decemb… Almost four years of work to colourise 1994's Donkey Kong. The free patch lands on Christmas Day. 22/12/2026 57 0",
+      "title_original": "Retro gaming RetroBallers: old-school American football, free and right in your br… Four play cards, a pass you aim with the mouse and five game modes: this pixel art game runs withou… 23/12/2026 25 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/donkey-kong-dx-game-boy-color-25-decembre-marc-robledo-2026",
+      "url": "https://retrovault.ch/news/retroballers-football-americain-arcade-navigateur-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming Burro *Kong DX: el seguidor-versión de Color de Game Boy hecha llega en *Decemb… Casi cuatro años de obrar a *colourise 1994 Burro *Kong. Las tierras de parche libres encima Día de Navidad. 22/12/2026 57 0",
+      "title": "*Retro *gaming *RetroBallers: Viejo-fútbol americano escolar, libre y derecho en vuestro *br… Cuatro cartas de juego, un pase apuntas con el ratón y cinco modos de juego: este juego de arte del píxel corre *withou… 23/12/2026 25 0",
       "description": ""
     },
     {
-      "title_original": "Preservation Nintendo PlayStation: an SDK, a BIOS and source code found on old har… Backups from Digital Pictures reportedly hold a full development kit for the console Nintendo and S… 22/12/2026 35 0",
+      "title_original": "Homebrew Spelunky Classic is now playable on Game Boy Advance, for free A fan has rebuilt Derek Yu's original game for the GBA, random caves included, for emulators or rea… 23/12/2026 29 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/nintendo-playstation-sdk-bios-code-source-digital-pictures-2026",
+      "url": "https://retrovault.ch/news/spelunky-classic-portage-game-boy-advance-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Nintendo de preservación *PlayStation: un *SDK, un *BIOS y código de fuente encontrado en viejo *har… Copias de seguridad de los cuadros Digitales según se dice aguantan una caja de desarrollo llena para el Nintendo de consola y *S… 22/12/2026 35 0",
+      "title": "*Homebrew *Spelunky Clásico es ahora *playable encima Avance de Game Boy, para libre Un seguidor ha reconstruido Derek *Yu juego original para el *GBA, las cuevas aleatorias incluidas, para emuladores o *rea… 23/12/2026 29 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Alundra: a \"remaster\" has appeared on Steam with no announced backing… A Steam listing offers a version of The Adventures of Alundra credited to \"Kawasaki Studios\", with … 22/12/2026 75 0",
+      "title_original": "Retro gaming Nekozamurai: the PS1's samurai cat returns on PS5 and Switch 2 Hamster has reissued this 1999 Japanese game by Human. Be aware that the text is still in Japanese … 23/12/2026 24 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/alundra-faux-remaster-steam-kawasaki-studios-2026",
+      "url": "https://retrovault.ch/news/nekozamurai-ps1-human-console-archives-ps5-switch-2-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Alundra: Un \"*remaster\" ha parecido encima Vapor sin anunció recular… Un listado de Vapor ofrece una versión de Las Aventuras de *Alundra abonados a \"*Kawasaki Estudios\", con … 22/12/2026 75 0",
+      "title": "*Retro *gaming *Nekozamurai: El *PS1 *samurai regresos de gato en *PS5 y Cambio 2 Hámster ha reestrenado este 1999 juego japonés por Humano. Ser consciente que el texto sigue en japonés … 23/12/2026 24 0",
       "description": ""
     },
     {
-      "title_original": "News Zelda movie: Nintendo unveils the first trailer The December 22 Nintendo Direct showed the first footage from the film, due in cinemas on April 30,… 22/12/2026 81 0",
+      "title_original": "Retro gaming Soulcalibur 2 Plus finally puts Link, Spawn and Heihachi in one game After almost five years of work, a fan team has released V.1 of its mod for PS2, Xbox and GameCube. 23/12/2026 27 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/zelda-film-nintendo-direct-22-decembre-ocarina-pc-2026",
+      "url": "https://retrovault.ch/news/soulcalibur-2-plus-mod-link-spawn-heihachi-ps2-xbox-gamecube-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Zelda noticiosa película: Nintendo descubre el primer trailer El diciembre 22 Nintendo Dirige asomado las primeras imágenes de la película, previsto en cines encima abril 30,… 22/12/2026 81 0",
+      "title": "*Retro *gaming *Soulcalibur 2 Plus finalmente pone Enlace, Hueva y *Heihachi en un juego Después de que casi cinco años de obra, un equipo de seguidor ha liberado V.1 de su *mod para *PS2, *Xbox y *GameCube. 23/12/2026 27 0",
       "description": ""
     },
     {
-      "title_original": "Hacks & Homebrew Jailbreaking Your PS5 in 2026: The Complete Relapse Exploit Guide (Fi… New tutorial: the Relapse exploit unlocks jailbreak access on every PS5 and PS5 Pro running firmwar… 22/12/2026 3,928 0",
+      "title_original": "Emulation Supermodel: the Sega arcade emulator now runs Ridge Racer and Time Cr… The December 18, 2026 build adds the Namco System 22 and Super System 22 boards, covering 17 arcade… 23/12/2026 29 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/ps5-relapse-jailbreak-guide-debutant-firmware-700-1360-2026",
+      "url": "https://retrovault.ch/news/supermodel-namco-system-22-ridge-racer-time-crisis-emulateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Tajos & *Homebrew *Jailbreaking Vuestro *PS5 en 2026: La Guía de Proeza de Recaída Completa (*Fi… Nuevo preceptoral: la proeza de Recaída *unlocks *jailbreak acceso en cada *PS5 y *PS5 *Pro corriendo *firmwar… 22/12/2026 3,928 0",
+      "title": "Supermodelo de emulación: el *Sega emulador de arcada ahora corre *Ridge *Racer y Cronometrar *Cr… El diciembre 18, 2026 complexión añade el *Namco Sistema 22 y *Super Sistema 22 juntas, cobertura 17 arcada… 23/12/2026 29 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Toxic Crusaders: the four-player beat 'em up launches April 1, 2027 Retroware sets the date for its Toxic Avenger beat 'em up: PlayStation, PC, Xbox Series and Switch,… 21/12/2026 35 0",
+      "title_original": "Tutorial PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 23/12/2026 229 0",
       "description_original": "",
-      "url": "https://retrovault.ch/news/toxic-crusaders-beat-em-up-1er-avril-2027-retroware",
+      "url": "https://retrovault.ch/news/tutoriel-ppsspp-20-lancer-xmb-jouer-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming Cruzados tóxicos: el cuatro-el jugador bate '*em arriba de abril de lanchas 1, 2027 *Retroware conjuntos la cita para su Tóxico *Avenger bate '*em arriba: *PlayStation, PC, *Xbox Serie y Cambio,… 21/12/2026 35 0",
+      "title": "Preceptoral *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 23/12/2026 229 0",
+      "description": ""
+    },
+    {
+      "title_original": "Emulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 23/12/2026 652 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/ppsspp-2-0-xmb-firmware-jeux-ps1-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "Emulación *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 23/12/2026 652 0",
+      "description": ""
+    },
+    {
+      "title_original": "Retro gaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, is… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 23/12/2026 796 0",
+      "description_original": "",
+      "url": "https://retrovault.ch/news/banjo-kazooie-4-quest-for-kurkoins-rom-hack-n64-23-decembre-2026",
+      "date": "",
+      "image": "",
+      "source": "RetroVault",
+      "category": "RETRO / ACTUALIDAD",
+      "title": "*Retro *gaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, es… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 23/12/2026 796 0",
       "description": ""
     }
   ]
