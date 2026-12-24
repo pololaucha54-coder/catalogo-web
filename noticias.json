@@ -1,10 +1,56 @@
 {
-  "updated_at": "2026-12-24T09:37:17.046243+00:00",
+  "updated_at": "2026-12-24T18:02:45.739700+00:00",
   "language": "es",
-  "count": 54,
+  "count": 51,
   "sources_checked": 5,
-  "errors": [],
+  "errors": [
+    "RetroRGB: HTTP Error 403: Forbidden"
+  ],
   "news": [
+    {
+      "title_original": "Have Yourself a Very C64 Christmas with This Festive New Demo from Commodore",
+      "description_original": "Let it Snow. For all of you C64 fans preparing for the festive season, Commodore has released a small, fun gift for you. Now, don't get too excited; it isn't an Impossible Mission sequel or anything like that, but it's still a cute little freebie all the same: The Commodore Christmas Demo 2026 , now available to download right here. Developed by Censor Design, the demo offers a little on-screen festive decoration for your C64/C64U. Kind of like those yuletide fire screensavers, but a helluva lot bluer. According to responses on social media, the demo must be run in PAL mode, as some users have reported crashes when operating in NTSC. So, make sure your settings are correct, and dream of a white, well, pixel-grey, Christmas. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/have-yourself-a-very-c64-christmas-with-this-festive-new-demo-from-commodore",
+      "date": "2026-12-24T13:00:00+00:00",
+      "image": "https://images.timeextension.com/261b1589dd2d6/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Te tiene un Muy *C64 Navidad con Este Festivo Nuevo *Demo de *Commodore",
+      "description": "Dejado lo Nieve. Para todo de ti *C64 abanica preparar para la estación festiva, *Commodore ha liberado un regalopequeño, divertido para ti. Ahora, no coge demasiado entusiasmado; no es una secuela de Misión Imposible o cualquier cosa gustan que, pero es todavía un lindo poco *freebie todo igual: El *Commodore Navidad *Demo 2026 , ahora disponible de descargar aquí mismo. Desarrollado por Censurar Diseño, el *demo ofrece un poco encima-pantalla decoración festiva para vuestro *C64/*C64U. Clase de como aquellos *yuletide fuego *screensavers, pero un *helluva parcela *bluer. Según respuestas en medios de comunicación sociales, el *demo tiene que ser corrido en modo de COLEGA, como algunos usuarios han informado choca cuándo operando en *NTSC. Tan, marca"
+    },
+    {
+      "title_original": "Wizardry VI: Bane of the Cosmic Forge Rerelease Carries a Knapsack of Useful Features",
+      "description_original": "The Pen is, literally, mightier than The Sword. Developer Drecom has revealed more details on its upcoming rerelease of classic '90s dungeon crawler Wizadry VI: Bane of the Cosmic Forge . The new edition, first announced back in September, will benefit from a host of modernised features to ensure that your journey into oblivion is as smooth and painless as possible. The Wizardy VI rerelease adds a bespoke mode, \"First Adventure\", which is designed to help new players get to grips with the ruthless and strategic nature of the classic series. This mode offers on-screen help in the form of tips and guides, and is more explicit about attack hit rate, helping players get to grips with the dice-rolling nature of the game's combat. At the other end of the spectrum, \"Veteran Adventure\" offers an authentic replication of the gameplay (and difficulty) of the Super Famicom original. Read the full a",
+      "url": "https://www.timeextension.com/news/2026/12/wizardry-vi-bane-of-the-cosmic-forge-rerelease-carries-a-knapsack-of-useful-features",
+      "date": "2026-12-24T11:00:00+00:00",
+      "image": "https://images.timeextension.com/93168470d19ec/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "*Wizardry #Vi: *Bane del Cósmico Forja *Rerelease Lleva un *Knapsack de Características Útiles",
+      "description": "El Bolígrafo es, literalmente, más poderoso que La Espada. Desarrollador *Drecom ha revelado más detalles en su *upcoming *rerelease de clásicos '90*s mazmorra *crawler *Wizadry VI: *Bane del Cósmico Forja . La edición nueva, primero anunciado atrás en septiembre, beneficiará de un anfitrión de *modernised características para asegurar que vuestro viaje a *oblivion es tan liso e indoloro como posible. El *Wizardy VI *rerelease añade un modo a medida, \"Primera Aventura\", el cual está diseñado para ayudar los jugadores nuevos cogen a agarradores con la #carácter cruel y estratégica de la serie clásica. Estas ofertas de modo encima-ayuda de pantalla en la forma de puntas y guías, y es más explícito aproximadamente atacar pegado *r"
+    },
+    {
+      "title_original": "Kickstarter Now Live for 'anyway', a Game Boy Cartridge That Will Play Your Music Library",
+      "description_original": "\"Your Music. Your Game Boy.\". Japanese homebrew studio Nanu is currently preparing to launch a crowdfunding campaign for new hardware that allows users to play their music collection through an original Nintendo Game Boy. With the nondescript moniker of ' anyway ' the tool is currently light on details but heavy on ambition. Currently in its prototype stage, anyway will be a Game Boy cart that features its own SD Card slot. From the description on the Kickstarter waiting page , users will be able to transfer their own music to the SD Card, slip the SD Card into the anyway cart, then plug the whole shebang into original Game Boy hardware. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/kickstarter-now-live-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
+      "date": "2026-12-24T10:40:00+00:00",
+      "image": "https://images.timeextension.com/f633e470256e6/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "*Kickstarter Ahora Vivir para 'en todo caso', un Cartucho de Game Boy Que Tocará Vuestra Biblioteca de Música",
+      "description": "\"Vuestra Música. Vuestro Game Boy.\". Japonés *homebrew estudio *Nanu actualmente está preparando para lanzar un *crowdfunding campaña para hardware nuevo que deja usuarios para tocar su colección de música a través de un Game Boy de Nintendo original. Con el *nondescript *moniker de ' en todo caso ' la herramienta es actualmente ligera en detalles pero pesados encima ambición. Actualmente en su fase de prototipo, en todo caso será un carro de Game Boy que características su propios *SD #hueco de Carta. De la descripción en el *Kickstarter esperando página , los usuarios serán capaces de transferir su música propia al *SD Carta, resbalón el *SD Carta al en todo caso carro, entonces tapón el entero *shebang a hardware de Game Boy original. Leído"
+    },
+    {
+      "title_original": "'I Am Absolutely Willing to Work with Sony' - Alundra Slop Remaster Developer Delays the Game Indefinitely",
+      "description_original": "Sybill, are you ok? Are you ok, Sybill? PlayStation fans were left surprised and confused this morning after a remastered edition of the highly celebrated RPG The Adventures of Alundra popped up on Steam, despite there having been no official announcement of a rerelease from publisher Sony or original developer Matrix Software. The confusion (along with any potential excitement) was short-lived, however, once Alundra fans took a second look at the store listing , which teases what appears to be a vibe-coded, Gen-AI upscaled iteration of the acclaimed 1997 sword-swinger, complete with waxy visuals, overlapping sprites, and melted character portraits. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/i-am-absolutely-willing-to-work-with-sony-alundra-slop-remaster-developer-delays-the-game-indefinitely",
+      "date": "2026-12-24T10:00:00+00:00",
+      "image": "https://images.timeextension.com/61396aa9d7657/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "'Soy Absolutamente Dispuesto de Obrar con *Sony' - *Alundra *Slop *Remaster el desarrollador Retrasa el Juego Indefinidamente",
+      "description": "*Sybill, eres vale? Eres vale, *Sybill? *PlayStation Los seguidores quedaron sorprendidos y confundió esta mañana después de un *remastered edición del altamente celebrado *RPG Las Aventuras de *Alundra reventó arriba encima Vapor, a pesar de habiendo habido no anuncio oficial de un *rerelease de editor *Sony o desarrollador original Software Matricial. La confusión (junto con cualquier emoción potencial) era corto-vivido, aun así, una vez *Alundra los seguidores tomaron un segundo cariz en el listado de tienda , el cual *teases qué parece para ser un *vibe-*coded, *Gen-*AI *upscaled iteración del aclamado 1997 espada-*swinger, completo con *waxy *visuals, *overlapping *sprites, y carácter fundido *por"
+    },
     {
       "title_original": "Ghouls 'n Ghosts - Modern Vintage Gamer releases a much improved Amiga OCS port of an Arcade classic!",
       "description_original": "Modern Vintage Gamer has rolled out a native Commodore Amiga port of the Mega Drive/Genesis version of Ghouls 'n Ghosts, aiming to give the arcade classic a far stronger showing on the machine than players are used to. Across all three editions—backed by PAL and NTSC support plus a choice between the Genesis score and Tim Follin's soundtrack—the five-stage runs from graveyard to castle stays",
@@ -13,8 +59,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhotLEpSMhLMG399CQko02Szjx5N1QRqPFQg1ZvI0jV3lQRhqGwhWGfdC9R5aFDtzkmh_RNceL5cdlRMf0WP0NS-dQuGlc8g4sSrjisVkmUj47O-Q9rznXP9f5gDDYSPmFmaaRQ2FH-DCkjVUg9CSfhIkSh6hGWXWHwc2xtSklb6h5pU5WRWKil_jVJid4/s72-w518-h640-c/ghouls.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "*Ghouls '*n Fantasmas - Vendimia Moderna *Gamer emisiones un mucho mejorados *Amiga *OCS puerto de una Arcada clásica!",
-      "description": "Vendimia moderna *Gamer ha rodado fuera de un nativo *Commodore *Amiga puerto del *Mega versión/de Génesis del Paseo de *Ghouls '*n Fantasmas, apuntando para dar la arcada clásica un lejano más fuerte asomando en la máquina que los jugadores suelen. A través de todo tres ediciones—recularon por COLEGA y *NTSC apoyo más una elección entre el marcador de Génesis y Tim *Follin banda sonora—las carrerasdecinco fases de *graveyard a estancias de castillo"
+      "title": "*Ghouls '*n Fantasmas - Vendimia Moderna *Gamer libera un mucho mejorado *Amiga *OCS puerto de una Arcada clásica!",
+      "description": "Vendimia moderna *Gamer ha rodado fuera de un indígena *Commodore *Amiga puerto del *Mega versión/de Génesis del Paseo de *Ghouls '*n Fantasmas, apuntando para dar la arcada clásica un lejano más fuerte asomando en la máquina que los jugadores suelen. A través de todo tres ediciones—recularon por COLEGA y *NTSC apoyo más una elección entre el marcador de Génesis y Tim *Follin banda sonora—las carrerasdecinco fases de *graveyard a estancias de castillo"
     },
     {
       "title_original": "Best of 2026: The Making of Sega's Cyber Razor Cut - 'I Spent the Entire Shoot Expecting It to Explode'",
@@ -69,7 +115,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "*Aircorgi - Un *Fort el apocalipsis cumple *Airwolf clase de juego para el *Amiga, *Atari 8-mordió y *C64 por *AI/*CorgiMind",
-      "description": "*Aircorgi: El rescate de Caverna del tanque, una emisión nueva de *CorgiMind para el *Amiga *AGA, *Atari 8-mordió, y *Commodore 64, *mashes lo arriba con *Fort Apocalipsis y *Airwolf con un *corgi en el *cockpit. Nato fuera de carreras de cueva de niñez cariñosas—y el impulso de persistir para abalanzar un *joystick en la #muro—el proyecto llega aproximadamente 40 años tarde para resolver unos cuantos marcadores viejos. Vuelas un helicóptero con un escaño de sobra solo como Tanque"
+      "description": "*Aircorgi: El rescate de Caverna del tanque, una emisión nueva de *CorgiMind para el *Amiga *AGA, *Atari 8-mordió, y *Commodore 64, *mashes él arriba con *Fort Apocalipsis y *Airwolf con un *corgi en el *cockpit. Nato fuera de carreras de cueva de niñez cariñosas—y el impulso de persistir para abalanzar un *joystick en la #muro—el proyecto llega aproximadamente 40 años tarde para resolver unos cuantos marcadores viejos. Vuelas un helicóptero con un escaño de sobra solo como Tanque"
     },
     {
       "title_original": "GamesCare Demos 'Pulse Edition' of Earthion, the Sega Mega Drive Cart Featuring Flashing LED Lights",
@@ -102,7 +148,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "21 Años Más tarde, Finalmente Puedes Tocar el *Sega *Classics Colección en *Gizmondo",
-      "description": "Mejor tarde entonces nunca, supongo? Atrás cuándo el *Gizmondo era todavía una preocupación, había bastante un poco de emoción cuándo *Sega anunció dejaba su apoyo al enfermo-*fated de mano vía una selección de clásico *Mega juegos de Paseo. Como informado por *Eurogamer completamente atrás en 2005, *Gizmondo Tigre de fabricante *Telematics firmado una letra de *intent con Cartucho de Medios de comunicación Digitales *Ltd (DMC) \"para producir una recopilación de clásico *SEGA juegos para el de mano.\" Leído la prenda llena en timeextension.com"
+      "description": "Mejor tarde entonces nunca, supongo? Atrás cuándo el *Gizmondo era todavía una preocupación, había bastante un poco de emoción cuándo *Sega anunció dejaba su apoyo al enfermo-*fated de mano vía una selección de clásico *Mega juegos de Paseo. Como informado por *Eurogamer completamente atrás en 2005, *Gizmondo Tigre de fabricante *Telematics firmó una letra de *intent con Cartucho de Medios de comunicación Digitales *Ltd (DMC) \"para producir una recopilación de clásico *SEGA juegos para el de mano.\" Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Soulcalibur 2 Plus Mod Brings Guest Stars Link, Spawn, Heihachi and More to Legacy Platforms",
@@ -112,7 +158,7 @@
       "image": "https://images.timeextension.com/84e74d3abea80/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Soulcalibur 2 Más *Mod Trae Enlace de Estrellas del Huésped, Hueva, *Heihachi y Más a #Programa de Legado",
+      "title": "*Soulcalibur 2 Plus *Mod Trae Enlace de Estrellas del Huésped, Hueva, *Heihachi y Más a #Programa de Legado",
       "description": "Amy & *Tira atrás en La Fase de Historia. Después de que casi cinco años de trabajo duro, un *mod el equipo ha liberado su seguidor-tajo de *Namco quechocaacero 2002 luchador *Soulcalibur II . Titulado *Soulcalibur 2 Plus V.1 , el proyecto compila las estrellas de huésped de la secuela, cada cual del cual era exclusivo a una #programa concreta en lanzador, a un juego, mientras también añadiendo otros extras divertidos. Cuando primero liberado, *Soulcalibur II ofreció una estrella de huésped a medida para cada de sus #programa claves. *PlayStation 2 cogía el cabello cornudo de *Tekken patriarca *Heihachi; *Xbox los usuarios recibieron Todd *McFarlane *hellbound *avenger, Hueva; mientras Nintendo *GameCube los dueños eran *famously tratados a La Pata"
     },
     {
@@ -134,7 +180,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcdVZFO32qH_52DAxPx6KqxyY8JE6_RRFrijOX2pxYQov4DO1txnt_J31IQsAZ-EWVTNxdqESXqkHxgwssDV4dQZvhyyvvfpb8MkrKpOEub6IqXKcnr13AF65-FBIR8um4FEAitF6IGxm_WxF4fr14YqTZ5gNlyAYgO1wyaAExo7pTanR36-Xn6v0-Ohg/s72-w640-h478-c/alexxx.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Alex *Kidd *GX en un Milagro *AI Mundial *GX – Un *AI la conversión que trae el SMS clásico encima al *Amstrad *GX4000! [Actualización]",
+      "title": "Alex *Kidd *GX en un Milagro *AI Mundo *GX – Un *AI la conversión que trae el SMS clásico encima al *Amstrad *GX4000! [Actualización]",
       "description": "*Overange Ha chispeado bastante un revuelo en el *Amstrad escena por traer *SEGA Alex clásico *Kidd en Mundo de Milagro al 64*K *CPC464 Plus y *Amstrad *GX4000 bajo el título Alex *Kidd *GX. Qué empezó hace algunos meses como experimento sencillo para ver qué duro lo sería para convertir un título de Sistema Maestro ha deprisa *snowballed a un lleno-soplado portuario constando todo 17 niveles originales. Construido arriba del Sónico"
     },
     {
@@ -146,7 +192,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "La Leyenda de Zelda película coge su primer trailer y el molde reveló",
-      "description": "Nintendo ha liberado el primer trailer para el vivo-acción La Leyenda de Zelda película, asomado hoy durante un Nintendo dedicado Directo. Nos doy un cariz apropiado en Benjamin Evan *Ainsworth tan Enlace y Bo *Bragason como Zelda. Nintendo también ha confirmado quién está tocando *Ganondorf así como unas cuantas otras funciones. La película también estrellas: *Uli *Latukefu como *Ganondorf *Dichen *Lachman como *Impa Sam *Neill tan Rey *Rhoam Simon *Helberg tan *Beedle Naturalmente, Sam *Neill pasado en julio en la edad de 78 pero tiene..."
+      "description": "Nintendo ha liberado el primer trailer para el vivo-acción La Leyenda de Zelda película, asomado hoy durante un Nintendo dedicado Directo. Nos doy un cariz apropiado en Benjamin Evan *Ainsworth tan Enlace y Bo *Bragason como Zelda. Nintendo también ha confirmado quién está tocando *Ganondorf así como unas cuantas otras funciones. La película también estrellas: *Uli *Latukefu tan *Ganondorf *Dichen *Lachman tan *Impa Sam *Neill tan Rey *Rhoam Simon *Helberg tan *Beedle Naturalmente, Sam *Neill pasado en julio en la edad de 78 pero tiene..."
     },
     {
       "title_original": "Xenon 2 Megablast - Manic retro shoot 'em up gets a 50fps Amiga AGA patch via sviru",
@@ -179,7 +225,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "*PS5 *firmware 14.23 *jailbreak \"*ElNino\" liberado por *BreadJS",
-      "description": "Un nuevo *jailbreak para *PS5 *firmware 14.22 y 14.23 ha sido liberado. Llamado *ElNino y proviniendo desarrolladores *BreadJS y Ascender y él sencillamente carreras vía el navegador de web propia de la consola. *BreadJS Lo anunció encima X esta mañana como un presente de Navidad temprano y el código es ya arriba en *GitHub. La proeza de Recaída más temprana cubre *firmware 7.00 a 13.60. *ElNino apoyo para 14.00, 14.10 y 14.20 está listado como \"venidero muy pronto\" y las versiones soportadas están cambiando por la hora. Desafortunadamente *Sony es..."
+      "description": "Un nuevo *jailbreak para *PS5 *firmware 14.22 y 14.23 ha sido liberado. Llamado *ElNino y proviniendo desarrolladores *BreadJS y Ascender y él sencillamente carreras vía el navegador de web propia de la consola. *BreadJS Lo anunció encima X esta mañana como un presente de Navidad temprano y el código es ya arriba en *GitHub. Las portadas de proeza de Recaída más tempranas *firmware 7.00 a 13.60. *ElNino apoyo para 14.00, 14.10 y 14.20 está listado como \"venidero muy pronto\" y las versiones soportadas están cambiando por la hora. Desafortunadamente *Sony es..."
     },
     {
       "title_original": "Nintendo PlayStation SDK and source code discovered in old backups",
@@ -193,28 +239,6 @@
       "description": "Un *swath de limas de desarrollo para el Nintendo *PlayStation - el anulado *SNES-consola de era Nintendo y *Sony obrado en junto ha sido encontrado en copias de seguridad de paseo duras viejas de estudio de Trampa de la Noche Cuadros Digitales. El descubrimiento estuvo hecho por Tyler *Hogle, fundador de Chillar Villanos, quién actualmente está obrando en *remasters de los juegos del estudio. Estuvo anunciado encima Twitter/X por Josh *Fairhurst, fundador de Juegos de Carrera Limitada. Desde entonces han proporcionado una lista áspera de qué limas tiene, incluyendo fuente..."
     },
     {
-      "title_original": "Feature: Best of 2026 - 'We'll Be The First Human-Led Recomp' - Vibe Coders Outpaced Them, But This Beetle Adventure Racing Fan Isn't Giving Up",
-      "description_original": "\"Good software is going to last\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! One of the most exciting developments in the retro gaming scene over the last few years is the rise of recompilation projects, offering players a new way to experience some of their favourite games on modern PC platforms. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/features/best-of-2026-well-be-the-first-human-led-recomp-vibe-coders-outpaced-them-but-this-beetle-adventure-racing-fan-isnt-giving-up",
-      "date": "2026-12-22T12:00:00+00:00",
-      "image": "https://images.timeextension.com/8a5ef0bb8a6cd/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Característica: Más de 2026 - ' Seremos El Primer Humanos-Dirigidos *Recomp' - *Vibe *Coders *Outpaced Les, Pero Esta Aventura de Escarabajo que Corre el seguidor no está Dando Arriba",
-      "description": "\"El software bueno va a durar\". No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! Uno de los desarrollos más apasionantes en el *retro *gaming escena sobre el últimos pocos años es el aumento de *recompilation proyectos, ofreciendo jugadores una manera nueva de experimentar algunos de sus juegos favoritos en #programa de PC moderno. Leído la prenda llena en timeextension.com"
-    },
-    {
-      "title_original": "A 'Cache of Historically Significant Nintendo PlayStation Files' Has Been Discovered",
-      "description_original": "Discovery will \"advance emulation and research on this platform by several orders of magnitude\". Former Limited Run Games boss Josh Fairhurst has revealed that a \"cache of historically significant Nintendo PlayStation files\" has been unearthed on a hard drive which once belonged to Digital Pictures, the company behind titles such as Night Trap , Ground Zero: Texas and Sewer Shark . The discovery was made by Screaming Villains founder Tyler Hogle, who has been working on remastering Digital Pictures' library for modern systems. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/a-cache-of-historically-significant-nintendo-playstation-files-has-been-discovered",
-      "date": "2026-12-22T10:00:00+00:00",
-      "image": "https://images.timeextension.com/9e4f95d8d3cfb/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Un '*Cache de Históricamente Nintendo Significativo *PlayStation Limas' Tiene Sido Descubierto",
-      "description": "El descubrimiento adelantará \" emulación y búsqueda en esta #programa por varios órdenes de magnitud\". Juegos de Carrera Limitados anteriores jefe Josh *Fairhurst ha revelado que un \"*cache de históricamente Nintendo significativo *PlayStation las limas\" ha sido desenterradas en un duros conducir cuál una vez pertenecido a Cuadros Digitales, la empresa detrás de títulos como Trampa de Noche , Tierra Cero: Texas y *Sewer Tiburón . El descubrimiento estuvo hecho por Chillar fundador de Villanos Tyler *Hogle, quién ha sido obrando en *remastering Cuadros Digitales' biblioteca para sistemas modernos. Leído la prenda llena en timeextension.com"
-    },
-    {
       "title_original": "Donut Dodo - Pixel's Arcade game Donut Dodo looks fantastic on the GX4000/Amstrad CPC Plus!",
       "description_original": "DeadSystem has brought Donut Dodo, the arcade throwback originally from Pixel Games, to the Amstrad GX4000 and Amstrad CPC Plus, where it looks surprisingly good in this latest video provided by Xenomorph. Players step into the shoes of pastry chef Billy Burns after an unhinged bird makes off with his batch, dashing, leaping, and climbing through 1983-style fixed-screen stages to round up the",
       "url": "https://www.indieretronews.com/feeds/9188620561194534293/comments/default",
@@ -222,7 +246,7 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNbdjsGT9fdLmiHDo1zwsHKown74EMvWr0TaLrYEVzjn6XkAt3aMZMe65v-BIvW45jEwoNt36ktMdL7gW85jpGIBU05m95eWCGYsmDSgBA3ijriPS4TFHs0XurDNagY_vJObwGpHlXrej0XbOk4VuKXNJSxjprZ_56RdUASXbkridnk_-G9YVFw6XNa18/s72-w640-h480-c/donut.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Donut *Dodo - el donut de juego de la Arcada del píxel *Dodo los carices fantásticos en el *GX4000/*Amstrad *CPC Plus!",
+      "title": "Donut *Dodo - el donut de juego de la Arcada del píxel *Dodo mira fantástico en el *GX4000/*Amstrad *CPC Plus!",
       "description": "*DeadSystem Ha traído Donut *Dodo, la arcada *throwback originalmente de Juegos de Píxel, al *Amstrad *GX4000 y *Amstrad *CPC Plus, donde mira sorprendentemente bien en este vídeo más tardío proporcionado por *Xenomorph. Los jugadores entran los zapatos de *pastry *chef Billy Quemaduras después de un *unhinged marcas de pájaro fuera con su lote, *dashing, saltando, y subiendo a través de 1983-moda fasesdepantalla fija a ronda arriba del"
     },
     {
@@ -270,17 +294,6 @@
       "description": "Festivo *gaming la morriña está haciendo un regreso benéfico esta estación de vacaciones con la emisión del *Multi-*Moley *Xmas fardo. Originalmente dado fuera en un Vuestro *Sinclair cinta de portada atrás en diciembre 1987, el clásico estacional *platformer ha sido redondeado arriba a un masivo *retro caja de selección. Junto al original, puedes bucear a puertos para el Espectro Luego, *Atari 8-mordió, *Atari Jaguar, *Atari Lince,"
     },
     {
-      "title_original": "Gallery: Nubeo's Latest Atari Collab Celebrates 45 Years of Centipede",
-      "description_original": "Limited to 500 units. Watchmaker Nubeo sure loves a good video game-related collaboration, and its latest marks 45 years of the Atari hit Centipede . Released in arcades all the way back in 1981, Centipede was designed by Ed Logg and Dona Bailey and has become one of Atari's most famous coin-op hits. It earned praise for tight, addictive gameplay and became one of the first arcade titles to attract a female audience. Since 1981, it has been ported to numerous systems and has seen multiple sequels and updates. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/gallery-nubeos-latest-atari-collab-celebrates-45-years-of-centipede",
-      "date": "2026-12-21T15:00:00+00:00",
-      "image": "https://images.timeextension.com/82e0a60f179c2/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Galería: *Nubeo más Tardío *Atari *Collab Celebra 45 Años de *Centipede",
-      "description": "Limitado a 500 unidades. Relojero *Nubeo seguro quiere un videojuego bueno-colaboración narrada, y sus marcas más tardías 45 años del *Atari golpe *Centipede . Liberado en arcadas completamente atrás en 1981, *Centipede estuvo diseñado por *Ed *Logg y Dona Bailey y ha acaecido uno de *Atari la mayoría de moneda famosa-*op golpes. Ganó elogio para estanco, *addictive *gameplay y acaecía uno de los primeros títulos de arcada para atraer una audiencia hembra. Desde entonces 1981, ha sido *ported a sistemas numerosos y ha visto actualizaciones y secuelas múltiples. Leído la prenda llena en timeextension.com"
-    },
-    {
       "title_original": "F1 (AGA) Amiga - An enhanced AGA version of a classic Amiga racing game via AmigaJay",
       "description_original": "AmigaJay has just released F1 (AGA) Amiga, a major overhaul of the classic Domark racer. While keeping the original game’s iconic steering wheel, gloves, and dashboard artwork intact, this release takes full advantage of the AGA chipset to give the track a vibrant new lease of life. You will immediately notice smoother Copper gradients across the blue skies, richer green grass with graduated",
       "url": "https://www.indieretronews.com/feeds/2394956789509228463/comments/default",
@@ -289,7 +302,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "*F1 (*AGA) *Amiga - Un realzado *AGA versión de un clásico *Amiga corriendo juego vía *AmigaJay",
-      "description": "*AmigaJay Ha sólo liberó *F1 (*AGA) *Amiga, una revisión importante del clásico *Domark *racer. Mientras manteniendo el volante icónico del juego original, guantes, e ilustraciones de salpicadero intactas, esta emisión toma ventaja llena del *AGA *chipset para dar la pista un arrendamiento nuevo vibrante de vida. Inmediatamente notarás gradientes Cobrizos más lisos a través de los cielos azules, hierba verde más rica con graduó"
+      "description": "*AmigaJay acaba de liberar *F1 (*AGA) *Amiga, una revisión importante del clásico *Domark *racer. Mientras manteniendo el volante icónico del juego original, guantes, e ilustraciones de salpicadero intactas, esta emisión toma ventaja llena del *AGA *chipset para dar la pista un arrendamiento nuevo vibrante de vida. Inmediatamente notarás gradientes Cobrizos más lisos a través de los cielos azules, hierba verde más rica con graduó"
     },
     {
       "title_original": "Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port",
@@ -303,17 +316,6 @@
       "description": "Un oficioso *Amiga *AGA puerto de Caballeros de la Ronda, desarrollado por *sebagiova con *AI-codificación asistida, es en las obras! Trayendo *Capcom 1991 arcada *brawler al *Amiga 1200. Reescrito en 68020 asamblea después de estudiar la moneda-*op original, esta conversión de seguidor deja entras las botas de Arthur, Lanzarote, o Perceval—solo o con un compañero—y pelea a través de siete fases hacia *Garibaldi,"
     },
     {
-      "title_original": "SD2SNES+ v3 Firmware Released",
-      "description_original": "Developer Luan Freitas recently released the version 3 firmware for SD2SNES+ – A complete overhaul of the FXPak Pro’s firmware. Lon Seidman just posted a great overview of what it does in the video above and I also took it for a spin in a livestream linked at the bottom of the post. I’ll go […]",
-      "url": "https://retrorgb.com/sd2snes-v3-firmware-released.html",
-      "date": "2026-12-20T04:16:36+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*SD2SNES+ *v3 *Firmware Liberó",
-      "description": "Desarrollador *Luan *Freitas recientemente liberó la versión 3 *firmware para *SD2SNES+ – Una revisión completa del *FXPak *Pro *firmware. *Lon *Seidman Sólo *posted una visión general suma de qué hace en el vídeo encima y también tomé él para un giro en un *livestream enlazado en el fondo del poste. Iré […]"
-    },
-    {
       "title_original": "A PS Vita port of Demon's Souls is in the works",
       "description_original": "The golden age of homebrew ports appears to be showing no signs of slowing down. A few weeks ago we saw PS Vita games running natively on the Switch, but for those of you who are still clutching your PS Vitas, there's some great news for you too. Shown off for the first time three days ago and getting a daily update video since then, developer irxd has teased a PS Vita port of the FromSoft classic Demon's Souls. Naturally this is a port of the PS3 version of the game, as opposed to its...",
       "url": "https://gbatemp.net/news/a-ps-vita-port-of-demons-souls-is-in-the-works.687734/",
@@ -322,7 +324,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Un *PS Vita puerto de las almas del demonio es en las obras",
-      "description": "La época dorada de *homebrew los puertos parece para ser asomando ningún signo de retrasar abajo. Hace unas cuantas semanas vimos *PS Vita juegos que corre *natively en el Cambio, pero para aquellos de ti quiénes son todavía *clutching vuestro *PS *Vitas, hay algunos sumos noticiosos para ti demasiado. Asomado fuera por primera vez hace tres días y cogiendo un vídeo de actualización diario desde entonces, desarrollador *irxd ha *teased un *PS Vita puerto del *FromSoft las almas del demonio clásico. Naturalmente esto es un puerto del *PS3 versión del juego, como *opposed a su..."
+      "description": "La época dorada de *homebrew los puertos parece para ser asomando ningún signo de retrasar abajo. Hace unas cuantas semanas vimos *PS Vita juegos que corre *natively en el Cambio, pero para aquellos de ti quiénes son todavía *clutching vuestro *PS *Vitas, hay algunos sumos noticiosos para ti demasiado. Asomado fuera por primera vez hace tres días y cogiendo un vídeo de actualización diario desde entonces, desarrollador *irxd ha *teased un *PS Vita puerto del *FromSoft las almas del demonio clásico. Naturalmente esto es un puerto del *PS3 versión del juego, tan *opposed a su..."
     },
     {
       "title_original": "Balls Of Ice And Fury - South Park unofficially arrives on the Amiga AGA/OCS via Electric Black Sheep! {WIP}",
@@ -365,7 +367,7 @@
       "image": "https://gbatemp.net/data/news/lead/687731.jpg?v=1797672784",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "Patente de Nintendo nuevo detalla *AI-basado *lossless compresión",
+      "title": "Detalles de patente de Nintendo nuevos *AI-basados *lossless compresión",
       "description": "Nintendo ha archivado una patente nueva que describe una manera de comprimir el juego archiva utilizar un separado, muy pequeño red neuronal para cada lima. La aplicación, titulado \"*Lossless Compresión Neuronal con Hardware-Eficaz *Separable el tensor Transforma Redes\" (prueba decir que 10 tiempo rápido) estuvo publicado en los EE.UU. encima diciembre 17.º. Estuvo archivado en junio 2025 y lista dos París-basó inventores, Alexandre *Delattre y *Mickaël *Corroyer. El archivando abre por explicar el problema está intentando solucionar..."
     },
     {
@@ -377,7 +379,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "*Contentbomb *Wii Proeza ahora obras en cada Carta de Sistema y *vWii",
-      "description": "*Contentbomb, el *Wii proeza que carreras directamente de la pantalla de Gestión del Dato de la Carta de Sistema ha sido *reworked a una emisión sola que apoyos cada *Wii de Carta de Sistema 2.*x A través de 4.3, con el *Wii *U *vWii también incluido. Desarrollador *Layle (*ioncodes) puesto fuera de la primera versión días únicos hace, pero vino como complexión separada para cada versión de carta y necesitó 15 canales delante de vuestro *SD carta. Después de que retroalimentación de *XFlak de *ModMii y *grunt22fox de Nintendo *Homebrew, quién obra en el..."
+      "description": "*Contentbomb, el *Wii proeza que carreras directamente de la pantalla de Gestión del Dato de la Carta de Sistema ha sido *reworked a una emisión sola que apoyos cada *Wii de Carta de Sistema 2.*x A través de 4.3, con el *Wii *U *vWii también inclusivamente. Desarrollador *Layle (*ioncodes) puesto fuera de la primera versión días únicos hace, pero vino como complexión separada para cada versión de carta y necesitó 15 canales delante de vuestro *SD carta. Después de que retroalimentación de *XFlak de *ModMii y *grunt22fox de Nintendo *Homebrew, quién obra en el..."
     },
     {
       "title_original": "The Legend of Zelda Movie Direct scheduled for December 22nd",
@@ -432,29 +434,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "El *Playdate de mano coge un corte de precio",
-      "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendido de ahora en adelante también vendrá incluido con un nuevo..."
-    },
-    {
-      "title_original": "ArchGX Open-source firmware for the Hyperkin RetroN GX",
-      "description_original": "ArchGX is an open source, homebrew firmware for Hyperkin’s PC Engine / TurboGrafx-16. After installing, you can still use original HU Cards from both consoles, as well as load games from a USB stick. And you can even run SuperGrafx games, as well as CD games. According to the github, it keeps the console’s own […]",
-      "url": "https://retrorgb.com/archgx-open-source-firmware-for-the-hyperkin-retron-gx.html",
-      "date": "2026-12-17T00:51:24+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*ArchGX Abierto-fuente *firmware para el *Hyperkin *RetroN *GX",
-      "description": "*ArchGX Es un código abierto, *homebrew *firmware para *Hyperkin Motor de PC / *TurboGrafx-16. Después de instalar, todavía puedes utilizar original *HU Cartas de ambas consolas, así como juegos de carga de un palo de USB. Y puedes incluso corrido *SuperGrafx juegos, así como juegos de CD. Según el *github, mantiene la consola propio […]"
-    },
-    {
-      "title_original": "Fightbox R10 Rotary Arcade Stick",
-      "description_original": "Fightbox has just launched two new versions of their R10 USB arcade controller, this time with an LS-30-style rotary stick. These allow you to rotate the arcade stick, while also changing it’s direction, for games like Ikari Warriors, Heavy Barrel, Time Soldiers and more. You can choose from two models: One 6-button version which also […]",
-      "url": "https://retrorgb.com/fightbox-r10-rotary-arcade-stick.html",
-      "date": "2026-12-16T19:40:18+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*Fightbox *R10 Palo de Arcada rotativa",
-      "description": "*Fightbox Ha sólo lanzó dos versiones nuevas de su *R10 controlador de arcada del USB, este tiempo con un *LS-30-moda palo rotativo. Estos te dejáis a *rotate el palo de arcada, mientras también cambiando es dirección , para juegos como *Ikari Guerreros, Barril Pesado, Soldados de Tiempo y más. Puedes escoger de dos modelos: Uno versiónde6 botones qué también […]"
+      "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendido de ahora en adelante también vendrá inclusivamente con un nuevo..."
     },
     {
       "title_original": "Metroid Ravenous gets a 15-minute Nintendo Direct on January 7th",
@@ -465,7 +445,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "*Metroid Voraz coge un Nintendode15 minutos Directo encima enero 7.º",
-      "description": "Nintendo ha anunciado un Nintendo Dirige dedicado a *Metroid Voraz, el nuevo *Metroid juego exclusivo de Cambiar 2. El Directo aireará encima enero 7.º en 6soy *PT / 9soy *ET / 2*pm *GMT y estará en cartelera alrededor 15 minutos. *Metroid Voraz está siendo desarrollado por *MercurySteam - igual *devs detrás del 2021 *Metroid Pavor. Estuvo anunciado atrás en el septiembre y detalles tan lejanos han sido bastante escasos, aunque el primer trailer pareció a espectáculo *Samus teniendo que absorber sus enemigos en alguna manera, con el..."
+      "description": "Nintendo ha anunciado un Nintendo Dirige dedicado a *Metroid Voraz, el nuevo *Metroid juego exclusivo de Cambiar 2. El Directo aireará encima enero 7.º en 6soy *PT / 9soy *ET / 2*pm *GMT y estará en cartelera alrededor 15 minutos. *Metroid Voraz está siendo desarrollado por *MercurySteam - el mismo *devs detrás del 2021 *Metroid Pavor. Estuvo anunciado atrás en el septiembre y detalles tan lejanos han sido bastante escasos, aunque el primer trailer pareció para asomar *Samus teniendo que absorber sus enemigos en alguna manera, con el..."
     },
     {
       "title_original": "Ounce2NX v0.1.5 gets Donkey Kong Bananza running on Switch 1",
@@ -479,124 +459,113 @@
       "description": "*Ounce2NX, el nuevo *homebrew herramienta de @*traumzip aquello te dejas corrido vuestro Cambio 2 vertederos de juego en un *modded Cambio 1 ha sido actualizado a *v0.1.5. Esta versión trae en apoyo experimental para Burro *Kong *Bananza, el cual une *Pokopia, Fiebre de Tenis del Mario y Fusión Rápida como el cuarto juego con un construido-en perfil de actuación. *Bananza Requiere un *overclock y requiere una técnica de compresión de RAM nueva. Encuadre de compresión de RAM nuevo: cuándo la memoria corre corta, memoria el juego no está utilizando coge empaquetado..."
     },
     {
-      "title_original": "The latest release of Emerald 3DS might just be the best way to experience Hoenn",
-      "description_original": "Pokemon Emerald is a well-loved game by both the ROM hacking community and the more traditional crowd. It's been twisted every which way, with a good chunk of those variations being shared right on this home page. The types of projects I tend to cover are the more ambitious ones. Those that go out of their way to transform the game into something else entirely; what I rarely get a chance to do is look at the best way to play the basic Pokemon Emerald experience. Emerald 3DS is, as the name...",
-      "url": "https://gbatemp.net/news/the-latest-release-of-emerald-3ds-might-just-be-the-best-way-to-experience-hoenn.687596/",
-      "date": "2026-12-15T06:01:09+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687596.jpg?v=1797288245",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "La emisión más tardía de Esmeralda 3*DS sólo podría ser la manera mejor de experimentar *Hoenn",
-      "description": "*Pokemon La esmeralda es un juegobienquerido por ambas la ROM que corta comunitario y la multitud más tradicional. Está sido torcido cada qué manera, con un bueno *chunk de aquellas variaciones que son compartidos bien en esta página de casa. Los tipos de proyectos tiendo a la portada es el más ambicioso unos. Los que salen de su manera de transformar el juego a algo más enteramente; qué I raramente coge una #casualidad de hacer es cariz en la manera mejor de tocar el básico *Pokemon experiencia de Esmeralda. Esmeralda 3*DS es, como el nombre..."
-    },
-    {
-      "title_original": "Emulation Ymir: the Sega Saturn emulator born in May 2025 now runs about 94% of the library Launched on May 1, 2025, Ymir is a free and open source Saturn emulator. Here is where it stands today, with version 0.4.3. RetroVault Team 23/12/2026 471 0",
+      "title_original": "Emulation Ymir: the Sega Saturn emulator born in May 2025 now runs about 94% of the library Launched on May 1, 2025, Ymir is a free and open source Saturn emulator. Here is where it stands today, with version 0.4.3. RetroVault Team 23/12/2026 485 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ymir-sega-saturn-emulateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *Ymir: el *Sega emulador de Saturno nato en mayo 2025 ahora corre aproximadamente 94% de la biblioteca Lanzó encima mayo 1, 2025, *Ymir es un libre y emulador de Saturno del código abierto. Aquí es donde está hoy, con versión 0.4.3. *RetroVault Equipo 23/12/2026 471 0",
+      "title": "Emulación *Ymir: el *Sega emulador de Saturno nato en mayo 2025 ahora corre aproximadamente 94% de la biblioteca Lanzó encima mayo 1, 2025, *Ymir es un libre y emulador de Saturno del código abierto. Aquí es donde está hoy, con versión 0.4.3. *RetroVault Equipo 23/12/2026 485 0",
       "description": ""
     },
     {
-      "title_original": "Tutorial Ymir 0.4.3 tutorial: play your Sega Saturn games on PC, step by step BIOS, disc images, controller and settings: a beginner guide to the Ymir Saturn emulator on Windows… 23/12/2026 63 0",
+      "title_original": "Tutorial Ymir 0.4.3 tutorial: play your Sega Saturn games on PC, step by step BIOS, disc images, controller and settings: a beginner guide to the Ymir Saturn emulator on Windows… 23/12/2026 68 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-ymir-043-jouer-jeux-sega-saturn-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *Ymir 0.4.3 preceptoral: juego vuestro *Sega juegos de Saturno encima PC, paso a paso *BIOS, imágenes de disco, controlador y encuadres: una guía de principiante al *Ymir emulador de Saturno en Ventanas… 23/12/2026 63 0",
+      "title": "Preceptoral *Ymir 0.4.3 preceptoral: juego vuestro *Sega juegos de Saturno encima PC, paso a paso *BIOS, imágenes de disco, controlador y encuadres: una guía de principiante al *Ymir emulador de Saturno en Ventanas… 23/12/2026 68 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming RetroBallers: old-school American football, free and right in your br… Four play cards, a pass you aim with the mouse and five game modes: this pixel art game runs withou… 23/12/2026 36 0",
+      "title_original": "Retro gaming RetroBallers: old-school American football, free and right in your br… Four play cards, a pass you aim with the mouse and five game modes: this pixel art game runs withou… 23/12/2026 37 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/retroballers-football-americain-arcade-navigateur-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *RetroBallers: Viejo-fútbol americano escolar, libre y derecho en vuestro *br… Cuatro cartas de juego, un pase apuntas con el ratón y cinco modos de juego: este juego de arte del píxel corre *withou… 23/12/2026 36 0",
+      "title": "*Retro *gaming *RetroBallers: Viejo-fútbol americano escolar, libre y derecho en vuestro *br… Cuatro cartas de juego, un pase apuntas con el ratón y cinco modos de juego: estas carreras de juego de arte de píxel *withou… 23/12/2026 37 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew Spelunky Classic is now playable on Game Boy Advance, for free A fan has rebuilt Derek Yu's original game for the GBA, random caves included, for emulators or rea… 23/12/2026 42 0",
+      "title_original": "Homebrew Spelunky Classic is now playable on Game Boy Advance, for free A fan has rebuilt Derek Yu's original game for the GBA, random caves included, for emulators or rea… 23/12/2026 46 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/spelunky-classic-portage-game-boy-advance-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew *Spelunky Clásico es ahora *playable encima Avance de Game Boy, para libre Un seguidor ha reconstruido Derek *Yu juego original para el *GBA, las cuevas aleatorias incluidas, para emuladores o *rea… 23/12/2026 42 0",
+      "title": "*Homebrew *Spelunky Clásico es ahora *playable encima Avance de Game Boy, para libre Un seguidor ha reconstruido Derek *Yu juego original para el *GBA, cuevas aleatorias inclusivamente, para emuladores o *rea… 23/12/2026 46 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Nekozamurai: the PS1's samurai cat returns on PS5 and Switch 2 Hamster has reissued this 1999 Japanese game by Human. Be aware that the text is still in Japanese … 23/12/2026 32 0",
+      "title_original": "Retro gaming Nekozamurai: the PS1's samurai cat returns on PS5 and Switch 2 Hamster has reissued this 1999 Japanese game by Human. Be aware that the text is still in Japanese … 23/12/2026 33 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/nekozamurai-ps1-human-console-archives-ps5-switch-2-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Nekozamurai: El *PS1 *samurai regresos de gato en *PS5 y Cambio 2 Hámster ha reestrenado este 1999 juego japonés por Humano. Ser consciente que el texto sigue en japonés … 23/12/2026 32 0",
+      "title": "*Retro *gaming *Nekozamurai: El *PS1 *samurai regresos de gato en *PS5 y Cambio 2 Hámster ha reestrenado este 1999 juego japonés por Humano. Ser consciente que el texto sigue en japonés … 23/12/2026 33 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Soulcalibur 2 Plus finally puts Link, Spawn and Heihachi in one game After almost five years of work, a fan team has released V.1 of its mod for PS2, Xbox and GameCube. 23/12/2026 37 0",
+      "title_original": "Retro gaming Soulcalibur 2 Plus finally puts Link, Spawn and Heihachi in one game After almost five years of work, a fan team has released V.1 of its mod for PS2, Xbox and GameCube. 23/12/2026 41 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/soulcalibur-2-plus-mod-link-spawn-heihachi-ps2-xbox-gamecube-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Soulcalibur 2 Plus finalmente pone Enlace, Hueva y *Heihachi en un juego Después de que casi cinco años de obra, un equipo de seguidor ha liberado V.1 de su *mod para *PS2, *Xbox y *GameCube. 23/12/2026 37 0",
+      "title": "*Retro *gaming *Soulcalibur 2 Plus finalmente pone Enlace, Hueva y *Heihachi en un juego Después de que casi cinco años de obra, un equipo de seguidor ha liberado V.1 de su *mod para *PS2, *Xbox y *GameCube. 23/12/2026 41 0",
       "description": ""
     },
     {
-      "title_original": "Emulation Supermodel: the Sega arcade emulator now runs Ridge Racer and Time Cr… The December 18, 2026 build adds the Namco System 22 and Super System 22 boards, covering 17 arcade… 23/12/2026 38 0",
+      "title_original": "Emulation Supermodel: the Sega arcade emulator now runs Ridge Racer and Time Cr… The December 18, 2026 build adds the Namco System 22 and Super System 22 boards, covering 17 arcade… 23/12/2026 42 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/supermodel-namco-system-22-ridge-racer-time-crisis-emulateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Supermodelo de emulación: el *Sega emulador de arcada ahora corre *Ridge *Racer y Cronometrar *Cr… El diciembre 18, 2026 complexión añade el *Namco Sistema 22 y *Super Sistema 22 juntas, cobertura 17 arcada… 23/12/2026 38 0",
+      "title": "Supermodelo de emulación: el *Sega emulador de arcada ahora corre *Ridge *Racer y Tiempo *Cr… El diciembre 18, 2026 complexión añade el *Namco Sistema 22 y *Super Sistema 22 juntas, cobertura 17 arcada… 23/12/2026 42 0",
       "description": ""
     },
     {
-      "title_original": "Tutorial PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 23/12/2026 303 0",
+      "title_original": "Tutorial PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 23/12/2026 323 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-ppsspp-20-lancer-xmb-jouer-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 23/12/2026 303 0",
+      "title": "Preceptoral *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 23/12/2026 323 0",
       "description": ""
     },
     {
-      "title_original": "Emulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 23/12/2026 720 0",
+      "title_original": "Emulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 23/12/2026 726 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ppsspp-2-0-xmb-firmware-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 23/12/2026 720 0",
+      "title": "Emulación *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y juegos *UMD Vídeo un… 23/12/2026 726 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, is… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 23/12/2026 1,493 0",
+      "title_original": "Retro gaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, is… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 23/12/2026 1,507 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/banjo-kazooie-4-quest-for-kurkoins-rom-hack-n64-23-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, es… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 23/12/2026 1,493 0",
+      "title": "*Retro *gaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, es… Un *Banjo comunidad *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 23/12/2026 1,507 0",
       "description": ""
     }
   ]
