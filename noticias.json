@@ -1,10 +1,43 @@
 {
-  "updated_at": "2026-12-25T09:40:16.780451+00:00",
+  "updated_at": "2026-12-25T18:02:10.171202+00:00",
   "language": "es",
   "count": 55,
   "sources_checked": 5,
   "errors": [],
   "news": [
+    {
+      "title_original": "Best of 2026: Thanks To These Upgrades, My Beloved Game Boy May Have Reached Its Final Form",
+      "description_original": "And it only took 37 years! No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! I've said it before, and I'll say it again – despite the passage of time and arrival of superior hardware, the original DMG-01 Game Boy is one of my favourite handhelds, and I still keep mine to hand whenever I fancy a quick game of Tetris or Super Mario Land . Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/features/best-of-2026-thanks-to-these-upgrades-my-beloved-game-boy-may-have-reached-its-final-form",
+      "date": "2026-12-25T16:00:00+00:00",
+      "image": "https://images.timeextension.com/932430c016cf5/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Más de 2026: Gracias a Estos *Upgrades, Mi Game Boy Amado Puede Haber Logrado Su Forma Final",
+      "description": "Y sólo tomó 37 años! No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! Lo he dicho antes, y lo diré otra vez – a pesar del paso de tiempo y llegada de hardware superior, el original *DMG-01 Game Boy es uno de mi favorito *handhelds, y todavía mantengo mina para entregar siempre que gusto un juego rápido de *Tetris o *Super Mario Tierra . Leído la prenda llena en timeextension.com"
+    },
+    {
+      "title_original": "mGBA 0.11.0 adds game forwarders for 3DS and Vita and more",
+      "description_original": "The Game Boy Advance emulator mGBA has had a major new release more than four years after version 0.10.0 dropped. Version 0.11.0 arrives with roughly 1,500 changes and while the developer says many of those are behind the scenes code cleanup, there's still plenty to get excited about. The biggest addition is support for forwarders on 3DS and Vita. This desktop tool puts a single game icon on the consoles home screen and opens that title straight into mGBA and the game. You can also...",
+      "url": "https://gbatemp.net/news/mgba-0-11-0-adds-game-forwarders-for-3ds-and-vita-and-more.687935/",
+      "date": "2026-12-25T12:00:08+00:00",
+      "image": "https://gbatemp.net/data/news/lead/687935.jpg?v=1798128035",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*mGBA 0.11.0 añade juego *forwarders para 3*DS y Vita y más",
+      "description": "El emulador de Avance del Game Boy *mGBA ha tenido una emisión nueva importante más de cuatro años después de que versión 0.10.0 cayó. Versión 0.11.0 llega con aproximadamente 1,500 cambios y mientras el desarrollador dice muchos de aquellos es detrás del código de escenas *cleanup, hay abundancia quieta para apasionarse aproximadamente. La adición más grande es apoyo para *forwarders encima 3*DS y Vita. Este *desktop la herramienta pone un icono de juego solo en la pantalla de casa de las consolas y abre que título directamente a *mGBA y el juego. Puedes también..."
+    },
+    {
+      "title_original": "Site News: Merry Christmas And Happy Holidays From Time Extension",
+      "description_original": "Is that a Game Boy under your tree? Today is Christmas Day, and hopefully, like us, you've already unwrapped your presents, pulled some crackers and scanned the TV guide to see when the James Bond movie is on. We also hope that you've been fortunate enough to find something gaming-related in your stocking or underneath the tree. Christmas is a day when many gaming memories are made; for some, that will be a new console, and for others it might be the latest game, a video game-related gizmo, or a piece of merchandise ( Pac-Man socks WTF). Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/site-news-merry-christmas-and-happy-holidays-from-time-extension",
+      "date": "2026-12-25T12:00:00+00:00",
+      "image": "https://images.timeextension.com/397e7e8a387b2/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "El sitio Noticioso: Feliz Navidad Y Vacaciones Felices De Prórroga de Tiempo",
+      "description": "Es que un Game Boy bajo vuestro árbol? Hoy es Día de Navidad, y *hopefully, nos gusto, has ya *unwrapped vuestros presentes, estirados algún *crackers y escaneó la guía de televisión para ver cuándo la película de Vínculo del James es encima. También esperamos que has sido bastante afortunado para encontrar algo *gaming-narrado en vuestra media o debajo el árbol. La Navidad es un día cuándo muchos *gaming las memorias están hechas; para algunos, aquello será una consola nueva , y para otros podría ser el juego más tardío , un videojuego-narrado *gizmo, o una pieza de *merchandise ( *Pac-calcetines de Hombre *WTF). Leído la prenda llena en timeextension.com"
+    },
     {
       "title_original": "Long awaited Donkey Kong 94 colorization by Marc Robledo is finally here",
       "description_original": "Veteran and renowned romhacker Marc Robledo (known online as @marc_max) and his team consisting of Jorge Peral (Jorge 2D) and Kensu William (kensuyjin33) in charge of the graphics, alongside another veteran from the colorization scene Iván Delgado (toruzz) as a collaborator to the project, are about to give a great romhacking Christmas gift to Game Boy and Donkey Kong fans, as this December 25th, the team will release their full colorization romhack for Donkey Kong for the original Game Boy...",
@@ -180,28 +213,6 @@
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "21 Años Más tarde, Finalmente Puedes Tocar el *Sega *Classics Colección en *Gizmondo",
       "description": "Mejor tarde entonces nunca, supongo? Atrás cuándo el *Gizmondo era todavía una preocupación, había bastante un poco de emoción cuándo *Sega anunció dejaba su apoyo al enfermo-*fated de mano vía una selección de clásico *Mega juegos de Paseo. Como informado por *Eurogamer completamente atrás en 2005, *Gizmondo Tigre de fabricante *Telematics firmado una letra de *intent con Cartucho de Medios de comunicación Digitales *Ltd (DMC) \"para producir una recopilación de clásico *SEGA juegos para el de mano.\" Leído la prenda llena en timeextension.com"
-    },
-    {
-      "title_original": "Soulcalibur 2 Plus Mod Brings Guest Stars Link, Spawn, Heihachi and More to Legacy Platforms",
-      "description_original": "Amy & Tira back on The Stage of History. After almost five years of hard work, a mod team has released its fan-hack of Namco's steel-clashing 2002 fighter Soulcalibur II . Titled Soulcalibur 2 Plus V.1 , the project compiles the sequel's guest stars, each of which was exclusive to a specific platform at launch, into one game, while also adding other fun extras. When first released, Soulcalibur II offered a bespoke guest star for each of its key platforms. PlayStation 2 got the horned hair of Tekken patriarch Heihachi; Xbox users received Todd McFarlane's hellbound avenger, Spawn; while Nintendo GameCube owners were famously treated to The Legend of Zelda hero, Link, whose sword 'n' shield aesthetic saw him fit snugly into Soulcalibur's weapon-based scrapping. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/soulcalibur-2-plus-mod-brings-guest-stars-link-spawn-heihachi-and-more-to-legacy-platforms",
-      "date": "2026-12-22T17:00:00+00:00",
-      "image": "https://images.timeextension.com/84e74d3abea80/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "*Soulcalibur 2 Más *Mod Trae Enlace de Estrellas del Huésped, Hueva, *Heihachi y Más a #Programa de Legado",
-      "description": "Amy & *Tira atrás en La Fase de Historia. Después de que casi cinco años de trabajo duro, un *mod el equipo ha liberado su seguidor-tajo de *Namco quechocaacero 2002 luchador *Soulcalibur II . Titulado *Soulcalibur 2 Plus V.1 , el proyecto compila las estrellas de huésped de la secuela, cada cual del cual era exclusivo a una #programa concreta en lanzador, a un juego, mientras también añadiendo otros extras divertidos. Cuando primero liberado, *Soulcalibur II ofreció una estrella de huésped a medida para cada de sus #programa claves. *PlayStation 2 cogía el cabello cornudo de *Tekken patriarca *Heihachi; *Xbox los usuarios recibieron Todd *McFarlane *hellbound *avenger, Hueva; mientras Nintendo *GameCube los dueños eran *famously tratados a La Pata"
-    },
-    {
-      "title_original": "Japan-Only PS1 Release Nekozamurai Brings Cattical Samurai Action to PS5 & Switch 2",
-      "description_original": "All that's missing is the pizza. And now for something completely different. Hamster has released a particularly intriguing (though unfortunately for most, indiscernible) title to its Console Archives range. If you ever fancied yourself as a stoic samurai cat, making a journey throughout Edo-era Japan in order to escape a bounty placed on his furry bonce, then you're in luck, as PlayStation-exclusive Nekozamurai is now available on PS5 and Nintendo Switch 2. Released in 1999 and developed by Human Entertainment, Nekozamurai is one of a myriad of titles that somehow got lost in the mix as the fifth generation of gaming gave way to the sixth. The curiously critteristic adventure puts players in the Hakama of Jubei Otogiri, a noble samurai who leaves his clan behind to live a calmer, more independent life in the town of Fukagawa district. Unfortunately, the life of a samurai is one of ever-",
-      "url": "https://www.timeextension.com/news/2026/12/japan-only-ps1-release-nekozamurai-brings-cattical-samurai-action-to-ps5-and-switch-2",
-      "date": "2026-12-22T16:00:00+00:00",
-      "image": "https://images.timeextension.com/4bd82a11bb712/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Japón-Único *PS1 Emisión *Nekozamurai Trae *Cattical *Samurai Acción a *PS5 & Cambio 2",
-      "description": "Todo aquello está perdiendo es la pizza. Y ahora para algo completamente diferente. El hámster ha liberado un particularmente intrigante (aun así desafortunadamente para más, indiscernible) título a su gama de Archivos de la Consola. Si nunca te gustaste como *stoic *samurai gato, haciendo un viaje durante *Edo-Japón de era para huir un *bounty colocado en su *furry *bonce, entonces eres en suerte, tan *PlayStation-exclusivo *Nekozamurai es ahora disponible en *PS5 y Cambio de Nintendo 2. Liberado en 1999 y desarrollado por Diversión Humana, *Nekozamurai es uno de una miríada de títulos que de alguna manera cogió perdido en la mezcla como la quinta generación de *gaming dio manera al sexto. *T"
     },
     {
       "title_original": "Alex Kidd GX in a Miracle AI World GX – An AI conversion bringing the SMS classic over to the Amstrad GX4000! [UPDATE]",
@@ -468,17 +479,6 @@
       "description": "Nintendo ha según se dice actualizó sus directrices de desarrollador para su *eShop con las reglas nuevas apuntaron en *combatting bajos-esfuerzo *shovelware. Los cambios han sido encontrados a través de un *screenshot compartidos por *GameDiscoverCo fundador Simon *Carless encima Linkedin y según la filtración las directrices nuevas aplican de 6.º enero 2027. Los títulos que cumplen los criterios siguientes no serán *permitted en el *eShop: - Juegos que incluye repetición de ventaja sustancial y/o incongruencia debido a carencia de control de calidad -..."
     },
     {
-      "title_original": "The Playdate handheld gets a price cut",
-      "description_original": "Amidst the RAMaggedon, it is practically a given for gaming consoles to get a price hike; so it is noteworthy that one handheld is actually getting a price cut. The device in question is the Playdate from Panic. The standalone, retro-inspired handheld has been restocked and is now priced at $199 (previously retailed at $229). It is also shipping for free in the US, with more shipping territories to be added in 2027. Every new Playdate sold from now on will also come included with a new...",
-      "url": "https://gbatemp.net/news/the-playdate-handheld-gets-a-price-cut.687676/",
-      "date": "2026-12-17T11:05:07+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687676.jpg?v=1797505507",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "El *Playdate de mano coge un corte de precio",
-      "description": "Entre el *RAMaggedon, es prácticamente un dado para *gaming consolas para coger una caminata de precio; así que es destacable que uno de mano de hecho está cogiendo un corte de precio. El aparato en cuestión es el *Playdate de Pánico. El *standalone, *retro-inspirado de mano ha sido *restocked y es ahora tasado en $199 (anteriormente *retailed en $229). También está embarcando para libre en los EE.UU., con más embarcando territorios para ser añadidos en 2027. Cada nuevo *Playdate vendido de ahora en adelante también vendrá incluido con un nuevo..."
-    },
-    {
       "title_original": "ArchGX Open-source firmware for the Hyperkin RetroN GX",
       "description_original": "ArchGX is an open source, homebrew firmware for Hyperkin’s PC Engine / TurboGrafx-16. After installing, you can still use original HU Cards from both consoles, as well as load games from a USB stick. And you can even run SuperGrafx games, as well as CD games. According to the github, it keeps the console’s own […]",
       "url": "https://retrorgb.com/archgx-open-source-firmware-for-the-hyperkin-retron-gx.html",
@@ -512,102 +512,102 @@
       "description": ""
     },
     {
-      "title_original": "Tutorial Ymir 0.4.3 tutorial: play your Sega Saturn games on PC, step by step BIOS, disc images, controller and settings: a beginner guide to the Ymir Saturn emulator on Windows… 23/12/2026 81 0",
+      "title_original": "Tutorial Ymir 0.4.3 tutorial: play your Sega Saturn games on PC, step by step BIOS, disc images, controller and settings: a beginner guide to the Ymir Saturn emulator on Windows… 23/12/2026 89 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-ymir-043-jouer-jeux-sega-saturn-pc-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *Ymir 0.4.3 preceptoral: juego vuestro *Sega juegos de Saturno encima PC, paso a paso *BIOS, imágenes de disco, controlador y encuadres: una guía de principiante al *Ymir emulador de Saturno en Ventanas… 23/12/2026 81 0",
+      "title": "Preceptoral *Ymir 0.4.3 preceptoral: juego vuestro *Sega juegos de Saturno encima PC, paso a paso *BIOS, imágenes de disco, controlador y encuadres: una guía de principiante al *Ymir emulador de Saturno en Ventanas… 23/12/2026 89 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming RetroBallers: old-school American football, free and right in your br… Four play cards, a pass you aim with the mouse and five game modes: this pixel art game runs withou… 23/12/2026 47 0",
+      "title_original": "Retro gaming RetroBallers: old-school American football, free and right in your br… Four play cards, a pass you aim with the mouse and five game modes: this pixel art game runs withou… 23/12/2026 56 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/retroballers-football-americain-arcade-navigateur-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *RetroBallers: Viejo-fútbol americano escolar, libre y derecho en vuestro *br… Cuatro cartas de juego, un pase apuntas con el ratón y cinco modos de juego: este juego de arte del píxel corre *withou… 23/12/2026 47 0",
+      "title": "*Retro *gaming *RetroBallers: Viejo-fútbol americano escolar, libre y derecho en vuestro *br… Cuatro cartas de juego, un pase apuntas con el ratón y cinco modos de juego: este juego de arte del píxel corre *withou… 23/12/2026 56 0",
       "description": ""
     },
     {
-      "title_original": "Homebrew Spelunky Classic is now playable on Game Boy Advance, for free A fan has rebuilt Derek Yu's original game for the GBA, random caves included, for emulators or rea… 23/12/2026 62 0",
+      "title_original": "Homebrew Spelunky Classic is now playable on Game Boy Advance, for free A fan has rebuilt Derek Yu's original game for the GBA, random caves included, for emulators or rea… 23/12/2026 75 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/spelunky-classic-portage-game-boy-advance-gratuit-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Homebrew *Spelunky Clásico es ahora *playable encima Avance de Game Boy, para libre Un seguidor ha reconstruido Derek *Yu juego original para el *GBA, las cuevas aleatorias incluidas, para emuladores o *rea… 23/12/2026 62 0",
+      "title": "*Homebrew *Spelunky Clásico es ahora *playable encima Avance de Game Boy, para libre Un seguidor ha reconstruido Derek *Yu juego original para el *GBA, las cuevas aleatorias incluidas, para emuladores o *rea… 23/12/2026 75 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Nekozamurai: the PS1's samurai cat returns on PS5 and Switch 2 Hamster has reissued this 1999 Japanese game by Human. Be aware that the text is still in Japanese … 23/12/2026 45 0",
+      "title_original": "Retro gaming Nekozamurai: the PS1's samurai cat returns on PS5 and Switch 2 Hamster has reissued this 1999 Japanese game by Human. Be aware that the text is still in Japanese … 23/12/2026 51 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/nekozamurai-ps1-human-console-archives-ps5-switch-2-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Nekozamurai: El *PS1 *samurai regresos de gato en *PS5 y Cambio 2 Hámster ha reestrenado este 1999 juego japonés por Humano. Ser consciente que el texto sigue en japonés … 23/12/2026 45 0",
+      "title": "*Retro *gaming *Nekozamurai: El *PS1 *samurai regresos de gato en *PS5 y Cambio 2 Hámster ha reestrenado este 1999 juego japonés por Humano. Ser consciente que el texto sigue en japonés … 23/12/2026 51 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Soulcalibur 2 Plus finally puts Link, Spawn and Heihachi in one game After almost five years of work, a fan team has released V.1 of its mod for PS2, Xbox and GameCube. 23/12/2026 51 0",
+      "title_original": "Retro gaming Soulcalibur 2 Plus finally puts Link, Spawn and Heihachi in one game After almost five years of work, a fan team has released V.1 of its mod for PS2, Xbox and GameCube. 23/12/2026 62 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/soulcalibur-2-plus-mod-link-spawn-heihachi-ps2-xbox-gamecube-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Soulcalibur 2 Plus finalmente pone Enlace, Hueva y *Heihachi en un juego Después de que casi cinco años de obra, un equipo de seguidor ha liberado V.1 de su *mod para *PS2, *Xbox y *GameCube. 23/12/2026 51 0",
+      "title": "*Retro *gaming *Soulcalibur 2 Plus finalmente pone Enlace, Hueva y *Heihachi en un juego Después de que casi cinco años de obra, un equipo de seguidor ha liberado V.1 de su *mod para *PS2, *Xbox y *GameCube. 23/12/2026 62 0",
       "description": ""
     },
     {
-      "title_original": "Emulation Supermodel: the Sega arcade emulator now runs Ridge Racer and Time Cr… The December 18, 2026 build adds the Namco System 22 and Super System 22 boards, covering 17 arcade… 23/12/2026 49 0",
+      "title_original": "Emulation Supermodel: the Sega arcade emulator now runs Ridge Racer and Time Cr… The December 18, 2026 build adds the Namco System 22 and Super System 22 boards, covering 17 arcade… 23/12/2026 55 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/supermodel-namco-system-22-ridge-racer-time-crisis-emulateur-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Supermodelo de emulación: el *Sega emulador de arcada ahora corre *Ridge *Racer y Cronometrar *Cr… El diciembre 18, 2026 complexión añade el *Namco Sistema 22 y *Super Sistema 22 juntas, cobertura 17 arcada… 23/12/2026 49 0",
+      "title": "Supermodelo de emulación: el *Sega emulador de arcada ahora corre *Ridge *Racer y Cronometrar *Cr… El diciembre 18, 2026 complexión añade el *Namco Sistema 22 y *Super Sistema 22 juntas, cobertura 17 arcada… 23/12/2026 55 0",
       "description": ""
     },
     {
-      "title_original": "Tutorial PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 23/12/2026 353 0",
+      "title_original": "Tutorial PPSSPP 2.0 tutorial: boot the PSP XMB and play its PS1 games Install firmware 6.61, open the XMB menu and start a PS1 game: the step by step guide with PPSSPP 2… 23/12/2026 372 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-ppsspp-20-lancer-xmb-jouer-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 23/12/2026 353 0",
+      "title": "Preceptoral *PPSSPP 2.0 preceptoral: bota el PSP *XMB y tocar su *PS1 los juegos Instalan *firmware 6.61, abre el *XMB carta y empezar un *PS1 juego: el paso a paso guía con *PPSSPP 2… 23/12/2026 372 0",
       "description": ""
     },
     {
-      "title_original": "Emulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 23/12/2026 751 0",
+      "title_original": "Emulation PPSSPP 2.0: the PSP XMB menu finally boots, and PS1 games come with it Released on December 9, 2026, PPSSPP 2.0 installs PSP firmware, runs the XMB and plays UMD Video an… 23/12/2026 757 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/ppsspp-2-0-xmb-firmware-jeux-ps1-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 23/12/2026 751 0",
+      "title": "Emulación *PPSSPP 2.0: el PSP *XMB carta finalmente botas, y *PS1 los juegos venidos con Liberó encima diciembre 9, 2026, *PPSSPP 2.0 instala PSP *firmware, corre el *XMB y toca *UMD Vídeo un… 23/12/2026 757 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, is… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 23/12/2026 1,542 0",
+      "title_original": "Retro gaming Banjo-Kazooie 4: Quest for Kurkoins, the fan-made ROM hack sequel, is… A Banjo community modder delivers a third and final large-scale ROM hack: 8 worlds, a new hub and 1… 23/12/2026 1,551 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/banjo-kazooie-4-quest-for-kurkoins-rom-hack-n64-23-decembre-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, es… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 23/12/2026 1,542 0",
+      "title": "*Retro *gaming *Banjo-*Kazooie 4: Búsqueda para *Kurkoins, el seguidor-secuela de tajo de ROM hecha, es… Un *Banjo comunitario *modder entrega un tercio y tajodeROM de escala grande final: 8 mundos, un nuevos *hub y 1… 23/12/2026 1,551 0",
       "description": ""
     }
   ]
