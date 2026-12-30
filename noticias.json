@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-29T21:39:41.241469+00:00",
+  "updated_at": "2026-12-30T04:00:22.914374+00:00",
   "language": "es",
   "count": 53,
   "sources_checked": 5,
   "errors": [],
   "news": [
+    {
+      "title_original": "Marble Madness - Now running at an almost flawless 25fps on a basic Amiga 500 with only 512K of chip RAM",
+      "description_original": "A clever new memory patch from the YouTube channel Rob’s Stuff has given the classic 1986 Electronic Arts release of Marble Madness for the Commodore Amiga a bit of a performance push, aiming for a remarkably consistent 25fps on a stock PAL Amiga 500 with just 512K of Chip RAM. Spurred on by a challenge from our IndieRetroNews reader named MidWinter, who suspected the notoriously sluggish OCS conversion had plenty of untapped potential, Rob Brooks dove into the code to iron out its erratic performance—which previously hovered around 16fps and frequently dipped as low as 12fps. By reworking how the Motorola 68000 shares its workload, optimising Copper timing for screen refreshes, and cleverly freeing up an extra 40 KiB of memory for audio, the patch transforms the notorious arcade port into a far smoother experience without needing any expansion memory. (CONTINUE READING)",
+      "url": "https://www.indieretronews.com/feeds/7863940659489784229/comments/default",
+      "date": "2026-12-29T23:03:02.645000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAHlEB6DcbFDDLstYpW8H3NMFEHWjmGlDknAh8s25CAVTpofLm_gTwdhIjQ9Z51SNZB7pPMu7CfYCPolo0yBDxqFrbSSn2ZXeVbn3IfughOzzHTL79_CBsZmUZRVeKejeP6N23HZ3N2QzGD7rtLl3N_5YPffSxoxrHlzKLtnfW6lLemJPl3g-JVdPrFEg/s72-w640-h346-c/MARBEE.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Locura de mármol - Ahora corriendo en un casi impecable 25*fps en un básico *Amiga 500 con único 512*K de RAM de chip",
+      "description": "Un parche de memoria nuevo listo del canal de YouTube/Youtube el material de Rob ha dado el clásicas 1986 Artes Electrónicas emisión de Locura de Mármol para el *Commodore *Amiga un poco de un empujón de actuación, apuntando para un extraordinariamente compatible 25*fps en un COLEGA accionario *Amiga 500 con justo 512*K de RAM de Chip. Espoleado encima por un reto de nuestro *IndieRetroNews el lector nombró *MidWinter, quién sospechó el notoriamente *sluggish *OCS la conversión tuvo abundancia de *untapped potencial, Rob Brooks buceó al código para planchar fuera de su *erratic actuación—qué anteriormente cercado alrededor 16*fps y frecuentemente metido tan abajo como 12*fps. Por *reworking cómo el *Motorola 68000 acciones su *workload, *optimisin"
+    },
     {
       "title_original": "Best of 2026: The SuperStation One Is Our Pick for the Best Retro Hardware of 2026",
       "description_original": "Taki Udon's FPGA wonder tops the list. It's been quite a year when it comes to retro-focused hardware releases, so picking just one product as the 'best' of the past 12 months is tricky – but I'm pretty confident that the Taki Udon's superb SuperStation One ticks all of the boxes. Sure, it's based on preexisting tech – namely the MiSTer FPGA project, which has been running for a good few years now – but the SuperStation One has enough secret sauce to make it stand out as a unique piece of hardware in its own right. Read the full article on timeextension.com",
@@ -14,7 +25,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "Más de 2026: El *SuperStation Uno Es Nuestro Elegir para el Mejor *Retro Hardware de 2026",
-      "description": "*Taki *Udon *FPGA la maravilla corona la lista. Está sido bastante un año cuándo viene a *retro-emisiones de hardware enfocado, así que eligiendo sólo un producto como el 'mejor' del pasado 12 meses es delicados – pero soy bastante seguro que el *Taki *Udon magnífico *SuperStation Un *ticks todo de las cajas. Seguro, está basado en *preexisting tecnología – concretamente el *MiSTer *FPGA proyecto, el cual ha sido estando en cartelera un bueno pocos años ahora – pero el *SuperStation Uno tiene bastante salsa secreta para hacer destaca como pieza única de hardware en su derecho propio. Leído la prenda llena en timeextension.com"
+      "description": "*Taki *Udon *FPGA la maravilla corona la lista. Está sido bastante un año cuándo viene a *retro-emisiones de hardware enfocado, así que eligiendo sólo un producto como el 'mejor' del pasado 12 meses es delicados – pero soy bastante seguro que el *Taki *Udon magnífico *SuperStation Uno *ticks todo de las cajas. Seguro, está basado encima *preexisting tecnología – concretamente el *MiSTer *FPGA proyecto, el cual ha sido estando en cartelera un bueno pocos años ahora – pero el *SuperStation Uno tiene bastante salsa secreta para hacer destaca como pieza única de hardware en su derecho propio. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Water-Retaining Weirdo 'Guzzler' Makes a Splash with an Arcade Archives 2 Update",
@@ -25,7 +36,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "QueRetieneagua *Weirdo '*Guzzler' Marcas un *Splash con unos Archivos de Arcada 2 Actualización",
-      "description": "Aviso: Contiene Uso de Alcohol. Otro simplista, *super-moneda formativa-*op ha sido dado un mucho-necesitado, sincero, noveno-actualización de generación, cortesía del fino *folk en Hámster. Originalmente añadido a la manera de Archivos de la Arcada atrás en 2021, *Tehkan Electrónica' *Guzzler es ahora disponible en *PS5, PC, *Xbox Serie, y Cambio de Nintendo 2. Liberado en 1983 como parte del *flurry de poste- *Pac-Hombre *maze juegos, *Guzzler tareas el *titular *lil' *dude con intentar para extinguir un *plethora de *fiery *infernos desgarrando arriba de las 30 fases del juego. Esto está conseguido por chupar arriba charcos de agua antes de girar *Guzzler a un extintor viviente, *albeit uno aquello no sería *fou"
+      "description": "Aviso: Contiene Uso de Alcohol. Otro simplista, *super-moneda formativa-*op ha sido dado un mucho-necesitado, sincero, noveno-actualización de generación, cortesía del fino *folk en Hámster. Originalmente añadido a la manera de Archivos de la Arcada atrás en 2021, *Tehkan Electrónica' *Guzzler es ahora disponible encima *PS5, PC, *Xbox Serie, y Cambio de Nintendo 2. Liberado en 1983 como parte del *flurry de poste- *Pac-Hombre *maze juegos, *Guzzler tareas el *titular *lil' *dude con intentar para extinguir un *plethora de *fiery *infernos desgarrando arriba de las 30 fases del juego. Esto está conseguido por chupar arriba charcos de agua antes de girar *Guzzler a un extintor viviente, *albeit uno aquello no sería *fou"
     },
     {
       "title_original": "ZX-Umbra - This ZX Spectrum Elite inspiration will blow your mind!",
@@ -57,8 +68,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFbUnoqTu1556kXH57kRt3S8bjWZ6sKsgNfs-LDUa1wOFJ79yuq1-_kU6FxS-YgfrXWlicLJrLcJndU_G5WwpNcBDX_TxMjy2zoZIKZl8VZL4htsbBXEe1p3rhl0WBudq5qu2gg9lGbePw-W35aUfpeMynfJeNqH6r22fyurl4xFpjCpLQTB41NNhoQ2E/s72-w640-h480-c/INDY0.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "Indiana Jones y la Última Cruzada – *Amiga *AGA Edición Realzada con 256 colores!",
-      "description": "Otro *Amiga la historia noticiosa y él es ni siquiera el año nuevo todavía! Como *thall72 ha liberado Indiana Jones y la Última Cruzada – *Amiga *AGA Edición Realzada, finalmente trayendo el *lush 256-color *visuals y CD banda sonora de Japón 1990 *FM emisión de Ciudades a *Commodore *Amiga *AGA. Atrás en 1989, *Amiga los dueños sólo cogían la ediciónde32 colores de la aventura gráfica, dejando la versión más rica cerró a en el extranjero hardware para décadas. Más que envolver el juego en un emulador, *thall72 construyó un motor dedicado de arañazo en C y asamblea, así que el lleno *globetrotting búsqueda—de *Barnett Universidad y el *Venice catacumbas a través de Castillo *Brunwald, Berlín, el *Z"
+      "title": "Indiana Jones y la Última Cruzada – *Amiga *AGA Realzó Edición con 256 colores!",
+      "description": "Otro *Amiga la historia noticiosa y él es ni siquiera el año nuevo todavía! Como *thall72 ha liberado Indiana Jones y la Última Cruzada – *Amiga *AGA Realzó Edición, finalmente trayendo el *lush 256-color *visuals y CD banda sonora de Japón 1990 *FM emisión de Ciudades a *Commodore *Amiga *AGA. Atrás en 1989, *Amiga los dueños sólo cogían la ediciónde32 colores de la aventura gráfica, dejando la versión más rica cerró a en el extranjero hardware para décadas. Más que envolver el juego en un emulador, *thall72 construyó un motor dedicado de arañazo en C y asamblea, así que el lleno *globetrotting búsqueda—de *Barnett Universidad y el *Venice catacumbas a través de Castillo *Brunwald, Berlín, el *Z"
     },
     {
       "title_original": "The Maze of Galious - Konami's 1987 MSX classic (Knightmare II) comes to the Amiga 500 via AI/Peppe74",
@@ -69,7 +80,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "El *Maze de *Galious - *Konami 1987 *MSX clásico (*Knightmare II) viene al *Amiga 500 vía *AI/*Peppe74",
-      "description": "*Peppe74 Ha convertido sobre *Konami 1987 *MSX clásico El *Maze de *Galious (*Knightmare II) al *Commodore *Amiga en un seguidor fiel-la conversión hecha desarrolló para correr en un accionario *Amiga 500 con justo 512 *KB de RAM de Chip. Según el creador, el proyecto *statically *recompiles el original *Z80 lógica de juego a 68000 código mientras reconstruyendo el gráfico, sonido, controles, y cartas para hacerlo tan cuidadosos como posibles. Regreso de jugadores al *sprawling, castillo interconectado a través de 10 mundos para abordar trampas, secretos, y Demonios Sumos en una misión de rescate para su hijo, Pampas. (Continúa LEER)"
+      "description": "*Peppe74 Ha convertido encima *Konami 1987 *MSX clásico El *Maze de *Galious (*Knightmare II) al *Commodore *Amiga en un seguidor fiel-la conversión hecha desarrolló para correr en un accionario *Amiga 500 con justo 512 *KB de RAM de Chip. Según el creador, el proyecto *statically *recompiles el original *Z80 lógica de juego a 68000 código mientras reconstruyendo el gráfico, sonido, controles, y cartas para hacerlo tan cuidadosos como posibles. Regreso de jugadores al *sprawling, castillo interconectado a través de 10 mundos para abordar trampas, secretos, y Demonios Sumos en una misión de rescate para su hijo, Pampas. (Continúa LEER)"
     },
     {
       "title_original": "PC Engine CD RPG The Legend of Xanadu II Receives English Fan Translation Years in the Making",
@@ -79,7 +90,7 @@
       "image": "https://images.timeextension.com/20e9f61849348/small.jpg",
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Motor de PC CD *RPG La Leyenda de *Xanadu II Recibe Años de Traducción de Seguidor ingleses en el Haciendo",
+      "title": "CD de Motor del PC *RPG La Leyenda de *Xanadu II Recibe Años de Traducción de Seguidor ingleses en el Haciendo",
       "description": "Olivia sería orgullosa. Un equipo de traducción del seguidor ha liberado un inglés *localisation parche para el Motor de PC CD aventura de fantasía La Leyenda de *Xanadu II . El parche, el cual es disponible de descargar de *GitLab , ha sido sobre una década en el haciendo y trae texto traducido plenamente, cartas, y diálogo al 1995 *RPG. Originalmente desarrollado por *RPG veterano *Falcom, La Leyenda de *Xanadu II tiene lugar tres años después de los casos de su 1994 predecesor y sigue héroes *Aerios y *Deimos como ellos viaje el hemisferio que busca su amigo perdido *Lykos. *Ambushed Por una fiesta de jinetes de dragón, los protagonistas pronto se encuentran *embroiled en un *n"
     },
     {
@@ -435,17 +446,6 @@
       "description": "Diseño de núcleo increíble 1994 *AGA brote '*em arriba de *Banshee ha recibido un 50*fps *WHDLoad parche de *sviru, plegando la moción de planos, enemigos, balas, y explosiones de 25*fps mientras dejando las reglas originales, velocidad, y las ilustraciones intactas. Par que con *AGA barrio-píxel de lado el desplazamiento—que desliza 1.5 píxeles un marco en vez de *hopping 3 píxeles cada otro marco—y uno del *Amiga 1200 quemiramejor *shooters de repente siente mucho menos *choppy. No Me cree? Entonces control fuera del *gameplay vídeo abajo y ver para vosotros. (Continúa LEER)"
     },
     {
-      "title_original": "Sucker Kid - 90's Soccer Kid modernized with wide-screen PC support!",
-      "description_original": "Almost There Games has released Sucker Kid, a widescreen and modernized reimplementation of Krisalis Software's 1993 Amiga platformer Soccer Kid. Set around the 1994 World Cup final, the premise kicks off when an alien pirate named Scab swipes the trophy, crashes into an asteroid and scatters the remains across England, Italy, Russia, Japan and the United States—leaving one overly optimistic lad and his football to clean up the mess. Rather than wiping out the charm of the original, this release keeps the colourful cartoon art, animations, music, sound effects and cutscenes intact while pushing higher resolutions and frame rates, complete with fullscreen or windowed play, an optional CRT filter, save slots, achievements and customisable kit colours. (CONTINUE READING)",
-      "url": "https://www.indieretronews.com/feeds/8337071117057939797/comments/default",
-      "date": "2026-12-26T11:22:00.298000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqqZh-sUbQyuaCArRkcFHGzMVL2pS7uGaOqGWswYwNYbRqrwQE7-uuJkvEnPxIj0NSoFx-t9wHesTDAl8iRPTPlG1EOAxhg5FBjGrP1CCIEImb34zgVjO5v9v14OVtCoiFDyeyKmv2hnIWdrUCGyhPdQu2Hzq37kr5vZ8PSviYt8mC0_546e7I9Ftx4bo/s72-w640-h262-c/soccer.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "Niño de ventosa - 90 Niño de Fútbol *modernized con apoyodePC de pantalla ancha!",
-      "description": "Casi Allí los juegos ha liberado Niño de Ventosa, un *widescreen y *modernized *reimplementation de *Krisalis Software 1993 *Amiga *platformer Niño de Fútbol. Puesto alrededor de la 1994 Copa Mundial final, las #saque de premisa fuera cuándo un pirata de alienígena nombró *Scab golpes el trofeo, accidentes a un asteroide y esparci los restos a través de Inglaterra, Italia, Rusia, Japón y los Estados Unidos—que dejan un chico demasiado optimista y su fútbol para limpiar arriba del desorden. Más que secar fuera del encanto del original, esta emisión mantiene el arte de historieta colorido, animaciones, música, efectos de sonido y *cutscenes intactos mientras pulsando marco y resoluciones más altos tasas, ingenio completo"
-    },
-    {
       "title_original": "Starboard project brings native 3DS game ports to the Switch",
       "description_original": "Earlier this month we covered 3ds-nx, a tool that turns your own 3DS games into native Switch apps. Now another project is taking a slightly different approach, with ports custom built one game at a time. Starboard, by member @starboard, launched on December 15th and brings Super Mario 3D Land and The Legend of Zelda: A Link Between Worlds to the Switch. Both games run at 1080p docked and 720p handheld and target 60fps without any overclock. The two 3DS screens have been combined into a...",
       "url": "https://gbatemp.net/news/starboard-project-brings-native-3ds-game-ports-to-the-switch.687937/",
@@ -523,69 +523,69 @@
       "description": "Un nuevo *jailbreak para *PS5 *firmware 14.22 y 14.23 ha sido liberado. Llamado *ElNino y proviniendo desarrolladores *BreadJS y Ascender y él sencillamente carreras vía el navegador de web propia de la consola. *BreadJS Lo anunció encima X esta mañana como un presente de Navidad temprano y el código es ya arriba en *GitHub. La proeza de Recaída más temprana cubre *firmware 7.00 a 13.60. *ElNino apoyo para 14.00, 14.10 y 14.20 está listado como \"venidero muy pronto\" y las versiones soportadas están cambiando por la hora. Desafortunadamente *Sony es..."
     },
     {
-      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 46 0",
+      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 47 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-mustardos-muos-2612-supernova-installer-console-portable-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 46 0",
+      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 47 0",
       "description": ""
     },
     {
-      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 46 0",
+      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 49 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/armsx2-31-double-ecran-87-jeux-ps2-android-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 46 0",
+      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 49 0",
       "description": ""
     },
     {
-      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 36 0",
+      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 42 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/commodore-64-emulateur-sans-rom-mc64-universite-munich-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 36 0",
+      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 42 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 37 0",
+      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 45 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/mega-man-ii-game-boy-rockman-world-2-improvement-patch-35-ans-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 37 0",
+      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 45 0",
       "description": ""
     },
     {
-      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 99 0",
+      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 108 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/dolphin-2612-android-raccourcis-adreno-shaders-crt-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 99 0",
+      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 108 0",
       "description": ""
     },
     {
-      "title_original": "Retro Hardware Retroid Pocket Flip 3: price, specs and orders now open Retroid's single-screen clamshell is available to order from $289: 6-inch 120 Hz AMOLED display, 12… 29/12/2026 147 0",
+      "title_original": "Retro Hardware Retroid Pocket Flip 3: price, specs and orders now open Retroid's single-screen clamshell is available to order from $289: 6-inch 120 Hz AMOLED display, 12… 29/12/2026 149 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/retroid-pocket-flip-3-premier-teaser-clapet-un-ecran-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro Hardware *Retroid Dedo de Bolsillo 3: precio, *specs y los órdenes ahora abren *Retroid solos-pantalla *clamshell es disponible de ordenar de $289: 6-pulgada 120 *Hz *AMOLED exposición, 12… 29/12/2026 147 0",
+      "title": "*Retro Hardware *Retroid Dedo de Bolsillo 3: precio, *specs y los órdenes ahora abren *Retroid solos-pantalla *clamshell es disponible de ordenar de $289: 6-pulgada 120 *Hz *AMOLED exposición, 12… 29/12/2026 149 0",
       "description": ""
     }
   ]
