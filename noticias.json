@@ -1,10 +1,32 @@
 {
-  "updated_at": "2027-01-01T01:44:50.593593+00:00",
+  "updated_at": "2027-01-01T10:27:45.989186+00:00",
   "language": "es",
   "count": 58,
   "sources_checked": 5,
   "errors": [],
   "news": [
+    {
+      "title_original": "Kick off 2027 with 1984's Kung-Fu Taikun, now available on the Arcade Archives",
+      "description_original": "There's somebody at the door. Well, It's a brand new year. Can you believe it? 2027 is here, bringing with it tremendous potential, exciting possibilities, an opportunity for fresh, new beginnings and, most importantly of all, another 52 weeks of overpriced Arcade Archives releases from the vintage gaming enthusiasts at Hamster. And week one sees 2027 kicking into high gear with the arrival of Seibu Kaihatsu rarity Kung-Fu Taikun , now available on PC and console platforms. First released in 1984, Kung-Fu Taikun is a single-screen action that operates a little like Taito classic Elevator Action , minus the... erm... Elevators. One or two players control budding kung-fu students Chen and Kimpo as they attempt to match symbols, \"Memory\"-style, located behind a series of doors. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2027/01/kick-off-2027-with-1984s-kung-fu-taikun-now-available-on-the-arcade-archives",
+      "date": "2027-01-01T10:00:00+00:00",
+      "image": "https://images.timeextension.com/e2ee7cbdb3ba4/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "#Saque fuera 2027 con 1984 *Kung-*Fu *Taikun, ahora disponible en los Archivos de Arcada",
+      "description": "Hay alguien en la puerta. Bien, es una marca año nuevo. Puede lo crees? 2027 es aquí, trayendo con él potencial enorme, entusiasmando posibilidades, una oportunidad para comienzos frescos , nuevos y, muy en particular de todo, otro 52 semanas de *overpriced emisiones de Archivos de la Arcada de la vendimia *gaming entusiastas en Hámster. Y semana uno ve 2027 chutando a #tren alta con la llegada de *Seibu *Kaihatsu rareza *Kung-*Fu *Taikun , ahora disponible encima PC y #programa de consola. Primero liberado en 1984, *Kung-*Fu *Taikun es una accióndepantalla sola que opera un poco como *Taito Acción de Ascensor clásico , *minus el... *erm... Ascensores. Uno o dos juego"
+    },
+    {
+      "title_original": "Happy New Year 2027!",
+      "description_original": "Happy New Year 2027! Hello everyone! On behalf of the entire GBAtemp team, I would like to wish all of our members and visitors (yes, you lurkers too) a very happy new year 2027! We hope it brings you and your families happiness, good health, and plenty of time to finally make a dent in that backlog. Thank you for spending another year with us. Whether you released homebrew, helped a newcomer with their first console mod, posted news, or just argued about games in the comments, you are...",
+      "url": "https://gbatemp.net/news/happy-new-year-2027.688282/",
+      "date": "2027-01-01T04:00:06+00:00",
+      "image": "https://gbatemp.net/data/news/lead/688282.jpg?v=1798776007",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "Año Nuevo feliz 2027!",
+      "description": "Año Nuevo feliz 2027! Hola Todo el mundo! En *behalf del entero *GBAtemp equipo, me #gustar desear todo de nuestros miembros y visitantes (sí, tú *lurkers también) un año nuevo muy feliz 2027! Esperamos que te traes y vuestra felicidad de familias, salud buena, y abundancia de cronometrar a finalmente hacer una abolladura en aquel *backlog. Gracias Para pasar otro año con nosotros. Si liberaste *homebrew, ayudó un recién llegado con su primera consola *mod, *posted noticioso, o sólo discutido sobre juegos en los comentarios, eres..."
+    },
     {
       "title_original": "Nikolav The Vampire - Another decent C64 game is here, and again NO AI!",
       "description_original": "The full release of Nikolav The Vampire, a promising new Commodore 64 platformer from Patagonia, has finally arrived via itch io—and, true to old-school form, it has zero AI-generated content. Something we've haven't seen for some time. After teasing us some time ago with an earlier demo, the team behind the game has dropped the finished build, putting players in Nikolav’s shoes to rescue his beloved Lunara from Frankenstein, a rival driven mad by an impossible love. (CONTINUE READING)",
@@ -35,7 +57,7 @@
       "image": "https://gbatemp.net/data/news/lead/688250.jpg?v=1798720830",
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*Talented *modder Marcas un *Xbox Serie *S de mano con un *AMOLED pantalla",
+      "title": "*Talented *modder Hace un *Xbox Serie *S de mano con un *AMOLED pantalla",
       "description": "Un *talented *Reddit el usuario ha dirigido hacer su propio *Xbox Serie *S un de mano, completo con un 7-pulgada 1080*p *AMOLED pantalla y construido-en batería. Es la obra de usuario *wewillmakeitnow, quién ha también anteriormente construyó un portátil *PS4. Las carreras quietas de mano originales *Xbox software y juegos pero unos cuantos *compromises tuvo que ser hecho. Imagen: *Reddit: @*wewillmakeitnow La consola *motherboard estuvo cortado para hacerlo cabido, el cual significó *bypassing las partes que estuvo perdido - un del cual era el chip que..."
     },
     {
@@ -47,7 +69,7 @@
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
       "title": "*Xbox *HD Vídeo *Upscaler",
-      "description": "Desarrollador *CrunchBite acaba de liberar el software llamó *Xbox *HD Vídeo *Upscaler, aquello'*ll carrera en cualquier revisión *Xbox aquello está sido *modded para correr *homebrew. El software automáticamente *upscales juegos a 720*p sin parchar o hardware especial. El *upscaling está hecho utilizando anteriormente-*unused características que ya existir en el *GPU, tan hay ningún golpe de actuación gusta […]"
+      "description": "Desarrollador *CrunchBite acaba de liberar el software llamó *Xbox *HD Vídeo *Upscaler, aquello'*ll corrido en cualquier revisión *Xbox aquello está sido *modded para correr *homebrew. El software automáticamente *upscales juegos a 720*p sin parchar o hardware especial. El *upscaling está hecho utilizando anteriormente-*unused características que ya existir en el *GPU, tan hay ningún golpe de actuación gusta […]"
     },
     {
       "title_original": "Random: 31 Years Ago, This UK Retailer Got Hopes Up by Claiming Saturn Could Run Genesis / Mega Drive Games",
@@ -58,7 +80,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "Aleatorio: Hace 31 Años, Este Detallista de Reino Unido Cogía Esperanzas Arriba por Alegar Saturno Podría Correr Génesis / *Mega Juegos de Paseo",
-      "description": "Dejado esperanza nadie era *fooled... Cuándo las primeras imágenes del Saturno aparecieron en revistas en el '90*s, era inmediatamente dibujado al hecho que, detrás de su dedo-arriba CD paseo, había una #hueco de cartucho. Puedo todavía *vaguely retira algunos periodistas en el tiempo *musing sobre su funcionalidad, y soy bastante seguro al menos una revista *speculated que dejaría la consola para ser atrás-compatible con el *Mega Paseo – después de todo, *Sega había hecho el mismo truco con su 16-mordió consola, el cual podría correr juegos de Sistema Maestro que utilizan el Convertidor de Base del Poder . Leído la prenda llena en timeextension.com"
+      "description": "Dejado esperanza nadie era *fooled... Cuándo las primeras imágenes del Saturno aparecieron en revistas en el '90*s, era inmediatamente dibujado al hecho que, detrás de su dedo-arriba CD paseo, había una #hueco de cartucho. Puedo todavía *vaguely retirar algunos periodistas en el tiempo *musing sobre su funcionalidad, y soy bastante seguro al menos una revista *speculated que lo dejaría la consola para ser atrás-compatible con el *Mega Paseo – después de todo, *Sega había hecho el mismo truco con su 16-mordió consola, el cual podría correr juegos de Sistema Maestro que utilizan el Convertidor de Base del Poder . Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "CitroGX graphical engine released for 3DS, along with GameCube Zelda ports",
@@ -79,8 +101,8 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgN4B5FVUXq11Gxuf3VPFppXV9985e4wcMYW9rfB7KLipNAgnUtXZKC8nHvJqjwQjkMy7UrtCFVvpzCAKJP-mcABmA0Jp39zvgxOQ0ifL6pciaFxA6s-lvQkqWwm7rBpapa_3j0vZuJLLWP4lZmBxtPQE6pruoAYRbLVE39pyrZpFaW5ElOEGk4boboAM/s72-w640-h396-c/stunt.jpg",
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
-      "title": "El truco Automovilístico *Racer - *Geoff *Crammond *awesome Truco *racer coge un navegador revisión basada vía *AI/*Brimerland",
-      "description": "Coche de truco *Racer vía el Coche de Truco *Racer .El sitio web neto ha aterrizado como sorprender *remake de *Geoff *Crammond 1989 *Amiga clásico, cortesía de desarrollador *AI y *Brimerland. Cuándo el original primero rugido a pantallas en el tardíos @1980s, destacó para su impulso-alimentado, primero-conducción de persona y *rollercoaster-gustar pistas de cielo empaquetaron con rampas, vacíos y *drawbridges—la clase de *sheer gotas y física temeraria que habría sido fatal en vida real. (Continúa LEER)"
+      "title": "Coche de truco *Racer - *Geoff *Crammond *awesome Truco *racer coge un navegador revisión basada vía *AI/*Brimerland",
+      "description": "El truco Automovilístico *Racer vía el Coche de Truco *Racer .El sitio web neto ha aterrizado como sorpresa *remake de *Geoff *Crammond 1989 *Amiga clásico, cortesía de desarrollador *AI y *Brimerland. Cuándo el original primero rugido a pantallas en el tardíos @1980s, destacó para su impulso-alimentado, primero-conducción de persona y *rollercoaster-gustar pistas de cielo empaquetaron con rampas, vacíos y *drawbridges—la clase de *sheer gotas y física temeraria que habría sido fatal en vida real. (Continúa LEER)"
     },
     {
       "title_original": "Lionheart - One of the finest Amiga platformers ever is getting an impressive PC remake",
@@ -102,7 +124,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "La Leyenda De *Kyrandia 2 - La Mano de Destino - Una Aventura increíble por *Westwood los estudios viene al *Amiga *AGA vía *AI/*CFOU!",
-      "description": "*Westwood Estudios' punto clásico-y-aventura de clic La Leyenda de *Kyrandia 2: La Mano de Destino tiene *unofficially sido *ported con *AI asistencia al *Commodore *Amiga gracias a *EAB miembro de personal *CFOU!. Fresco fuera envolviendo arriba de Tierras de Lore *AGA y ahora *Kyrandia 2, el tercer juego en la serie está tachado arriba de próximo. Porque *Kyrandia 2 acciones estructuras de lima similar y un casi idénticos *scripting motor a Tierras de Lore, *CFOU! Planes a reutilización mucho de aquel existiendo *groundwork para traer la serie entera encima. Sólo como su proyecto anterior, el desarrollo chutó fuera por coger el *intro las secuencias que corren del PC original #CD ventajas junto a un laborables *mus"
+      "description": "*Westwood Estudios' punto clásico-y-aventura de clic La Leyenda de *Kyrandia 2: La Mano de Destino ha *unofficially sido *ported con *AI asistencia al *Commodore *Amiga gracias a *EAB miembro de personal *CFOU!. Fresco fuera envolviendo arriba de Tierras de Lore *AGA y ahora *Kyrandia 2, el tercer juego en la serie está tachado arriba de próximo. Porque *Kyrandia 2 acciones estructuras de lima similar y un casi idénticos *scripting motor a Tierras de Lore, *CFOU! Planes a reutilización mucho de aquel existiendo *groundwork para traer la serie entera encima. Sólo como su proyecto anterior, el desarrollo chutó fuera por coger el *intro las secuencias que corren del PC original #CD ventajas junto a un laborables *mus"
     },
     {
       "title_original": "R-TYPE II - The latest Sviru 50FPS AGA enhancement patch, and it's for a brilliant Shoot 'em up classic!",
@@ -146,7 +168,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "*Xbox Clásico *Halo Viene al *Sega *Dreamcast, con una Poca Ayuda de *AI",
-      "description": "\"*Halo No fue fácil a portuario al *Dreamcast\". *JiltedValkyrie / Mayo de esmeralda ha liberado su *Dreamcast puerto de *Halo: el combate Evolucionó , justo a tiempo para Navidad. *Powered Por el *KallistiOS motor, este puerto sigue el *OpenCE *decompilation del original y viene con las herramientas para leer vuestro originales *Xbox discos – #ninguno limas de juego están incluidas. Leído la prenda llena en timeextension.com"
+      "description": "\"*Halo No fue fácil a portuario al *Dreamcast\". *JiltedValkyrie / Mayo de esmeralda ha liberado su *Dreamcast puerto de *Halo: el combate Evolucionó , justo a tiempo para Navidad. *Powered Por el *KallistiOS motor, este puerto sigue el *OpenCE *decompilation del original y viene con las herramientas para leer vuestro originales *Xbox discos – #ninguno limas de juego son incluyó. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Retro-Access SCART – SCART Coax Cables",
@@ -201,7 +223,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "*Flink *AGA Realzado - Un de mi todos cronometran favoritos *platformers coge un *Amiga 50*fps parche y más vía *AI/*MrDig",
-      "description": "Bien esto es sumo noticioso especialmente con seguidores de tiempo largo del juego gustan yo, como desarrollador *MrDig ha sólo liberó la primera complexión de *Flink *AGA Realzado, el cual está basado en un juego que era originalmente lanzado por *Psygnosis para el *Amiga *CD32 espalda en 1994 y más tarde el *Sega *Mega Paseo. Este parche saca la #panel de estado superior así que los niveles vibrantes llenan la pantalla entera, trae sobre el animado *intro del *Sega versión de CD, y añade ambas música apropiada y un experimental 50*fps modo al *WHDLoad emisión. Aparte de estos bienvenido *upgrades, el *gameplay, gráfico original, y diseños de nivel quedan completamente *untouched. (Continúa LEER)"
+      "description": "Bien esto es sumo noticioso especialmente con seguidores de tiempo largo del juego gustan yo, como desarrollador *MrDig ha sólo liberó la primera complexión de *Flink *AGA Realzado, el cual está basado en un juego que era originalmente lanzado por *Psygnosis para el *Amiga *CD32 atrás en 1994 y más tarde el *Sega *Mega Paseo. Este parche saca la #panel de estado superior así que los niveles vibrantes llenan la pantalla entera, trae sobre el animado *intro del *Sega versión de CD, y añade ambas música apropiada y un experimental 50*fps modo al *WHDLoad emisión. Aparte de estos bienvenido *upgrades, el *gameplay, gráfico original, y diseños de nivel quedan completamente *untouched. (Continúa LEER)"
     },
     {
       "title_original": "Batman NES remaster is coming to the PC via AI/KCGames Studio",
@@ -256,7 +278,7 @@
       "source": "GBAtemp",
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Cambio 2 *homebrew entorno *kaiHEN coge su 1.0.0 emisión",
-      "description": "*kaiHEN 1.0.0 es fuera ahora para *jailbroken Cambio 2 consolas. La adición principal a esta primera emisión de hito te salvará muchísima retomando. El *homebrew entorno y mínimo hecho de encargo *firmware puede ahora *reload él y su *plugins mientras la consola está corriendo - una característica los créditos de proyecto a un desarrollador llamaron *Malev. Todavía necesitarás retomar una vez cuándo primero instalas una versión que lo apoya. El *homebrew la carta ha sido *redesigned para mirar más como el Cambio 2 propio y puede..."
+      "description": "*kaiHEN 1.0.0 es fuera ahora para *jailbroken Cambio 2 consolas. La adición principal a esta primera emisión de hito te salvará muchísima retomando. El *homebrew entorno y costumbre mínima *firmware puede ahora *reload él y su *plugins mientras la consola está corriendo - una característica los créditos de proyecto a un desarrollador llamaron *Malev. Todavía necesitarás retomar una vez cuándo primero instalas una versión que lo apoya. El *homebrew la carta ha sido *redesigned para mirar más como el Cambio 2 propio y puede..."
     },
     {
       "title_original": "My Arcade Has Been Teasing Classic Controller Designs over the Holidays and ahead of CES",
@@ -278,7 +300,7 @@
       "source": "Time Extension",
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "El Retrasado *PasocomMini PC-8801 Sigue en Desarrollo, la actualización que Entra enero",
-      "description": "PC *EightyLate. *Dempa *Shimbun recreación de miniatura del ordenador japonés clásico, el *NEC PC-8801*mkⅡ*SR, ha sido retrasado para un tercer tiempo, según Twitter de la empresa/X cuenta (como *spotted por *Gosokkyu ) El *PasocomMini PC-8801*mkⅡ*SR era originalmente anunciado en mayo 2024 y está diseñado como 1/4 recreación de *NEC PC-8801 *mkIISR — el clásico 80*s ordenador que vio la emisión de varios juegos japoneses altamente influyentes como *Ys , *Xanadu, *R-Tipo , y *Popful Correo. Leído la prenda llena en timeextension.com"
+      "description": "PC *EightyLate. *Dempa *Shimbun recreación de miniatura del ordenador japonés clásico, el *NEC PC-8801*mkⅡ*SR, ha sido retrasado para un tercer tiempo, según Twitter de la empresa/X cuenta (como *spotted por *Gosokkyu ) El *PasocomMini PC-8801*mkⅡ*SR era originalmente anunciado en mayo 2024 y está diseñado como 1/4 recreación de *NEC PC-8801 *mkIISR — el clásico 80*s ordenador que vio la emisión de varios juegos japoneses altamente influyentes gusta *Ys , *Xanadu, *R-Tipo , y *Popful Correo. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Marble Madness - Now running at an almost flawless 25fps on a basic Amiga 500 with only 512K of chip RAM",
@@ -333,7 +355,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "BLAZE REGRESOS - asno de Chut en este nuevo luchando juego de Rick *BZH",
-      "description": "Desarrollador Rick *BzH ha lanzado a través de escozor *io, Blaze Regresos, un original un-el jugador que lucha el juego desarrollado para el *Commodore *Amiga 500. Dibujando inspiración de la época dorada de arcada *brawlers, el juego trae esto 16-mordió combate *brawler al *Commodore hardware a través de seis fases distintas. Creado en Francia por bate-'*em-arriba seguidor Rick *BzH como unas Calles oficiosas de secuela de Rabia, los pares de emisión libres mano hecha de encargo-*crafted carácter *sprites y fondos con una banda sonora original por Moción Morada a *hopefully captura un auténtico *retro la arcada siente. (Continúa LEER)"
+      "description": "Desarrollador Rick *BzH ha lanzado a través de escozor *io, Blaze Regresos, un original un-el jugador que lucha el juego desarrollado para el *Commodore *Amiga 500. Dibujando inspiración de la época dorada de arcada *brawlers, el juego trae esto 16-mordió combate *brawler al *Commodore hardware a través de seis fases distintas. Creado en Francia por bate-'*em-arriba seguidor Rick *BzH como unas Calles oficiosas de secuela de Rabia, los pares de emisión libres mano hecha de encargo-*crafted carácter *sprites y fondos con una banda sonora original por Moción Morada a *hopefully captar un auténtico *retro la arcada siente. (Continúa LEER)"
     },
     {
       "title_original": "Indiana Jones and the Last Crusade – Amiga AGA Enhanced Edition with 256 colours!",
@@ -344,7 +366,7 @@
       "source": "Indie Retro News",
       "category": "RETRO / INDEPENDIENTES",
       "title": "Indiana Jones y la Última Cruzada – *Amiga *AGA Edición Realzada con 256 colores!",
-      "description": "Otro *Amiga la historia noticiosa y él es ni siquiera el año nuevo todavía! Tan *thall72 ha liberado Indiana Jones y la Última Cruzada – *Amiga *AGA Edición Realzada, finalmente trayendo el *lush 256-pintar *visuals y CD banda sonora de Japón 1990 *FM emisión de Ciudades a *Commodore *Amiga *AGA. Atrás en 1989, *Amiga los dueños sólo cogían la ediciónde32 colores de la aventura gráfica, dejando la versión más rica cerró a en el extranjero hardware para décadas. Más que envolver el juego en un emulador, *thall72 construido un motor dedicado de arañazo en C y asamblea, así que el lleno *globetrotting búsqueda—de *Barnett Universidad y el *Venice catacumbas a través de Castillo *Brunwald, Berlín, el *Z"
+      "description": "Otro *Amiga la historia noticiosa y él es ni siquiera el año nuevo todavía! Tan *thall72 ha liberado Indiana Jones y la Última Cruzada – *Amiga *AGA Edición Realzada, finalmente trayendo el *lush 256-pintar *visuals y CD banda sonora de Japón 1990 *FM emisión de Ciudades a *Commodore *Amiga *AGA. Atrás en 1989, *Amiga los dueños sólo cogían la ediciónde32 colores de la aventura gráfica, dejando la versión más rica cerró a en el extranjero hardware para décadas. Más que envolver el juego en un emulador, *thall72 construyó un motor dedicado de arañazo en C y asamblea, así que el lleno *globetrotting búsqueda—de *Barnett Universidad y el *Venice catacumbas a través de Castillo *Brunwald, Berlín, el *Z"
     },
     {
       "title_original": "The Maze of Galious - Konami's 1987 MSX classic (Knightmare II) comes to the Amiga 500 via AI/Peppe74",
@@ -367,17 +389,6 @@
       "category": "RETRO / CREATIVIDAD CASERA",
       "title": "CD de Motor del PC *RPG La Leyenda de *Xanadu II Recibe Años de Traducción de Seguidor ingleses en el Haciendo",
       "description": "Olivia sería orgullosa. Un equipo de traducción del seguidor ha liberado un inglés *localisation parche para el Motor de PC CD aventura de fantasía La Leyenda de *Xanadu II . El parche, el cual es disponible de descargar de *GitLab , ha sido sobre una década en el haciendo y trae texto traducido plenamente, cartas, y diálogo al 1995 *RPG. Originalmente desarrollado por *RPG veterano *Falcom, La Leyenda de *Xanadu II tiene lugar tres años después de los casos de su 1994 predecesor y sigue héroes *Aerios y *Deimos como ellos viaje el hemisferio que busca su amigo perdido *Lykos. *Ambushed Por una fiesta de jinetes de dragón, los protagonistas pronto se encuentran *embroiled en un *n"
-    },
-    {
-      "title_original": "Best of 2026: 'A Rare Piece of Brazilian Video Game History' - How Capcom's Sega-Powered 'Slip Stream' Almost Starred Ayrton Senna",
-      "description_original": "\"It’s a shame it had such a small distribution\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! As someone who covers retro games for a living, I find myself constantly on the lookout for lesser-known titles with fascinating stories to delve into. And Slip Stream definitely fits that bill. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/features/best-of-2026-a-rare-piece-of-brazilian-video-game-history-how-capcoms-sega-powered-slip-stream-almost-starred-ayrton-senna",
-      "date": "2026-12-29T12:00:00+00:00",
-      "image": "https://images.timeextension.com/0588a73bf42ee/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Más de 2026: 'Una Pieza Rara de Historia de Videojuego brasileño' - Cómo *Capcom' *Sega-*Powered Corriente de labio' Ayrton Protagonizado Casi *Senna",
-      "description": "\" Es una vergüenza tuvo #un distribución tan pequeña\". No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! Como alguien quién cubre *retro juegos para un vivientes, me encuentro constantemente en el vigía para menor-títulos sabidos con *fascinating historias a *delve a. Y Corriente de Resbalón sin duda cabe que factura. Leído la prenda llena en timeextension.com"
     },
     {
       "title_original": "Steamgrator lets you play Steam games on your Switch 2 using Wine",
@@ -509,7 +520,7 @@
       "source": "RetroRGB",
       "category": "HARDWARE / MODIFICACIONES",
       "title": "Burro *Kong “DX” Seguidor *Remaster",
-      "description": "Desarrollador Marc Robledo ha sólo liberó un *re-*colorized versión de Burro de Game Boy *Kong. Mientras el juego era originalmente liberado con cuatro hecho de encargo *Super Bordes de Game Boy, este “*remaster” lo expande a la paleta de color llena del Color de Game Boy. Marc parece como el perfecto *dev para el trabajo, como tienen una historia […]"
+      "description": "Desarrollador Marc Robledo ha sólo liberó un *re-*colorized versión de Burro de Game Boy *Kong. Mientras el juego era originalmente liberado con cuatro hecho de encargo *Super Bordes de Game Boy, esto “*remaster” lo expande a la paleta de color llena del Color de Game Boy. Marc parece como el perfecto *dev para el trabajo, como tienen una historia […]"
     },
     {
       "title_original": "Load 2600+, 7800+ Games via USB",
@@ -556,17 +567,6 @@
       "description": "Más temprano este mes cubrimos 3*ds-*nx, una herramienta que turnos vuestro propios 3*DS juegos a aplicaciones de Cambio nativo. Ahora otro proyecto está tomando una aproximación ligeramente diferente, con costumbre de puertos construyó un juego a la vez. *Starboard, por miembro @*starboard, lanzó encima diciembre 15.º y trae *Super Mario 3D Tierra y La Leyenda de Zelda: Un Enlace Entre Mundos al Cambio. Ambos juegos corridos en 1080*p *docked y 720*p de mano y objetivo 60*fps sin cualquier *overclock. El dos 3*DS las pantallas han sido combinadas a un..."
     },
     {
-      "title_original": "mGBA 0.11.0 adds game forwarders for 3DS and Vita and more",
-      "description_original": "The Game Boy Advance emulator mGBA has had a major new release more than four years after version 0.10.0 dropped. Version 0.11.0 arrives with roughly 1,500 changes and while the developer says many of those are behind the scenes code cleanup, there's still plenty to get excited about. The biggest addition is support for forwarders on 3DS and Vita. This desktop tool puts a single game icon on the consoles home screen and opens that title straight into mGBA and the game. You can also...",
-      "url": "https://gbatemp.net/news/mgba-0-11-0-adds-game-forwarders-for-3ds-and-vita-and-more.687935/",
-      "date": "2026-12-25T12:00:08+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687935.jpg?v=1798128035",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*mGBA 0.11.0 añade juego *forwarders para 3*DS y Vita y más",
-      "description": "El emulador de Avance del Game Boy *mGBA ha tenido una emisión nueva importante más de cuatro años después de que versión 0.10.0 cayó. Versión 0.11.0 llega con aproximadamente 1,500 cambios y mientras el desarrollador dice muchos de aquellos es detrás del código de escenas *cleanup, hay abundancia quieta para apasionarse aproximadamente. La adición más grande es apoyo para *forwarders encima 3*DS y Vita. Este *desktop la herramienta pone un icono de juego solo en la pantalla de casa de las consolas y abre que título directamente a *mGBA y el juego. Puedes también..."
-    },
-    {
       "title_original": "OSSC Composite & S-Video Support Updated",
       "description_original": "Developer manfredi90 has just posted an update to his alternate firmware for the original OSSC that adds composite and S-Video support. This update improves compatibility with all displays and capture cards, including CRT’s. If you’re already using it, definitely update to this version. And if you’re not familiar with this project, please check out the […]",
       "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
@@ -578,58 +578,58 @@
       "description": "Desarrollador *manfredi90 ha sólo *posted una actualización a suyo alternar *firmware para el original *OSSC aquello añade *composite y *S-apoyo de Vídeo. Esta actualización mejora compatibilidad con todas las exposiciones y cartas de captura, incluyendo *CRT es. Si ya estás utilizándolo, sin duda actualizar a esta versión. Y si no eres familiar con este proyecto, complacer control fuera del […]"
     },
     {
-      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 91 0",
+      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 96 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-mustardos-muos-2612-supernova-installer-console-portable-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 91 0",
+      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 96 0",
       "description": ""
     },
     {
-      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 81 0",
+      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 90 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/armsx2-31-double-ecran-87-jeux-ps2-android-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 81 0",
+      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 90 0",
       "description": ""
     },
     {
-      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 61 0",
+      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 65 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/commodore-64-emulateur-sans-rom-mc64-universite-munich-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 61 0",
+      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 65 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 73 0",
+      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 84 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/mega-man-ii-game-boy-rockman-world-2-improvement-patch-35-ans-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 73 0",
+      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 84 0",
       "description": ""
     },
     {
-      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 129 0",
+      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 131 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/dolphin-2612-android-raccourcis-adreno-shaders-crt-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 129 0",
+      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 131 0",
       "description": ""
     },
     {
