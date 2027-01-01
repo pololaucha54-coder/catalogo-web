@@ -1,10 +1,87 @@
 {
-  "updated_at": "2027-01-01T10:27:45.989186+00:00",
+  "updated_at": "2027-01-01T19:12:55.011374+00:00",
   "language": "es",
-  "count": 58,
+  "count": 55,
   "sources_checked": 5,
   "errors": [],
   "news": [
+    {
+      "title_original": "Best of 2026: The Making of The Elder Scrolls II - Daggerfall - 'The Next Thing I Know, I'm Building One of the Largest Procedurally Generated Games Ever'",
+      "description_original": "We take a look at the history of Bethesda's groundbreaking, yet flawed, RPG classic. No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! The Elder Scrolls is arguably one of the most successful and recognisable video game franchises of all time, sitting alongside other industry juggernauts such as Grand Theft Auto , Fallout , and Red Dead Redemption . But it wasn't always this way. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/features/best-of-2026-the-making-of-the-elder-scrolls-ii-daggerfall-the-next-thing-i-know-im-building-one-of-the-largest-procedurally-generated-games-",
+      "date": "2027-01-01T18:00:00+00:00",
+      "image": "https://images.timeextension.com/e46df11095676/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Más de 2026: El Haciendo de Los Rollos Grandes II - *Daggerfall - 'La Cosa Próxima Sé, estoy Construyendo Un del más Grande *Procedurally Generó Juegos Ever'",
+      "description": "Tomamos un cariz en la historia de *Bethesda *groundbreaking, todavía defectuoso, *RPG clásico. No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! Los Rollos Grandes es *arguably uno del más exitoso y *recognisable franquicias de videojuego de todos los tiempos, sentando junto a otra industria *juggernauts como Coche de Robo Magnífico , *Fallout , y Redención Muerta Roja . Pero no fue siempre de este modo. Leído la prenda llena en timeextension.com"
+    },
+    {
+      "title_original": "ReAdvance is a custom firmware that transforms your handheld into a GBA",
+      "description_original": "As a forum, I'd like to think we share a certain fondness for the Game Boy Advance. Beyond being our roots, it's a system that really does encompass a fantastic era of gaming, with so many iconic titles still being recommended today. There's a bunch of ways to play them now, with 3:2 aspect ratio handhelds being among the best for those seeking out a more authentic experience. There's a remarkable number of ways these handhelds can be tweaked, and for those wanting a handheld solely for GBA...",
+      "url": "https://gbatemp.net/news/readvance-is-a-custom-firmware-that-transforms-your-handheld-into-a-gba.688302/",
+      "date": "2027-01-01T16:42:41+00:00",
+      "image": "https://gbatemp.net/data/news/lead/688302.jpg?v=1798821761",
+      "source": "GBAtemp",
+      "category": "TRUCOS Y CREATIVIDAD CASERA",
+      "title": "*ReAdvance Es un hecho de encargo *firmware aquello transforma vuestro de mano a un *GBA",
+      "description": "Como foro, me gustarían pensar nosotros comparte un seguro *fondness para el Avance de Game Boy. Más allá siendo nuestras raíces, es un sistema que realmente abarca una era fantástica de *gaming, con tantos títulos icónicos todavía siendo recomendados hoy. Hay un ramo de maneras de tocarles ahora, con 3:2 proporción de aspecto *handhelds siendo entre el mejor para aquellos buscando fuera de una experiencia más auténtica. Hay un número notable de maneras estos *handhelds puede ser *tweaked, y para aquellos queriendo un de mano sólo para *GBA..."
+    },
+    {
+      "title_original": "Roguecraft DX Brings Its Isometric Isolation to Sega Dreamcast",
+      "description_original": "Physical release coming in 2027. In a wonderful piece of news for the Dreamcast community, publisher Thalamus Limited has announced that its award-winning roguelike, Roguecraft DX , is now playable on Sega's long-discontinued but still much-loved platform. Developed by Badger Punch Games and released for the Commodore Amiga in 2024, before later being ported to PC and Evercade , Roguecraft DX is an updated revision of the classic Rogue titles of yore, tasking a party of players to explore the seemingly endless catacombs of a procedurally generated dungeon, utilising strategy, skill, and a healthy dose of luck to survive a barrage of monsters, mutants, and deadly traps. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2027/01/roguecraft-dx-brings-its-isometric-isolation-to-sega-dreamcast",
+      "date": "2027-01-01T16:00:00+00:00",
+      "image": "https://images.timeextension.com/52f6bee9611eb/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "*Roguecraft #Dx Trae Su Aislamiento Isométrico a *Sega *Dreamcast",
+      "description": "La emisión física que entra 2027. En una pieza maravillosa de noticioso para el *Dreamcast comunidad, Tálamo de editor Limitado ha anunciado que su galardonado *roguelike, *Roguecraft DX , es ahora *playable en *Sega largo-interrumpido pero todavía #programamuchoquerida. Desarrollado por Juegos de Perforadora del Tejón y liberados para el *Commodore *Amiga en 2024, antes de que más tarde siendo *ported a PC y *Evercade , *Roguecraft DX es una revisión actualizada del clásico *Rogue títulos de *yore, *tasking una fiesta de jugadores para explorar las catacumbas según parece inacabables de un *procedurally mazmorra generada, utilizando estrategia, destreza, y una dosis sana de suerte para sobrevivir una lluvia de monstruos,"
+    },
+    {
+      "title_original": "240p Support for PlayStation 3",
+      "description_original": "Developer Gabarsolon has been working on software for jailbroken PS3’s called CRT Toolset (ps3-240p), that enables both 240p and 288p over both analog and digital outputs. It’s still in-progress and should be installed with caution, but this would allow PS1 games to finally look correct on CRT’s when played through a PS3. The latest versions […]",
+      "url": "https://retrorgb.com/240p-support-for-playstation-3.html",
+      "date": "2027-01-01T15:51:51+00:00",
+      "image": "",
+      "source": "RetroRGB",
+      "category": "HARDWARE / MODIFICACIONES",
+      "title": "240*p Apoyo para *PlayStation 3",
+      "description": "Desarrollador *Gabarsolon ha sido obrando encima software para *jailbroken *PS3 está llamado *CRT *Toolset (*ps3-240*p), aquello habilita ambos 240*p y 288*p sobre ambas salidas analógicas y digitales. Es todavía en-progreso y tendría que ser instalado con precaución, pero esto dejaría *PS1 juegos a finalmente mirar correcto en *CRT es cuándo tocado a través de un *PS3. Las versiones más tardías […]"
+    },
+    {
+      "title_original": "Random Game Saturday: Donut Dodo (N64)",
+      "description_original": "Doh-nutter. Donut Dodo is an utterly superb \"faux retro\" game that aims to deliver a tight, arcade-like experience akin to Donkey Kong – and it's easily one of my favourite titles of the past few years. I first experienced it on my Evercade system, but it has since come to a wide range of other systems, including Steam, Switch, exA-Arcadia, and even the now-defunct modern Atari VCS. Read the full article on timeextension.com",
+      "url": "https://www.timeextension.com/news/2027/01/random-game-saturday-donut-dodo-n64",
+      "date": "2027-01-01T13:00:00+00:00",
+      "image": "https://images.timeextension.com/c13722ae61a8d/small.jpg",
+      "source": "Time Extension",
+      "category": "RETRO / CREATIVIDAD CASERA",
+      "title": "Juego aleatorio sábado: Donut *Dodo (*N64)",
+      "description": "*Doh-*nutter. Donut *Dodo es un absolutamente magnífico \"*faux *retro\" juego que objetivos para entregar un estancos, experienciaestiloarcada semejante a Burro *Kong – y es fácilmente uno de mis títulos favoritos del pasados pocos años. Primero lo experimenté encima mi *Evercade sistema, pero desde entonces ha venido a una gama ancha de otros sistemas, incluyendo Vapor, Cambio, *exA-*Arcadia, e incluso el ahora-difunto moderno *Atari *VCS. Leído la prenda llena en timeextension.com"
+    },
+    {
+      "title_original": "KING OF DRAGONS - Capcom's Arcade fantasy beat 'em up comes to the Amiga 1200 via AI/sebagiova",
+      "description_original": "Capcom's 1991 arcade fantasy beat em up The King of Dragons has unofficially arrived on the Amiga 1200 as KING OF DRAGONS A1200, a release credited to sebagiova that sends players back across the kingdom of Malus to take down Gildiss and his monster horde. Alongside the original beat 'em up's level-advancement upgrades and Yoko Shimomura's score—which previously saw a 1994 Super NES port and emulated appearances in Capcom compilations—this edition rescues two enemies left dormant in the coin-op code: Stone Golems rising out of Trent Woods on stage 7 and a Gargoyle bursting from its pedestal in the castle on stage 9, giving even seasoned arcade veterans something new to swing at. (CONTINUE READING)",
+      "url": "https://www.indieretronews.com/feeds/8912655780631661829/comments/default",
+      "date": "2027-01-01T12:23:07.236000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi284BJiKDZ_KY0gsUTBcbxr91Blqcsj22zunwhpDzvzfccO8euUhDUr3E2F_3eEYCcl0aBQnDn-OU9khg2D_JxOLLM87AMBJQsPz5BmSwnpkYJMeyliHE0PV-EDTuE_eJP1XNlQErk4odWlFmrBroZQWuxV8WzMIDDRzC_ugAVNhSUWWDkMY8wQj5x0eo/s72-w426-h640-c/kinggg.jpg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "Rey DE DRAGONES - *Capcom fantasía de Arcada bate '*em arriba viene al *Amiga 1200 vía *AI/*sebagiova",
+      "description": "*Capcom 1991 fantasía de arcada bate *em arriba del Rey de Dragones ha *unofficially llegado en el *Amiga 1200 como REY DE DRAGONES *A1200, una emisión abonó a *sebagiova aquello envía jugadores atrás a través del reino de *Malus para apear *Gildiss y su horda de monstruo. Junto al original bate '*em arriba' nivel-adelanto *upgrades y *Yoko *Shimomura marcador—qué anteriormente vio un 1994 *Super *NES portuario y emuló aspectos en *Capcom recopilaciones—esta edición rescata dos enemigos dejaron *dormant en la moneda-*op código: Stone *Golems ascendiendo fuera de Trent Bosque encima fase 7 y una Gárgola que estalla de su *pedestal en el castillo encima fase 9, dando incluso condimentado *arcad"
+    },
+    {
+      "title_original": "HAPPY NEW YEAR FROM INDIE RETRO NEWS! :)",
+      "description_original": "As the calendar turns over once again, I find myself feeling deeply grateful to still carry the same spark that first lit up my life decades ago. Thinking back to the very first time I powered on a computers and consoles in the 1980s with my Atari 2600 and then the Amstrad CPC and Amiga 500, I never could have imagined that all these years later, I would still be uncovering brand-new adventures for those beloved machines—let alone sharing them with kindred spirits from every corner of the globe. (CONTINUE READING)",
+      "url": "https://www.indieretronews.com/feeds/5375572487794060508/comments/default",
+      "date": "2027-01-01T11:25:43.323000+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7w6subaRQZEf_mIqhJKw52oCskLvf2SwHyJNhea03jeGn0M1fOB8hR2UEfJ000Tb6wcmO-QQoIyEpWfcdQEFcca0ZvhuT-P86KsHa7BIvIFtt37vae3Q3f1EvOlDzEOhtmH2dUZXUpsUqtCH8LhaXwCI64zqxtt7Em3gTt1yzkVG9jYD__7o6HHffbk4/s72-w640-h160-c/image_2ddd80dd.jpeg",
+      "source": "Indie Retro News",
+      "category": "RETRO / INDEPENDIENTES",
+      "title": "AÑO NUEVO feliz DE INDIE *RETRO NOTICIOSO! :)",
+      "description": "Como los turnos de calendario encima una vez más, me encuentro sintiendo profundamente agradecido a todavía llevar la misma chispa que primero encendido arriba de mis décadas de vida hace. Pensando atrás al muy primer tiempo I *powered en unos ordenadores y consolas en el @1980s con mi *Atari 2600 y entonces el *Amstrad *CPC y *Amiga 500, nunca podría haber imaginado que todos estos años más tarde, todavía sería *uncovering marca-aventuras nuevas para aquellas máquinas amadas—dejadas sólo compartiéndoles con alcoholes de parentela de cada esquina del globo. (Continúa LEER)"
+    },
     {
       "title_original": "Kick off 2027 with 1984's Kung-Fu Taikun, now available on the Arcade Archives",
       "description_original": "There's somebody at the door. Well, It's a brand new year. Can you believe it? 2027 is here, bringing with it tremendous potential, exciting possibilities, an opportunity for fresh, new beginnings and, most importantly of all, another 52 weeks of overpriced Arcade Archives releases from the vintage gaming enthusiasts at Hamster. And week one sees 2027 kicking into high gear with the arrival of Seibu Kaihatsu rarity Kung-Fu Taikun , now available on PC and console platforms. First released in 1984, Kung-Fu Taikun is a single-screen action that operates a little like Taito classic Elevator Action , minus the... erm... Elevators. One or two players control budding kung-fu students Chen and Kimpo as they attempt to match symbols, \"Memory\"-style, located behind a series of doors. Read the full article on timeextension.com",
@@ -259,17 +336,6 @@
       "description": "\"La oportunidad es ahora\". *ColecoVision Está chutando de su año nuevo con una declaración de *intent. El clásico *gaming fabricante *posted un mensaje sucinto a sus páginas de medios de comunicación sociales que contienen su declaración de misión para 2027, *albeit uno construido con la clase de terminología que accionistas de hojas que fingen lo entendieron mientras el resto de nosotros sólo ruedan nuestros ojos. Leído la prenda llena en timeextension.com"
     },
     {
-      "title_original": "Best of 2026: The Making of Strider II - One of the Worst Sequels in Video Game History, and I Should Know - I Had to Test It",
-      "description_original": "Former Sega Champ and Tiertex tester Dan Curley tells all. No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy! The year is 1991, and I remember it like it was 35 years ago. Strider II (or Journey From Darkness: Strider Returns, if you prefer) was the first and almost last game I ever worked on in my video game development career. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/features/best-of-2026-the-making-of-strider-ii-one-of-the-worst-sequels-in-video-game-history-and-i-should-know-i-had-to-test-it",
-      "date": "2026-12-30T12:00:00+00:00",
-      "image": "https://images.timeextension.com/5fc2886c44db8/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Más de 2026: El Haciendo de *Strider II - Un de las Secuelas Peores en Historia de Videojuego, y Tendría que Saber - I Lo Tuvo que Probar",
-      "description": "Anterior *Sega *Champ y *Tiertex *tester Dan *Curley dice todo. No, no estás adoleciendo *déjà *vu – somos *reposting algunos de nuestro contenido de característica favorito del año pasado sobre el periodo de vacaciones, y esto es uno de aquellas características. Goza! El año es 1991, y recuerdo le gusta él era hace 35 años. *Strider #Ii (o Viaje De Oscuridad: *Strider Regresos, si prefieres) era el primer y casi último juego I nunca obrado encima en mi carrera de desarrollo del videojuego. Leído la prenda llena en timeextension.com"
-    },
-    {
       "title_original": "Switch 2 homebrew environment kaiHEN gets its 1.0.0 release",
       "description_original": "kaiHEN 1.0.0 is out now for jailbroken Switch 2 consoles. The main addition to this first milestone release will save you a lot of restarting. The homebrew environment and minimal custom firmware can now reload itself and its plugins while the console is running - a feature the project credits to a developer called Malev. You will still need to restart once when you first install a version that supports it. The homebrew menu has been redesigned to look more like the Switch 2's own and can...",
       "url": "https://gbatemp.net/news/switch-2-homebrew-environment-kaihen-gets-its-1-0-0-release.688194/",
@@ -281,28 +347,6 @@
       "description": "*kaiHEN 1.0.0 es fuera ahora para *jailbroken Cambio 2 consolas. La adición principal a esta primera emisión de hito te salvará muchísima retomando. El *homebrew entorno y costumbre mínima *firmware puede ahora *reload él y su *plugins mientras la consola está corriendo - una característica los créditos de proyecto a un desarrollador llamaron *Malev. Todavía necesitarás retomar una vez cuándo primero instalas una versión que lo apoya. El *homebrew la carta ha sido *redesigned para mirar más como el Cambio 2 propio y puede..."
     },
     {
-      "title_original": "My Arcade Has Been Teasing Classic Controller Designs over the Holidays and ahead of CES",
-      "description_original": "\"Just Vibes\". Manufacturer My Arcade has been feeling pretty enigmatic this festive season, and has spent the holiday weekend dropping teaser images of a series of classically styled controllers, each recalling the golden age of the coin-op era and its many a cola-stained control panel. The images, which began appearing on My Arcade's social media pages from December 23, each show cryptic, visually obscured images of controller types, including a handheld console , a six-button micro gamepad , miniature arcade controls , and even the classic \"paddle\" controller , utilised in games such as Arkanoid, Warlords , and, of course, Pong. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/my-arcade-has-been-teasing-classic-controller-designs-over-the-holidays-and-ahead-of-ces",
-      "date": "2026-12-30T10:00:00+00:00",
-      "image": "https://images.timeextension.com/c70e71285ca2f/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Mi Arcada Ha Sido *Teasing Diseños de Controlador Clásico sobre las Vacaciones y al frente de *CES",
-      "description": "\"Sólo *Vibes\". Fabricante Mi Arcada ha sido sintiendo bastante enigmático esto estación festiva, y ha pasado el fin de semana de vacaciones que cae imágenes bromistas de una serie de *classically *styled controladores, cada retirando la época dorada de la moneda-*op era y su muchos un *cola-*stained #panel de control. Las imágenes, el cual empezó parecer en las páginas de medios de comunicación sociales de Mi Arcada de diciembre 23, cada espectáculo *cryptic, *visually ocultó imágenes de tipos de controlador, incluyendo una consola de mano , un seis-botón *micro *gamepad , controles de arcada de la miniatura , e incluso el clásicos \"*paddle\" controlador , utilizado en juegos como *Arkanoid, *Warlords , y, naturalmente, *Pong. Leído el *fu"
-    },
-    {
-      "title_original": "The Delayed PasocomMini PC-8801 Is Still in Development, Update Coming in January",
-      "description_original": "PC EightyLate. Dempa Shimbun's miniature recreation of the classic Japanese computer, the NEC PC-8801mkⅡSR, has been delayed for a third time, according to the company's Twitter/X account (as spotted by Gosokkyu ) The PasocomMini PC-8801mkⅡSR was originally announced in May 2024 and is designed as a 1/4 recreation of NEC's PC-8801 mkIISR — the classic 80s computer that saw the release of several highly influential Japanese games like Ys , Xanadu, R-Type , and Popful Mail. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/the-delayed-pasocommini-pc-8801-is-still-in-development-update-coming-in-january",
-      "date": "2026-12-30T09:00:00+00:00",
-      "image": "https://images.timeextension.com/9e401faa90993/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "El Retrasado *PasocomMini PC-8801 Sigue en Desarrollo, la actualización que Entra enero",
-      "description": "PC *EightyLate. *Dempa *Shimbun recreación de miniatura del ordenador japonés clásico, el *NEC PC-8801*mkⅡ*SR, ha sido retrasado para un tercer tiempo, según Twitter de la empresa/X cuenta (como *spotted por *Gosokkyu ) El *PasocomMini PC-8801*mkⅡ*SR era originalmente anunciado en mayo 2024 y está diseñado como 1/4 recreación de *NEC PC-8801 *mkIISR — el clásico 80*s ordenador que vio la emisión de varios juegos japoneses altamente influyentes gusta *Ys , *Xanadu, *R-Tipo , y *Popful Correo. Leído la prenda llena en timeextension.com"
-    },
-    {
       "title_original": "Marble Madness - Now running at an almost flawless 25fps on a basic Amiga 500 with only 512K of chip RAM",
       "description_original": "A clever new memory patch from the YouTube channel Rob’s Stuff has given the classic 1986 Electronic Arts release of Marble Madness for the Commodore Amiga a bit of a performance push, aiming for a remarkably consistent 25fps on a stock PAL Amiga 500 with just 512K of Chip RAM. Spurred on by a challenge from our IndieRetroNews reader named MidWinter, who suspected the notoriously sluggish OCS conversion had plenty of untapped potential, Rob Brooks dove into the code to iron out its erratic performance—which previously hovered around 16fps and frequently dipped as low as 12fps. By reworking how the Motorola 68000 shares its workload, optimising Copper timing for screen refreshes, and cleverly freeing up an extra 40 KiB of memory for audio, the patch transforms the notorious arcade port into a far smoother experience without needing any expansion memory. (CONTINUE READING)",
       "url": "https://www.indieretronews.com/feeds/7863940659489784229/comments/default",
@@ -312,28 +356,6 @@
       "category": "RETRO / INDEPENDIENTES",
       "title": "Locura de mármol - Ahora corriendo en un casi impecable 25*fps en un básico *Amiga 500 con único 512*K de RAM de chip",
       "description": "Un parche de memoria nuevo listo del canal de YouTube/Youtube el material de Rob ha dado el clásicas 1986 Artes Electrónicas emisión de Locura de Mármol para el *Commodore *Amiga un poco de un empujón de actuación, apuntando para un extraordinariamente compatible 25*fps en un COLEGA accionario *Amiga 500 con justo 512*K de RAM de Chip. Espoleado encima por un reto de nuestro *IndieRetroNews el lector nombró *MidWinter, quién sospechó el notoriamente *sluggish *OCS la conversión tuvo abundancia de *untapped potencial, Rob Brooks buceó al código para planchar fuera de su *erratic actuación—qué anteriormente cercado alrededor 16*fps y frecuentemente metido tan abajo como 12*fps. Por *reworking cómo el *Motorola 68000 acciones su *workload, *optimisin"
-    },
-    {
-      "title_original": "Best of 2026: The SuperStation One Is Our Pick for the Best Retro Hardware of 2026",
-      "description_original": "Taki Udon's FPGA wonder tops the list. It's been quite a year when it comes to retro-focused hardware releases, so picking just one product as the 'best' of the past 12 months is tricky – but I'm pretty confident that the Taki Udon's superb SuperStation One ticks all of the boxes. Sure, it's based on preexisting tech – namely the MiSTer FPGA project, which has been running for a good few years now – but the SuperStation One has enough secret sauce to make it stand out as a unique piece of hardware in its own right. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/features/best-of-2026-the-superstation-one-is-our-pick-for-the-best-retro-hardware-of-2026",
-      "date": "2026-12-29T17:00:00+00:00",
-      "image": "https://images.timeextension.com/8d8086b7942e1/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "Más de 2026: El *SuperStation Uno Es Nuestro Elegir para el Mejor *Retro Hardware de 2026",
-      "description": "*Taki *Udon *FPGA la maravilla corona la lista. Está sido bastante un año cuándo viene a *retro-emisiones de hardware enfocado, así que eligiendo sólo un producto como el 'mejor' del pasado 12 meses es delicados – pero soy bastante seguro que el *Taki *Udon magnífico *SuperStation Uno *ticks todo de las cajas. Seguro, está basado en *preexisting tecnología – concretamente el *MiSTer *FPGA proyecto, el cual ha sido estando en cartelera un bueno pocos años ahora – pero el *SuperStation Uno tiene bastante salsa secreta para hacer destaca como pieza única de hardware en su derecho propio. Leído la prenda llena en timeextension.com"
-    },
-    {
-      "title_original": "Water-Retaining Weirdo 'Guzzler' Makes a Splash with an Arcade Archives 2 Update",
-      "description_original": "Warning: Contains Alcohol Use. Another simplistic, super-formative coin-op has been given a much-needed, honest, ninth-generation update, courtesy of the fine folk at Hamster. Originally added to the Arcade Archives way back in 2021, Tehkan Electronics' Guzzler is now available on PS5, PC, Xbox Series, and Nintendo Switch 2. Released in 1983 as part of the flurry of post- Pac-Man maze games, Guzzler tasks the titular lil' dude with attempting to extinguish a plethora of fiery infernos tearing up the game's 30 stages. This is achieved by sucking up water puddles before turning Guzzler into a living extinguisher, albeit one that wouldn't be found under the ring during a circa-1999 Hardcore Match. Always one for drinking on the job, Guzzler can pick up a cheeky cocktail to, inexplicably, freeze fires in place while replenishing his health. Ok, 1983. Read the full article on timeextension.co",
-      "url": "https://www.timeextension.com/news/2026/12/water-retaining-weirdo-guzzler-makes-a-splash-with-an-arcade-archives-2-update",
-      "date": "2026-12-29T14:30:00+00:00",
-      "image": "https://images.timeextension.com/9bbe7a59b7de5/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "QueRetieneagua *Weirdo '*Guzzler' Marcas un *Splash con unos Archivos de Arcada 2 Actualización",
-      "description": "Aviso: Contiene Uso de Alcohol. Otro simplista, *super-moneda formativa-*op ha sido dado un mucho-necesitado, sincero, noveno-actualización de generación, cortesía del bien *folk en Hámster. Originalmente añadido a la manera de Archivos de la Arcada atrás en 2021, *Tehkan Electrónica' *Guzzler es ahora disponible en *PS5, PC, *Xbox Serie, y Cambio de Nintendo 2. Liberado en 1983 como parte del *flurry de poste- *Pac-Hombre *maze juegos, *Guzzler tareas el *titular *lil' *dude con intentar para extinguir un *plethora de *fiery *infernos desgarrando arriba de las 30 fases del juego. Esto está conseguido por chupar arriba charcos de agua antes de girar *Guzzler a un extintor viviente, *albeit uno aquello no sería *fou"
     },
     {
       "title_original": "ZX-Umbra - This ZX Spectrum Elite inspiration will blow your mind!",
@@ -378,17 +400,6 @@
       "category": "RETRO / INDEPENDIENTES",
       "title": "El *Maze de *Galious - *Konami 1987 *MSX clásico (*Knightmare II) viene al *Amiga 500 vía *AI/*Peppe74",
       "description": "*Peppe74 Ha convertido sobre *Konami 1987 *MSX clásico El *Maze de *Galious (*Knightmare II) al *Commodore *Amiga en un seguidor fiel-la conversión hecha desarrolló para correr en un accionario *Amiga 500 con justo 512 *KB de RAM de Chip. Según el creador, el proyecto *statically *recompiles el original *Z80 lógica de juego a 68000 código mientras reconstruyendo el gráfico, sonido, controles, y cartas para hacerlo tan cuidadosos como posibles. Regreso de jugadores al *sprawling, castillo interconectado a través de 10 mundos para abordar trampas, secretos, y Demonios Sumos en una misión de rescate para su hijo, Pampas. (Continúa LEER)"
-    },
-    {
-      "title_original": "PC Engine CD RPG The Legend of Xanadu II Receives English Fan Translation Years in the Making",
-      "description_original": "Olivia would be proud. A fan translation team has released an English localisation patch for the PC Engine CD fantasy adventure The Legend of Xanadu II . The patch, which is available to download from GitLab , has been over a decade in the making and brings fully translated text, menus, and dialogue to the 1995 RPG. Originally developed by RPG veteran Falcom, The Legend of Xanadu II takes place three years after the events of its 1994 predecessor and follows heroes Aerios and Deimos as they journey the hemisphere searching for their lost friend Lykos. Ambushed by a party of dragon riders, the protagonists soon find themselves embroiled in a new adventure that blends top-down exploration with tense, side-scrolling boss battles. The sequel is renowned for its epic score, classic anime style, and fun sprite design. Read the full article on timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/pc-engine-cd-rpg-the-legend-of-xanadu-ii-receives-english-fan-translation-years-in-the-making",
-      "date": "2026-12-29T13:00:00+00:00",
-      "image": "https://images.timeextension.com/20e9f61849348/small.jpg",
-      "source": "Time Extension",
-      "category": "RETRO / CREATIVIDAD CASERA",
-      "title": "CD de Motor del PC *RPG La Leyenda de *Xanadu II Recibe Años de Traducción de Seguidor ingleses en el Haciendo",
-      "description": "Olivia sería orgullosa. Un equipo de traducción del seguidor ha liberado un inglés *localisation parche para el Motor de PC CD aventura de fantasía La Leyenda de *Xanadu II . El parche, el cual es disponible de descargar de *GitLab , ha sido sobre una década en el haciendo y trae texto traducido plenamente, cartas, y diálogo al 1995 *RPG. Originalmente desarrollado por *RPG veterano *Falcom, La Leyenda de *Xanadu II tiene lugar tres años después de los casos de su 1994 predecesor y sigue héroes *Aerios y *Deimos como ellos viaje el hemisferio que busca su amigo perdido *Lykos. *Ambushed Por una fiesta de jinetes de dragón, los protagonistas pronto se encuentran *embroiled en un *n"
     },
     {
       "title_original": "Steamgrator lets you play Steam games on your Switch 2 using Wine",
@@ -455,28 +466,6 @@
       "category": "TRUCOS Y CREATIVIDAD CASERA",
       "title": "Nuevo *PS5 *homebrew *PSWloader trae Ventanas 11 a la consola",
       "description": "*PSWloader Es un nuevo *PS5 *payload de desarrollador *mr-Nativo que botas Ventanas accionarias 11 directamente en el hardware de la consola, sin la máquina virtual implicó. Carga un hecho de encargo *UEFI *firmware, el cual entonces empieza la #Gerente de Bota de Ventanas normal, así que acabas correr las Ventanas regulares 11 de ISO oficial de Microsoft en un *jailbroken *PS5. Las Ventanas *kernel él queda *untouched y *PatchGuard estancias encima. El *PS5-vidas de obra concreta en el *firmware, el *ACPI mesas y un conjunto de #motor hechas de encargo..."
-    },
-    {
-      "title_original": "Prince of Persia - A brilliant albeit highly challenging classic comes to the GX4000 via AI/Ixien",
-      "description_original": "Ixien has brought Broderbund’s unforgiving classic Prince of Persia over to the Amstrad GX4000, finally cracking a conversion puzzle that sat on the shelf for years. While an Amstrad CPC to GX4000 port had long been talked about, the game’s strict one-hour real-time clock meant a basic patch or level select would have broken the tension—so without proper saving, the project stayed on ice atleast until now. Hardware support from PicoGX changed the equation, turning what would have been a bare-bones wrap into a full overhaul that can be seen in the video below. (CONTINUE READING)",
-      "url": "https://www.indieretronews.com/feeds/686548990730555280/comments/default",
-      "date": "2026-12-28T13:37:55.668000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg10S9B5Gn2YVWrlM922Ry-_-omXwWdE0DJwCiVWVDSyWUG1QUWuTovpyjJDCSgxXTEZEGb9oykCyOCmCiY52oI9KMW7Kuo9slncQo40juwoasScxIHOzJerILzANI9Sd1pKElVB2mxJ0ZRQu5AJU1vBfI6UQSiMtZwuOmc9g9qCBdwxCCDztztn94SDmw/s72-w640-h400-c/PRINCE.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "Príncipe de Persia - Un brillante *albeit altamente desafiando clásico viene al *GX4000 vía *AI/*Ixien",
-      "description": "*Ixien Ha traído *Broderbund *unforgiving Príncipe clásico de Persia encima al *Amstrad *GX4000, finalmente agrietando un rompecabezas de conversión que sentado en la balda para años. Mientras un *Amstrad *CPC a *GX4000 el puerto mucho tiempo había sido hablado aproximadamente, el juego estricto un-hora relojdetiempo real significó un parche básico o el nivel seleccionan habría roto la tensión—tan sin ahorro apropiado, el proyecto se quedó encima hielo *atleast hasta que ahora. Apoyo de hardware de *PicoGX cambiado la ecuación, girando qué habría sido un *bare-los huesos envuelven a una revisión llena que puede ser visto en el vídeo abajo. (Continúa LEER)"
-    },
-    {
-      "title_original": "Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!",
-      "description_original": "Snow-Team has unveiled VOID LANCER 3, a brand-new horizontal shoot 'em up scheduled to launch in January 2027 for the Commodore Amiga 1200. Following up two earlier Commodore 64 entries, the single-player AGA title is built to run at 50 frames per second in PAL on a completely stock A1200 with 2 MB of Chip RAM, requiring no accelerators, expansions, or extra memory. Players pilot a lone ship across eight distinct worlds—from a living hive and a bone foundry to lava seas, frozen nights, ruined deserts, the ocean abyss, a flooded gorge, and finally into space toward a hatching Moon—blasting through destructible walls of web, magma, and ice while customizing five weapon systems across three styles each before every stage. (CONTINUE READING)",
-      "url": "https://www.indieretronews.com/feeds/6169574913049729207/comments/default",
-      "date": "2026-12-28T13:11:59.382000+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOZeXiEgN7lK5o5DrlInjx8HN0i7Cx1jj6IjnkgKslm6pQidEB2-cC9PCJNuCBBHW25WtOjnNFOs0ZPHgCdxBEUcfyX0r1hqU2pVULdGoMMj2pVSNzpTgOwNph31BHnGsbKT2naZi1kAnRA21EzxCr1Z-lCQqH-GPI1Tn8U43MVazWNE9uzQ6vxpbMnsE/s72-w640-h456-c/void.jpg",
-      "source": "Indie Retro News",
-      "category": "RETRO / INDEPENDIENTES",
-      "title": "*Void *Lancer - Esto *upcoming *Commodore *Amiga Brote '*em arriba vía *AI/Equipo de Nieve mira bastante decente!",
-      "description": "Snow-el equipo ha descubierto *VOID *LANCER 3, una marca-brote horizontal nuevo '*em arriba planificado para lanzar en enero 2027 para el *Commodore *Amiga 1200. Siguiendo arriba dos más temprano *Commodore 64 entradas, el solos-jugador *AGA el título está construido para correr en 50 marcos por segundo en COLEGA en un completamente accionario *A1200 con 2 MB de RAM de Chip, requiriendo ningún acelerador, expansiones, o memoria extra. Los jugadores pilotan un barco solitario a través de ocho mundos distintos—de una colmena viviente y una fundición de hueso a mares de lava, noches congeladas, arruinó desiertos, el abismo de océano, un inundado *gorge, y finalmente a espacial hacia una voladura de—Luna de la eclosión a través de *destructible #muro de web, magma, y hielo *whil"
     },
     {
       "title_original": "Super Mario Kart Deluxe ROM hack released after five years",
@@ -556,91 +545,69 @@
       "description": "Alguien quién desea quedarse anónimo ha dado 73 páginas de documentos de diseño temprano para el *N64 clásicos *Goldeneye 007. Las notas manuscritas, *faxes y los mapas habían sido sentando olvidados en una balda en Raro hasta que encontrado durante una oficina reciente clara-fuera. Datan atrás a 1995 cuándo el *N64 era todavía sabido como el *Ultra 64 y Raro no había resuelto todavía en qué clase de juego hacía. *Sega *Virtua *Cop era presuntamente una influencia grande, al lado Hado y Guerras de Estrella: Fuerzas Oscuras. Aquí es algunos del..."
     },
     {
-      "title_original": "Starboard project brings native 3DS game ports to the Switch",
-      "description_original": "Earlier this month we covered 3ds-nx, a tool that turns your own 3DS games into native Switch apps. Now another project is taking a slightly different approach, with ports custom built one game at a time. Starboard, by member @starboard, launched on December 15th and brings Super Mario 3D Land and The Legend of Zelda: A Link Between Worlds to the Switch. Both games run at 1080p docked and 720p handheld and target 60fps without any overclock. The two 3DS screens have been combined into a...",
-      "url": "https://gbatemp.net/news/starboard-project-brings-native-3ds-game-ports-to-the-switch.687937/",
-      "date": "2026-12-25T20:00:01+00:00",
-      "image": "https://gbatemp.net/data/news/lead/687937.jpg?v=1798129639",
-      "source": "GBAtemp",
-      "category": "TRUCOS Y CREATIVIDAD CASERA",
-      "title": "*Starboard El proyecto trae nativo 3*DS puertos de juego al Cambio",
-      "description": "Más temprano este mes cubrimos 3*ds-*nx, una herramienta que turnos vuestro propios 3*DS juegos a aplicaciones de Cambio nativo. Ahora otro proyecto está tomando una aproximación ligeramente diferente, con costumbre de puertos construyó un juego a la vez. *Starboard, por miembro @*starboard, lanzó encima diciembre 15.º y trae *Super Mario 3D Tierra y La Leyenda de Zelda: Un Enlace Entre Mundos al Cambio. Ambos juegos corridos en 1080*p *docked y 720*p de mano y objetivo 60*fps sin cualquier *overclock. El dos 3*DS las pantallas han sido combinadas a un..."
-    },
-    {
-      "title_original": "OSSC Composite & S-Video Support Updated",
-      "description_original": "Developer manfredi90 has just posted an update to his alternate firmware for the original OSSC that adds composite and S-Video support. This update improves compatibility with all displays and capture cards, including CRT’s. If you’re already using it, definitely update to this version. And if you’re not familiar with this project, please check out the […]",
-      "url": "https://retrorgb.com/ossc-composite-s-video-support-updated.html",
-      "date": "2026-12-24T21:07:54+00:00",
-      "image": "",
-      "source": "RetroRGB",
-      "category": "HARDWARE / MODIFICACIONES",
-      "title": "*OSSC *Composite & *S-Apoyo de vídeo Actualizó",
-      "description": "Desarrollador *manfredi90 ha sólo *posted una actualización a suyo alternar *firmware para el original *OSSC aquello añade *composite y *S-apoyo de Vídeo. Esta actualización mejora compatibilidad con todas las exposiciones y cartas de captura, incluyendo *CRT es. Si ya estás utilizándolo, sin duda actualizar a esta versión. Y si no eres familiar con este proyecto, complacer control fuera del […]"
-    },
-    {
-      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 96 0",
+      "title_original": "Tutorial MustardOS (muOS) 2612 Supernova tutorial: install it on your handheld, step by step Sixteen menu styles, faster startup, a PDF reader: the new version of the custom firmware for Anbernic, TrimUI and other handhelds, explained for beginners. RetroVault Team 29/12/2026 104 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/tutoriel-mustardos-muos-2612-supernova-installer-console-portable-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 96 0",
+      "title": "Preceptoral *MustardOS (*muOS) 2612 Supernova preceptoral: lo instala encima vuestro de mano, paso a paso Dieciséis modas de carta, más rápidos *startup, un lector de PDF: la versión nueva del hecho de encargo *firmware para *Anbernic, *TrimUI y otro *handhelds, explicado para principiantes. *RetroVault Equipo 29/12/2026 104 0",
       "description": ""
     },
     {
-      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 90 0",
+      "title_original": "Emulation ARMSX2 3.1: 87 PS2 games now use the second screen on Android handhel… Maps, health, ammo and speedometers move to the bottom screen, with a panel designed for each game. 29/12/2026 104 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/armsx2-31-double-ecran-87-jeux-ps2-android-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 90 0",
+      "title": "Emulación *ARMSX2 3.1: 87 *PS2 los juegos ahora utilizan la segunda pantalla encima Androide *handhel… Mapas, salud, *ammo y *speedometers movimiento hasta abajo pantalla, con una #panel diseñada para cada juego. 29/12/2026 104 0",
       "description": ""
     },
     {
-      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 65 0",
+      "title_original": "Preservation Commodore 64: an open-source emulator does without the original ROMs A Munich researcher has replaced BASIC, KERNAL, the font and the 1541 drive system: 28 games and GE… 29/12/2026 72 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/commodore-64-emulateur-sans-rom-mc64-universite-munich-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 65 0",
+      "title": "Preservación *Commodore 64: un emuladordefuente abierta hace sin el original *ROMs Un investigador de Múnich ha reemplazado BÁSICO, *KERNAL, la fuente y el 1541 sistema de paseo: 28 juegos y *GE… 29/12/2026 72 0",
       "description": ""
     },
     {
-      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 84 0",
+      "title_original": "Retro gaming Mega Man II on Game Boy: a free patch overhauls the game for its 35th… Rockman World 2 Improvement fixes the controls, rebalances the bosses and replaces the much-critici… 29/12/2026 94 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/mega-man-ii-game-boy-rockman-world-2-improvement-patch-35-ans-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 84 0",
+      "title": "*Retro *gaming *Mega Hombre II encima Game Boy: un parche libre revisa el juego para su 35.º… *Rockman Mundo 2 Mejora fija los controles, *rebalances los jefes y reemplaza el mucho-*critici… 29/12/2026 94 0",
       "description": ""
     },
     {
-      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 131 0",
+      "title_original": "Emulation Dolphin 2612 brings hotkeys to Android and fixes broken colors on Sna… The Christmas release of the GameCube and Wii emulator looks after phones, adds two CRT filters and… 29/12/2026 136 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/dolphin-2612-android-raccourcis-adreno-shaders-crt-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 131 0",
+      "title": "Delfín de emulación 2612 trae *hotkeys a Androide y fija colores rotos en *Sna… La emisión de Navidad del *GameCube y *Wii el emulador vigila teléfonos, añade dos *CRT filtros y… 29/12/2026 136 0",
       "description": ""
     },
     {
-      "title_original": "Retro Hardware Retroid Pocket Flip 3: price, specs and orders now open Retroid's single-screen clamshell is available to order from $289: 6-inch 120 Hz AMOLED display, 12… 29/12/2026 163 0",
+      "title_original": "Retro Hardware Retroid Pocket Flip 3: price, specs and orders now open Retroid's single-screen clamshell is available to order from $289: 6-inch 120 Hz AMOLED display, 12… 29/12/2026 165 0",
       "description_original": "",
       "url": "https://retrovault.ch/news/retroid-pocket-flip-3-premier-teaser-clapet-un-ecran-2026",
       "date": "",
       "image": "",
       "source": "RetroVault",
       "category": "RETRO / ACTUALIDAD",
-      "title": "*Retro Hardware *Retroid Dedo de Bolsillo 3: precio, *specs y los órdenes ahora abren *Retroid solos-pantalla *clamshell es disponible de ordenar de $289: 6-pulgada 120 *Hz *AMOLED exposición, 12… 29/12/2026 163 0",
+      "title": "*Retro Hardware *Retroid Dedo de Bolsillo 3: precio, *specs y los órdenes ahora abren *Retroid solos-pantalla *clamshell es disponible de ordenar de $289: 6-pulgada 120 *Hz *AMOLED exposición, 12… 29/12/2026 165 0",
       "description": ""
     }
   ]
